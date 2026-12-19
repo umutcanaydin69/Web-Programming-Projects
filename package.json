@@ -15,6 +15,8 @@
     "typecheck": "nuxt typecheck && tsc -p server-api",
     "postinstall": "nuxt prepare",
     "data:generate": "tsx server-api/scripts/generate-data.ts",
+    "seed": "tsx server-api/scripts/seed-firebase.ts .env",
+    "seed:emulator": "tsx server-api/scripts/seed-firebase.ts emulator.env",
     "api:test": "tsx server-api/scripts/smoke-test.ts"
   },
   "engines": {
