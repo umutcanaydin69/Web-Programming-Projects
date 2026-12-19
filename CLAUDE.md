@@ -29,9 +29,9 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (19.12.2026)
-Adım 1–7 tamam, 64 commit, hepsi push edildi. 18 atom, 22 molekül, 19 organizma, 4 layout, 6 store, 9 composable, 4 middleware, 18 API ucu.
-`/giris`, `/sepet`, `/odeme/*`, `/hesabim` yalnızca iskelet.
+Adım 1–8 tamam, 69 commit (Adım 8 henüz push edilmedi). 18 atom, 23 molekül, 22 organizma, 4 layout, 6 store, 9 composable, 4 middleware, 18 API ucu.
+Ana sayfa SSR hazır; `/giris`, `/sepet`, `/odeme/*`, `/hesabim` yalnızca iskelet.
 
 ## Sıradaki adım
-**Adım 8: Ana sayfa** (`pages/index.vue`, SSR): `GET /api/home` verisiyle HeroCarousel, sekmeli ürün vitrinleri (çok satanlar / yeni çıkanlar / indirimdekiler), öne çıkan kategoriler, kampanyalar, yayınevi logoları, AdvantagesStrip; `useSeoMeta`.
-Sonra: 9 kategori/arama · 10 ürün/yayınevi/yazar/kampanya · 11 SSG sayfaları + 404 · 12 Firebase · 13 sepet/favoriler · 14 ödeme · 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
+**Adım 9: Kategori + arama** (`pages/kategori/[slug].vue`, `pages/arama.vue`, SSR): `useProducts` ile filtre/sıralama/sayfalama URL sorgusunda, `FilterSidebar` (mobilde çekmece), Breadcrumb; ana sayfadaki `/cok-satanlar`, `/arama?sort=newest|discount`, `/kategoriler` bağlantıları da bu adımda karşılanır.
+Sonra: 10 ürün/yayınevi/yazar/kampanya · 11 SSG sayfaları + 404 · 12 Firebase · 13 sepet/favoriler · 14 ödeme · 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.

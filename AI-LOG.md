@@ -128,3 +128,22 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - `guest` middleware'deki `redirect` yalnızca site içi yol kabul eder (`//evil.example` gibi açık yönlendirme engellenir).
 - **Yapay zekanın hatası:** Depodan geri yüklemeyi önce `app:mounted` kancasına bağladım; sayfa async (Suspense) olduğu için hidrasyon o anda bitmemişti ve sepet rozeti, favori kalbi için **hidrasyon uyuşmazlığı** çıktı. Tarayıcı konsolunda yakalandı → `app:suspense:resolve` kancasına taşındı, uyarı kayboldu.
 - **Doğrulama:** typecheck temiz. Tarayıcıda: sepete ekleme/adet artırma/toplamlar, yenilemede sepet ve favorinin korunması, header araması. Middleware senaryoları: girişsiz `/odeme/odeme` → `/giris?redirect=…`; girişliyken `/giris` → `/hesabim`; adres yokken `/odeme/odeme` → `/odeme/adres`; adres var kargo yok → `/odeme/kargo`; boş sepet → `/sepet`; çıkışta `/hesabim` → giriş. Hidrasyon uyarısı yok.
+
+## #9: Ana sayfa (Adım 8)
+- **Tarih:** 19.12.2026
+- **Amaç:** Ana sayfayı `GET /api/home` verisiyle SSR olarak kurmak
+- **İstem (özet):** "8. adıma geç"
+- **Çıktı:**
+  - `pages/index.vue`: hero kaydırıcı → kategori şeridi → sekmeli vitrin (Çok Satanlar / Yeni Çıkanlar / İndirimdekiler) → geniş kampanya kutusu → yayınevi logoları → diğer kampanyalar → avantajlar şeridi → SEO metni. `useSeoMeta` ile başlık, açıklama, Open Graph.
+  - Yeni molekül `CampaignCard`; yeni organizmalar `HomeShowcaseTabs`, `CampaignCarousel`, `CategoryShowcase`. `ShowcaseTab` tipi `types/ui.ts`'e eklendi.
+- **Kararlar:**
+  - Tüm vitrin sekmeleri tek istekte gelir; sekme değiştirmek yeni istek atmaz. Sekmeler `TabSwitcher`'ın WAI-ARIA desenini kullanır (panel `aria-labelledby` ile sekmeye bağlı, ok tuşlarıyla gezinme).
+  - Kampanya bitiş tarihi `toLocaleDateString` yerine elle biçimlendirildi: sunucu ve tarayıcının yerel ayarı/saat dilimi farklıysa hidrasyon uyuşmazlığı çıkmasın.
+  - API'ye ulaşılamazsa sayfa çökmez; "Tekrar dene" düğmeli boş durum gösterilir.
+  - Planda olmayan `/yeni-cikanlar` gibi rotalar uydurmak yerine "tümünü gör" bağlantıları `/arama?sort=newest|discount`'a yönlendirildi (Adım 9).
+- **Yapay zekanın hataları (tarayıcıda yakalandı):**
+  - Kampanya bağlantısını `/kampanya/:slug` yazdım; plandaki rota `/kampanyalar/:slug` → düzeltildi.
+  - Geniş kampanya kutusunda metni görselin üstüne bindirdim; üretilmiş SVG görsellerin kendi başlık yazısı olduğu için iki yazı üst üste geldi → tablet ve üstünde görsel + metin yan yana düzene alındı.
+  - 12 ana kategori mobilde 2 sütunlu ızgarada 6 satır tutuyordu → yatay kaydırıcıya (`CarouselTrack`) çevrildi.
+- **Doğrulama:** typecheck temiz. `curl` ile sunucu HTML'inde ürün kartları, kampanya başlığı ve `og:description` var (SSR). Tarayıcıda 375px ve 1280px'te yatay taşma yok, sekme tıklama ve ok tuşu geçişi çalışıyor, hidrasyon uyarısı yok. Kategori/ürün/kampanya sayfaları henüz olmadığından Vue Router "No match" uyarıları beklenen durum (Adım 9–10).
+
