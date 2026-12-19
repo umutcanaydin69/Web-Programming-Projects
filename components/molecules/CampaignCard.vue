@@ -14,13 +14,8 @@ interface Props {
 
 const props = withDefaults(defineProps<Props>(), { wide: false, lazy: true })
 
-// Sunucu ve istemcide aynı çıktı için saat dilimine bağlı olmayan biçimlendirme
-const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
-const endsAtLabel = computed(() => {
-  const [y, m, d] = props.campaign.endsAt.split('-').map(Number)
-  if (!y || !m || !d) return props.campaign.endsAt
-  return `${d} ${MONTHS[m - 1]} ${y}`
-})
+// formatDate UTC ile biçimlendirir: sunucu ve tarayıcı aynı metni üretir (hidrasyon uyumu)
+const endsAtLabel = computed(() => formatDate(props.campaign.endsAt))
 </script>
 
 <template>
