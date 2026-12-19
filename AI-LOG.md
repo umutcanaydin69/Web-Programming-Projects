@@ -212,3 +212,24 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Çıktı:** Logo yazısı, footer, giriş düzeni, bilgi sayfaları ve örnek e-posta adresi güncellendi; sekme başlıkları zaten bu addaydı.
 - **Kararlar:** Gereksinim PDF'i logo, fotoğraf ve metin kopyalamayı yasaklıyor, adla ilgili bir madde yok; logo yine kendi çizimimiz. `kitapklon:*` depolama anahtarları görünmediği ve değişirse kayıtlı sepetler kaybolacağı için korundu.
 - **Kontrolde yakalanan:** 320px genişlikte header 32px taşıyordu → çok dar ekranda logo yazısı küçülüyor, slogan gizleniyor.
+
+## #14: Firebase, giriş, kayıt ve şifre sıfırlama (Adım 12)
+- **Tarih:** 19.12.2026
+- **Amaç:** Üyeliği Firebase Auth ile çalışır hâle getirmek, Firestore güvenlik kurallarını yazmak
+- **İstem (özet):** "12. adıma geç"
+- **Çıktı:**
+  - `plugins/firebase.client.ts` (tek giriş noktası), `useAuth`, `useFirestore`, `utils/firebase-error.ts` (Türkçe hata metinleri).
+  - `/giris`, `/uye-ol`, `/sifremi-unuttum`; organizmalar `LoginForm`, `RegisterForm`, `PasswordResetForm`; moleküller `AuthTabs`, `FormAlert`.
+  - `firestore.rules`: 6 koleksiyon (`users, carts, favorites, addresses, orders, reviews`).
+  - `npm run dev:emulator`, `firebase.json`, `emulator.env` (uydurma değerler).
+- **Kararlar:**
+  - SDK `import()` ile yüklenir: sayfa açılışını bekletmez, sunucu paketine girmez. Firebase'e ulaşılamazsa site misafir olarak çalışmaya devam eder.
+  - Testler gerçek projede hesap açmasın diye yerel Firebase emülatöründe yapıldı. `.env` değerleri ekrana yazdırılmadı.
+  - Hatalı şifre ve kayıtsız e-posta aynı mesajı verir; sıfırlama ekranı da hesabın var olup olmadığını söylemez (adres taramasına karşı).
+  - Profil belgesi yazılamazsa kayıt başarısız sayılmaz, sonraki girişte yeniden denenir.
+  - Kurallarda sipariş yalnızca `pending` olarak açılabilir, tutarı sonradan değişmez; kullanıcı sadece hazırlanmamış siparişini iptal edebilir.
+  - Tasarımdaki "Telefon ile giriş" ve Google düğmesi çalışmayacağı için eklenmedi.
+- **Yapay zekanın hataları (yakalanan):**
+  - Firebase kullanıcısını `User` tipine çeviren kodu üç yere kopyaladım → `toAppUser` içinde birleştirildi.
+  - `safeRedirect` yalnızca `//` ile başlayan adresleri engelliyordu; tarayıcılar `/\` ile başlayanı da dış adres sayabildiği için o da engellendi.
+- **Doğrulama:** typecheck temiz; geçici kopyada `nuxt build` başarılı. Emülatörde 50/50 güvenlik kuralı kontrolü (başkasının verisine erişim, uydurma sipariş durumu, 6 puanlık yorum vb. reddediliyor). Tarayıcıda: `/hesabim` → giriş → kayıt → profil belgesi, yenilemede oturumun korunması, girişliyken `/giris` → `/hesabim`, çıkış, hatalı şifre, `redirect=//evil.example` engeli, kayıtlı e-postayla tekrar kayıt, sıfırlama isteği. "Beni hatırla" kapalıyken oturumun bitmesi ve gerçek Firebase projesinde kayıt denenmedi.

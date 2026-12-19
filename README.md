@@ -31,7 +31,16 @@ Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck`
 | Komut | Açıklama |
 |---|---|
 | `npm run api:test` | Çalışan API'ye 41 kontrollük duman testi (API açıkken) |
+| `npm run dev:emulator` | Siteyi gerçek Firebase yerine yerel emülatöre bağlar (ayrıca: `npx firebase-tools emulators:start --project demo-kitapklon`, Java 21+ gerekir) |
 | `npm run data:generate` | Örnek veriyi ve SVG görselleri sabit tohumla yeniden üretir |
+
+## Firebase
+
+1. Konsolda proje + web uygulaması oluşturun, **Authentication → E-posta/Şifre** ile **Firestore**'u açın.
+2. Web uygulaması değerlerini `.env` dosyasına yazın (`.env.example`).
+3. [`firestore.rules`](firestore.rules) içeriğini **Firestore → Rules** sekmesine yapıştırıp yayımlayın.
+
+Koleksiyonlar: `users`, `carts`, `favorites` (belge kimliği = kullanıcı uid'si) · `addresses`, `orders`, `reviews` (`userId` alanı). Kullanıcı yalnızca kendi verisine erişir; yorumlar herkese açık okunur.
 
 ## API (Express, `server-api/`)
 
