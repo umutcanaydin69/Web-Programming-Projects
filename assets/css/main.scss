@@ -79,3 +79,19 @@ ul {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+// Klavye kullanıcıları için "İçeriğe geç" bağlantısı: yalnızca odaklanınca görünür
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--space-4);
+  z-index: var(--z-toast);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: #fff;
+
+  &:focus {
+    top: var(--space-2);
+  }
+}
