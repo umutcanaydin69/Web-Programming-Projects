@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { FREE_SHIPPING_THRESHOLD, MAX_QUANTITY_PER_ITEM } from '~/stores/cart'
+
 /**
  * Sağdan açılan mini sepet. Header'daki sepet düğmesi ve "Sepete ekle" sonrası açılır (ui store).
  * Ürünler ve toplamlar cart store'dan okunur; miktar/silme useCart üzerinden yapılır.
@@ -26,6 +28,7 @@ const { cart, updateQuantity, removeFromCart } = useCart()
       <li v-for="item in cart.items" :key="`${item.productId}-${item.variantId ?? ''}`">
         <CartLineItem
           :item="item"
+          :max-quantity="MAX_QUANTITY_PER_ITEM"
           compact
           @update:quantity="(q) => updateQuantity(item.productId, item.variantId, q)"
           @remove="removeFromCart(item.productId, item.variantId)"
@@ -34,6 +37,12 @@ const { cart, updateQuantity, removeFromCart } = useCart()
     </ul>
 
     <template #footer>
+      <FreeShippingBar
+        v-if="!cart.isEmpty"
+        class="mini-cart__shipping"
+        :remaining="cart.remainingForFreeShipping"
+        :threshold="FREE_SHIPPING_THRESHOLD"
+      />
       <dl v-if="!cart.isEmpty" class="mini-cart__totals">
         <div v-if="cart.savings > 0" class="mini-cart__row mini-cart__row--saving">
           <dt>Kazancınız</dt>
@@ -76,6 +85,10 @@ const { cart, updateQuantity, removeFromCart } = useCart()
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
+  }
+
+  &__shipping {
+    margin-bottom: var(--space-3);
   }
 
   &__totals {

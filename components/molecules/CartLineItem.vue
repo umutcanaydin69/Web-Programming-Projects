@@ -11,9 +11,11 @@ interface Props {
   compact?: boolean
   /** Sipariş özeti/detayı gibi salt-okunur yerlerde adet seçici ve sil düğmesi gizlenir */
   readonly?: boolean
+  /** Stoktan bağımsız adet üst sınırı (ürün başına sipariş sınırı) */
+  maxQuantity?: number
 }
 
-const props = withDefaults(defineProps<Props>(), { compact: false, readonly: false })
+const props = withDefaults(defineProps<Props>(), { compact: false, readonly: false, maxQuantity: 99 })
 
 const emit = defineEmits<{ 'update:quantity': [quantity: number]; remove: [] }>()
 
@@ -39,7 +41,7 @@ const lineTotal = computed(() => props.item.price * props.item.quantity)
         <QuantitySelector
           v-if="!readonly"
           v-model="quantity"
-          :max="Math.max(item.stock, 1)"
+          :max="Math.max(Math.min(item.stock, maxQuantity), 1)"
           size="sm"
           :label="`${item.title} adedi`"
         />
