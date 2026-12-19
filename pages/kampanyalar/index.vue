@@ -2,7 +2,7 @@
 import type { ApiResponse, CampaignSummary } from '~/types'
 
 // SSR: aktif ve sona eren kampanyalar paralel çekilir; sekme değişimi yeni istek atmaz
-const [{ data: active }, { data: ended }] = await Promise.all([
+const [active, ended] = await Promise.all([
   useApi<ApiResponse<CampaignSummary[]>>('/campaigns', { query: { status: 'active' }, key: 'campaigns-active' }),
   useApi<ApiResponse<CampaignSummary[]>>('/campaigns', { query: { status: 'ended' }, key: 'campaigns-ended' }),
 ])
@@ -12,7 +12,9 @@ const tabs = [
   { key: 'active', label: 'Aktif Kampanyalar', icon: 'gift' as const },
   { key: 'ended', label: 'Sona Erenler', icon: 'package' as const },
 ]
-const list = computed(() => (tab.value === 'active' ? active.value?.data : ended.value?.data) ?? [])
+const current = computed(() => (tab.value === 'active' ? active : ended))
+const list = computed(() => current.value.data.value?.data ?? [])
+const error = computed(() => current.value.error.value)
 
 useSeoMeta({
   title: 'Kampanyalar | BKM Kitap Klon',
@@ -28,7 +30,15 @@ useSeoMeta({
     <div :id="`campaigns-panel-${tab}`" role="tabpanel" :aria-labelledby="`campaigns-tab-${tab}`" class="campaigns-page__list">
       <CampaignCard v-for="(c, i) in list" :key="c.id" :campaign="c" wide :lazy="i > 0" />
       <EmptyState
-        v-if="!list.length"
+        v-if="error"
+        icon="alert"
+        title="Kampanyalar yüklenemedi"
+        :description="getApiErrorMessage(error)"
+        action-label="Tekrar Dene"
+        @action="current.refresh()"
+      />
+      <EmptyState
+        v-else-if="!list.length"
         icon="gift"
         :title="tab === 'active' ? 'Şu an aktif kampanya yok' : 'Sona eren kampanya yok'"
       />

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // SSR: kategori ağacı header ile aynı anahtarla ('category-tree') çekildiği için ikinci istek atılmaz
 const catalog = useCatalogStore()
-await useAsyncData('category-tree', () => catalog.ensureCategories())
+const { error, refresh } = await useAsyncData('category-tree', () => catalog.ensureCategories())
 
 useSeoMeta({
   title: 'Tüm Kategoriler | BKM Kitap Klon',
@@ -14,7 +14,15 @@ useSeoMeta({
     <Breadcrumb :items="[{ label: 'Tüm Kategoriler' }]" />
     <AppHeading :level="1" size="lg">Tüm Kategoriler</AppHeading>
 
-    <ul class="categories-page__list">
+    <EmptyState
+      v-if="!catalog.categories.length"
+      icon="alert"
+      title="Kategoriler yüklenemedi"
+      :description="getApiErrorMessage(error)"
+      action-label="Tekrar Dene"
+      @action="refresh()"
+    />
+    <ul v-else class="categories-page__list">
       <li v-for="root in catalog.categories" :key="root.id" class="categories-page__group">
         <CategoryTile :category="root" />
         <ul v-if="root.children.length" class="categories-page__children">

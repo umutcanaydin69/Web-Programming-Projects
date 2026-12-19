@@ -2,7 +2,7 @@
 import type { ApiResponse, Author } from '~/types'
 
 // SSR: tüm yazarlar tek istekte; harf süzgeci URL'de (?harf=)
-const { data } = await useApi<ApiResponse<Author[]>>('/authors', { query: { sort: 'name' } })
+const { data, error, refresh } = await useApi<ApiResponse<Author[]>>('/authors', { query: { sort: 'name' } })
 const items = computed(() =>
   (data.value?.data ?? []).map((a) => ({ id: a.id, slug: a.slug, name: a.name, image: a.photo, count: a.productCount })),
 )
@@ -14,7 +14,15 @@ useSeoMeta({ title: 'Yazarlar | BKM Kitap Klon', description: 'Tüm yazarlar ve 
   <div class="directory-page">
     <Breadcrumb :items="[{ label: 'Yazarlar' }]" />
     <AppHeading :level="1" size="lg">Yazarlar</AppHeading>
-    <DirectoryBrowser :items="items" base-path="/yazar" round />
+    <EmptyState
+      v-if="error"
+      icon="alert"
+      title="Yazarlar yüklenemedi"
+      :description="getApiErrorMessage(error)"
+      action-label="Tekrar Dene"
+      @action="refresh()"
+    />
+    <DirectoryBrowser v-else :items="items" base-path="/yazar" round />
   </div>
 </template>
 

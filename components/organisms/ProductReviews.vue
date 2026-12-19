@@ -18,7 +18,7 @@ const sort = ref<ReviewSort>('newest')
 const limit = ref(PAGE)
 watch(sort, () => (limit.value = PAGE))
 
-const { data, status } = useApi<PaginatedResponse<Review>>(() => `/products/${props.product.slug}/reviews`, {
+const { data, status, error, refresh } = useApi<PaginatedResponse<Review>>(() => `/products/${props.product.slug}/reviews`, {
   query: { sort, limit: computed(() => Math.min(limit.value, API_MAX)) },
   key: `reviews-${props.product.slug}`,
 })
@@ -127,9 +127,11 @@ defineExpose({ write })
         :reviews="reviews"
         :total="total"
         :loading="status === 'pending'"
+        :error="error ? getApiErrorMessage(error) : ''"
         :write-label="myReview ? 'Yorumumu Düzenle' : 'Yorum Yap'"
         @write="write"
         @load-more="limit += PAGE"
+        @retry="refresh()"
       >
         <template #form>
           <ReviewForm

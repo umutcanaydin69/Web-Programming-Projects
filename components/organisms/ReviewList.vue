@@ -9,12 +9,14 @@ interface Props {
   reviews: Review[]
   total: number
   loading?: boolean
+  /** Doluysa liste yüklenemedi demektir; "henüz yorum yok" yerine bu ileti gösterilir */
+  error?: string
   writeLabel?: string
 }
 
-const props = withDefaults(defineProps<Props>(), { loading: false, writeLabel: 'Yorum Yap' })
+const props = withDefaults(defineProps<Props>(), { loading: false, error: '', writeLabel: 'Yorum Yap' })
 
-const emit = defineEmits<{ write: []; 'load-more': [] }>()
+const emit = defineEmits<{ write: []; 'load-more': []; retry: [] }>()
 const sort = defineModel<ReviewSort>('sort', { default: 'newest' })
 
 const sortOptions: SelectOption[] = [
@@ -57,7 +59,15 @@ const sortId = `review-sort-${useId()}`
     <slot name="form" />
 
     <EmptyState
-      v-if="!reviews.length && !loading"
+      v-if="error && !loading"
+      icon="alert"
+      title="Yorumlar yüklenemedi"
+      :description="error"
+      action-label="Tekrar Dene"
+      @action="emit('retry')"
+    />
+    <EmptyState
+      v-else-if="!reviews.length && !loading"
       icon="comment"
       title="Henüz yorum yok"
       description="Bu ürünü ilk değerlendiren siz olun."
@@ -74,7 +84,7 @@ const sortId = `review-sort-${useId()}`
       </li>
     </ul>
 
-    <div v-if="hasMore || loading" class="review-list__more">
+    <div v-if="(hasMore && !error) || loading" class="review-list__more">
       <AppButton variant="outline" :loading="loading" @click="emit('load-more')">Daha fazla yorum göster</AppButton>
     </div>
   </section>
