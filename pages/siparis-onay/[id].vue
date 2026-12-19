@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import type { Order } from '~/types'
-
 // Sipariş onayı (CSR). Sipariş Firestore'dan okunur; sayfa yenilense de, bağlantı saklansa da açılır.
 definePageMeta({ layout: 'checkout', middleware: 'auth' })
 useSeoMeta({ title: 'Sipariş Onayı | BKM Kitap Klon', robots: 'noindex' })
@@ -8,27 +6,7 @@ useSeoMeta({ title: 'Sipariş Onayı | BKM Kitap Klon', robots: 'noindex' })
 const route = useRoute()
 const { getOrder } = useOrders()
 
-const order = ref<Order | null>(null)
-const loading = ref(true)
-const loadError = ref('')
-
-async function load(): Promise<void> {
-  loading.value = true
-  loadError.value = ''
-  try {
-    order.value = await getOrder(String(route.params.id))
-  } catch (error) {
-    loadError.value = getFirebaseErrorMessage(error, 'Siparişiniz yüklenemedi.')
-  } finally {
-    loading.value = false
-  }
-}
-void load()
-
-const paymentLabel = computed(() => {
-  const label = PAYMENT_METHODS.find((m) => m.id === order.value?.paymentMethod)?.label ?? ''
-  return order.value?.cardLast4 ? `${label} (•••• ${order.value.cardLast4})` : label
-})
+const { data: order, loading, error: loadError, load } = useLoad(() => getOrder(String(route.params.id)), 'Siparişiniz yüklenemedi.')
 </script>
 
 <template>
@@ -54,37 +32,9 @@ const paymentLabel = computed(() => {
         <p>{{ formatDateTime(order.createdAt) }}</p>
       </header>
 
-      <div class="order-done__grid">
-        <section>
-          <AppHeading :level="2" size="sm">{{ order.pickupStore ? 'Teslim alınacak mağaza' : 'Teslimat adresi' }}</AppHeading>
-          <p v-if="order.pickupStore">{{ order.pickupStore }}</p>
-          <p v-else class="order-done__address">
-            {{ order.address.fullName }}<br />
-            {{ order.address.line }}<br />
-            {{ order.address.district }} / {{ order.address.city }} {{ order.address.postalCode }}<br />
-            {{ order.address.phone }}
-          </p>
-        </section>
-        <section>
-          <AppHeading :level="2" size="sm">Kargo ve ödeme</AppHeading>
-          <p>{{ order.shippingMethod.label }} ({{ order.shippingMethod.estimatedDays }})</p>
-          <p>{{ paymentLabel }}</p>
-        </section>
-      </div>
+      <OrderDetails :order="order" />
 
-      <p v-if="order.paymentMethod === 'transfer'" class="order-done__notice">
-        Gerçek bir mağazada banka bilgileri burada yer alırdı. Bu bir eğitim projesidir, lütfen ödeme yapmayın.
-      </p>
-
-      <section>
-        <AppHeading :level="2" size="sm">Ürünler</AppHeading>
-        <ul>
-          <li v-for="item in order.items" :key="`${item.productId}-${item.variantId ?? ''}`">
-            <CartLineItem :item="item" compact readonly />
-          </li>
-        </ul>
-      </section>
-      <OrderTotals :subtotal="order.subtotal" :discount="order.discount" :shipping-fee="order.shippingFee" :total="order.total" />
+      <AppButton to="/hesabim/siparislerim" variant="outline" size="lg" block uppercase>Siparişlerim</AppButton>
       <AppButton to="/" size="lg" block uppercase>Alışverişe Devam Et</AppButton>
     </template>
   </div>
@@ -123,25 +73,6 @@ const paymentLabel = computed(() => {
   &__id {
     color: var(--color-text-strong);
     white-space: nowrap;
-  }
-
-  &__address {
-    overflow-wrap: anywhere;
-  }
-
-  &__grid {
-    display: grid;
-    gap: var(--space-4);
-
-    @include tablet {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  &__notice {
-    padding: var(--space-3);
-    border-radius: var(--radius-md);
-    background: var(--color-primary-soft);
   }
 }
 </style>
