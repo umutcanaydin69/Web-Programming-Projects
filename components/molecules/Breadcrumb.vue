@@ -40,6 +40,9 @@ const all = computed<Crumb[]>(() => (props.withHome ? [{ label: 'Ana Sayfa', to:
     flex-wrap: wrap;
     align-items: center;
     gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
   &__item {
