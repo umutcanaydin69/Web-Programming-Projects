@@ -61,6 +61,18 @@ export interface ShippingMethod {
 
 export type PaymentMethodId = 'card' | 'transfer' | 'cash-on-delivery'
 
+export interface PaymentMethod {
+  id: PaymentMethodId
+  label: string
+  description: string
+}
+
+/** Ödeme formunun dışarı verdiği tek bilgi; kart numarası formdan çıkmaz */
+export interface PaymentChoice {
+  method: PaymentMethodId
+  cardLast4?: string
+}
+
 export type OrderStatus = 'pending' | 'preparing' | 'shipped' | 'delivered' | 'cancelled'
 
 export interface OrderStatusEntry {
@@ -75,10 +87,14 @@ export interface Order {
   address: Address
   shippingMethod: ShippingMethod
   paymentMethod: PaymentMethodId
+  /** Yalnızca mağazadan teslimde */
+  pickupStore?: string
   /** Yalnızca son 4 hane saklanır, kart bilgisi asla saklanmaz */
   cardLast4?: string
+  /** Ürünlerin indirimli toplamı */
   subtotal: number
   shippingFee: number
+  /** Liste fiyatına göre kazanç (bilgi amaçlı; subtotal'dan zaten düşülmüş) */
   discount: number
   total: number
   status: OrderStatus

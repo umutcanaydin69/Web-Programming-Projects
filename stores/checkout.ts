@@ -15,6 +15,7 @@ export const SHIPPING_METHODS: ShippingMethod[] = [
 interface CheckoutDraft {
   address: Address | null
   shippingMethodId: ShippingMethodId | null
+  pickupStoreId?: string | null
   paymentMethod: PaymentMethodId | null
 }
 
@@ -30,10 +31,16 @@ export const useCheckoutStore = defineStore('checkout', () => {
 
   const address = ref<Address | null>(null)
   const shippingMethodId = ref<ShippingMethodId | null>(null)
+  /** Mağazadan teslimde seçilen mağaza */
+  const pickupStoreId = ref<string | null>(null)
   const paymentMethod = ref<PaymentMethodId | null>(null)
   const restored = ref(false)
 
   const shippingMethod = computed(() => SHIPPING_METHODS.find((m) => m.id === shippingMethodId.value) ?? null)
+
+  const pickupStore = computed(() =>
+    shippingMethodId.value === 'store-pickup' ? (STORE_LOCATIONS.find((s) => s.id === pickupStoreId.value) ?? null) : null,
+  )
 
   const shippingFee = computed(() => {
     const method = shippingMethod.value
@@ -48,7 +55,8 @@ export const useCheckoutStore = defineStore('checkout', () => {
   function canEnter(step: CheckoutStep): boolean {
     if (step === 'adres') return true
     if (step === 'kargo') return address.value !== null
-    return address.value !== null && shippingMethodId.value !== null
+    if (address.value === null || shippingMethod.value === null) return false
+    return shippingMethod.value.id !== 'store-pickup' || pickupStore.value !== null
   }
 
   /** Kullanıcının girebileceği en ileri adım */
@@ -58,8 +66,9 @@ export const useCheckoutStore = defineStore('checkout', () => {
     address.value = next
   }
 
-  function setShippingMethod(id: ShippingMethodId): void {
+  function setShippingMethod(id: ShippingMethodId, storeId: string | null = null): void {
     shippingMethodId.value = id
+    pickupStoreId.value = id === 'store-pickup' ? storeId : null
   }
 
   function setPaymentMethod(id: PaymentMethodId): void {
@@ -70,6 +79,7 @@ export const useCheckoutStore = defineStore('checkout', () => {
   function reset(): void {
     address.value = null
     shippingMethodId.value = null
+    pickupStoreId.value = null
     paymentMethod.value = null
   }
 
@@ -79,18 +89,22 @@ export const useCheckoutStore = defineStore('checkout', () => {
     if (saved) {
       address.value = saved.address
       shippingMethodId.value = saved.shippingMethodId
+      pickupStoreId.value = saved.pickupStoreId ?? null
       paymentMethod.value = saved.paymentMethod
     }
     restored.value = true
   }
 
-  watch([address, shippingMethodId, paymentMethod], ([a, s, p]) => {
-    if (restored.value) writeStorage(STORAGE_KEY, { address: a, shippingMethodId: s, paymentMethod: p } satisfies CheckoutDraft, 'session')
+  watch([address, shippingMethodId, pickupStoreId, paymentMethod], ([a, s, store, p]) => {
+    const draft: CheckoutDraft = { address: a, shippingMethodId: s, pickupStoreId: store, paymentMethod: p }
+    if (restored.value) writeStorage(STORAGE_KEY, draft, 'session')
   })
 
   return {
     address,
     shippingMethodId,
+    pickupStoreId,
+    pickupStore,
     paymentMethod,
     shippingMethod,
     shippingFee,

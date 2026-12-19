@@ -1,6 +1,12 @@
 /** Firestore'daki koleksiyonlar; erişim kuralları `firestore.rules` dosyasında. */
 export type CollectionName = 'users' | 'carts' | 'favorites' | 'addresses' | 'orders' | 'reviews'
 
+export interface DocumentWrite {
+  name: CollectionName
+  id: string
+  data: object
+}
+
 /**
  * Firestore belge işlemleri. SDK ilk çağrıda yüklenir.
  * Dönen veri tipi çağırana aittir: `getDocument<Cart>('carts', uid)`.
@@ -19,5 +25,31 @@ export function useFirestore() {
     await sdk.setDoc(sdk.doc(db, name, id), data)
   }
 
-  return { getDocument, setDocument }
+  /** `userId` alanı bu kullanıcı olan belgeler. Bağlantı yoksa boş liste değil hata döner. */
+  async function listOwned<T extends object>(name: CollectionName, uid: string): Promise<T[]> {
+    const { db, sdk } = await $firebase.firestore()
+    const snapshot = await sdk.getDocsFromServer(sdk.query(sdk.collection(db, name), sdk.where('userId', '==', uid)))
+    return snapshot.docs.map((d) => d.data() as T)
+  }
+
+  async function newId(name: CollectionName): Promise<string> {
+    const { db, sdk } = await $firebase.firestore()
+    return sdk.doc(sdk.collection(db, name)).id
+  }
+
+  /**
+   * Belgeleri ya hep ya hiç yazar. `setDocument`'ın aksine çevrimdışıyken sıraya almaz, hata verir:
+   * kullanıcı "sipariş verilemedi" gördükten sonra sipariş arkadan oluşmasın.
+   */
+  async function writeNow(writes: DocumentWrite[]): Promise<void> {
+    const { db, sdk } = await $firebase.firestore()
+    await sdk.runTransaction(db, async (transaction) => {
+      for (const { name, id, data } of writes) {
+        // JSON turu `undefined` alanları atar; Firestore bunları kabul etmez
+        transaction.set(sdk.doc(db, name, id), JSON.parse(JSON.stringify(data)) as object)
+      }
+    })
+  }
+
+  return { getDocument, setDocument, listOwned, newId, writeNow }
 }
