@@ -1,5 +1,5 @@
 <script setup lang="ts">
-/** E-posta/şifre ile giriş. Giriş sayfası ve (Adım 16'da) giriş modalı ortak kullanır; yönlendirmeyi üst bileşen yapar. */
+/** E-posta/şifre ile giriş. Giriş sayfası ve giriş modalı ortak kullanır; yönlendirmeyi üst bileşen yapar. */
 const emit = defineEmits<{ success: [] }>()
 
 const { login } = useAuth()

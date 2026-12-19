@@ -14,6 +14,7 @@ interface Props {
 
 const props = withDefaults(defineProps<Props>(), { eager: false })
 
+const ui = useUiStore()
 const { addToCart } = useCart()
 const { isFavorite, toggleFavorite } = useFavorites()
 const favorite = computed(() => isFavorite(props.product.id))
@@ -37,6 +38,15 @@ const buyLabel = computed(() =>
       @click="toggleFavorite(product)"
     >
       <AppIcon name="heart" :size="18" :filled="favorite" />
+    </button>
+    <button
+      type="button"
+      class="product-card__preview"
+      :aria-label="`${product.title} hızlı önizleme`"
+      aria-haspopup="dialog"
+      @click="ui.openQuickView(product)"
+    >
+      <AppIcon name="eye" :size="18" />
     </button>
     <AppBadge v-if="product.discountRate >= 30" class="product-card__badge" size="sm">%{{ product.discountRate }}</AppBadge>
 
@@ -88,7 +98,8 @@ const buyLabel = computed(() =>
     padding: var(--space-4);
   }
 
-  &__fav {
+  &__fav,
+  &__preview {
     position: absolute;
     top: var(--space-3);
     right: var(--space-3);
@@ -102,11 +113,26 @@ const buyLabel = computed(() =>
     background: rgb(255 255 255 / 90%);
     box-shadow: var(--shadow-header-btn);
     color: var(--color-primary);
+  }
 
-    &--active {
-      background: var(--color-primary);
-      color: #fff;
+  &__fav--active {
+    background: var(--color-primary);
+    color: #fff;
+  }
+
+  // Fareli cihazda kartın üzerine gelince, dokunmatikte her zaman görünür
+  &__preview {
+    top: calc(var(--space-3) + 40px);
+
+    @media (hover: hover) {
+      opacity: 0;
+      transition: opacity 0.15s;
     }
+  }
+
+  &:hover &__preview,
+  &__preview:focus-visible {
+    opacity: 1;
   }
 
   &__badge {

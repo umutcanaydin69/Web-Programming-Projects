@@ -35,9 +35,6 @@ onMounted(() => {
 })
 onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 
-// Sayfa değişince açık menüler kapansın
-watch(() => route.fullPath, () => ui.closeOverlays())
-
 const megaMenuId = 'mega-menu'
 const headerRef = ref<HTMLElement | null>(null)
 // Mega menü dışına tıklanınca kapanır

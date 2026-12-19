@@ -8,9 +8,11 @@ import type { Product, ProductVariant } from '~/types'
  */
 interface Props {
   product: Product
+  /** Hızlı önizleme: yorum bağlantıları gizlenir, ad sayfa başlığı (h1) olmaz */
+  compact?: boolean
 }
 
-const props = defineProps<Props>()
+const props = withDefaults(defineProps<Props>(), { compact: false })
 const emit = defineEmits<{ 'write-review': [] }>()
 const variant = defineModel<ProductVariant | undefined>('variant', { default: undefined })
 
@@ -45,7 +47,7 @@ defineExpose({ add })
 
 <template>
   <div class="buy-box">
-    <AppHeading :level="1" size="xl" class="buy-box__title">{{ product.title }}</AppHeading>
+    <AppHeading :level="compact ? 3 : 1" :size="compact ? 'lg' : 'xl'" class="buy-box__title">{{ product.title }}</AppHeading>
 
     <div class="buy-box__by">
       <AppLink :to="`/yayinevi/${product.publisher.slug}`" variant="muted">{{ product.publisher.name }}</AppLink>
@@ -57,10 +59,11 @@ defineExpose({ add })
     </div>
 
     <div class="buy-box__rating">
-      <a href="#yorumlar" class="buy-box__rating-link">
+      <AppRating v-if="compact" :model-value="product.rating" color="gold" show-value :count="product.reviewCount" />
+      <a v-else href="#yorumlar" class="buy-box__rating-link">
         <AppRating :model-value="product.rating" color="gold" show-value :count="product.reviewCount" />
       </a>
-      <AppButton variant="outline" size="sm" icon-left="comment" @click="emit('write-review')">Yorum Yap</AppButton>
+      <AppButton v-if="!compact" variant="outline" size="sm" icon-left="comment" @click="emit('write-review')">Yorum Yap</AppButton>
     </div>
 
     <div class="buy-box__pricing">

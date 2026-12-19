@@ -24,6 +24,7 @@ const { data, status } = useApi<PaginatedResponse<Review>>(() => `/products/${pr
 })
 
 const auth = useAuthStore()
+const ui = useUiStore()
 const toast = useToast()
 const route = useRoute()
 const { listProductReviews } = useReviews()
@@ -63,11 +64,11 @@ const myReview = computed(() => userReviews.value.find((r) => r.userId === auth.
 const writing = ref(false)
 const root = ref<HTMLElement | null>(null)
 
-/** Misafiri girişe yollar; dönüşte form `?yorum=yaz` ile kendiliğinden açılır */
+/** Misafire giriş modalını açar; girişten (veya üye olduktan) sonra form `?yorum=yaz` ile kendiliğinden açılır */
 async function write(): Promise<void> {
   await auth.waitUntilReady()
   if (!auth.isLoggedIn) {
-    await navigateTo({ path: '/giris', query: { redirect: `/urun/${props.product.slug}?yorum=yaz` } })
+    ui.openLogin(`/urun/${props.product.slug}?yorum=yaz`)
     return
   }
   try {
@@ -89,7 +90,7 @@ function onSaved(review: Review): void {
 }
 
 let observer: IntersectionObserver | null = null
-onMounted(async () => {
+onMounted(() => {
   if (root.value) {
     observer = new IntersectionObserver(
       ([entry]) => {
@@ -102,10 +103,14 @@ onMounted(async () => {
     )
     observer.observe(root.value)
   }
-  if (route.query.yorum === 'yaz') {
-    await auth.waitUntilReady()
-    if (auth.isLoggedIn) await write()
-  }
+  // Giriş modalından dönüldüğünde sayfa yeniden kurulmaz, yalnızca sorgu ve oturum değişir
+  watch(
+    () => route.query.yorum === 'yaz' && auth.isLoggedIn,
+    (shouldWrite) => {
+      if (shouldWrite) void write()
+    },
+    { immediate: true },
+  )
 })
 onBeforeUnmount(() => observer?.disconnect())
 
