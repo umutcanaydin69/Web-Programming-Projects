@@ -212,7 +212,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 | **13** | Sepet + mini sepet + favoriler (Firestore senkronu) | ✅ | |
 | **14** | Ödeme akışı (adres → kargo → ödeme → onay) | ✅ Sipariş Firestore'a yazılıyor | |
 | **15** | Hesabım alanı (profil, siparişler, adresler, favoriler, yorumlar) + yorum yazma | ✅ | Güncel `firestore.rules`'u konsola yapıştır |
-| **16** | Modallar: giriş, hızlı önizleme, adres; toast; mobil menü | | |
+| **16** | Modallar: giriş, hızlı önizleme, adres; toast; mobil menü | ✅ | |
 | **17** | Cila: responsive, skeleton/hata/boş durumlar, hidrasyon & konsol temizliği, `nuxt build` + `nuxt generate` | Kontrol listesi yeşil | |
 | **18** | Bonus: Vitest testleri, Lighthouse ≥80, erişilebilirlik, karanlık tema | +puan | |
 | **19** | README, RAPOR.md, son AI-LOG kayıtları, temiz kurulum testi (`npm install` sıfırdan) | Teslim paketi | |

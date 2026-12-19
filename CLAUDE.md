@@ -30,16 +30,17 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Dosyaları PowerShell `Get-Content`/`Set-Content` ile düzenleme (Türkçe karakterleri bozar); UTF-8, LF.
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
-## Durum (19.12.2026)
-Adım 1–15 tamam (son push: Adım 15). 18 atom, 35 molekül, 41 organizma, 4 layout, 6 store, 16 composable, 4 middleware, 21 API ucu.
+## Durum (20.12.2026)
+Adım 1–16 tamam (son push: Adım 15). 18 atom, 36 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
-Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `LoginForm` Adım 16 modalında yeniden kullanılacak. `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
+Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
 Sepet hazır: `/sepet`, mini sepet, `/hesabim/favorilerim` (ürünler `GET /products?ids=` ile güncel çekilir).
 Ödeme hazır: `/odeme/adres|kargo|odeme`, `/siparis-onay/:id`. Adres `useAddresses`, sipariş `useOrders`; ikisi de `useFirestore().writeNow` ile yazar (çevrimdışıyken sıraya almaz, hata verir).
 Hesabım hazır: `/hesabim` (profil + şifre), `/hesabim/siparislerim` + `/:id` (iptal yalnızca `pending`), `/hesabim/adreslerim`, `/hesabim/yorumlarim`. Firestore'dan okuyan sayfalar `useLoad` kullanır; silme/iptal onayı `ConfirmButton`.
 Yorumlar: kullanıcı yorumları Firestore `reviews`'ta, belge kimliği `{uid}_{productId}` (ürün başına tek yorum), ad `publicName` ile kısaltılır; ürün sayfasında `ProductReviews` bunları API'nin örnek yorumlarıyla birleştirir. `?yorum=yaz` formu açar.
+Modallar hazır: `ModalDialog` (molekül) + `useDialog` (odak, Esc, kaydırma kilidi; `SideDrawer` ile ortak). Açma/kapama `ui` store'unda: `openLogin(redirect?)`, `openQuickView(product)`, `openAddressModal()`, `closeOverlays()`. `LoginModal` ve `QuickViewModal` `app.vue`'da, `AddressFormModal` kullanan sayfada. Sitede gezen misafir korumalı bağlantıya basınca `auth` middleware'i sayfada kalıp giriş modalını açar; doğrudan açılan adres `/giris`e gider.
 
 ## Sıradaki adım
-**Adım 16: Modallar**: giriş modalı (`LoginForm` yeniden kullanılır), hızlı önizleme, adres modalı (`AddressForm`); toast ve mobil menü cilası.
-Sonra: 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
+**Adım 17: Cila**: responsive, skeleton/hata/boş durumlar, hidrasyon ve konsol temizliği, `nuxt build` + `nuxt generate`.
+Sonra: 18 bonus · 19 README/rapor · 20 video.

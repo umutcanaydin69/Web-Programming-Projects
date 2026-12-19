@@ -292,3 +292,23 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Önceki adımlardan kalan: hesap menüsünde uzun e-posta karttan taşıyordu → düzeltildi.
 - **Bilinen sınır:** Yorum yazmak için ürünü satın almış olma şartı yok. Ürün kartlarındaki ve ürün başlığındaki puan API'den gelir, kullanıcı yorumları yalnızca yorumlar bölümündeki ortalamaya katılır. Sipariş durumunu ilerletecek bir yönetim ekranı olmadığından siparişler "Sipariş alındı"da kalır.
 - **Doğrulama:** typecheck, `api:test` (42/42) ve geçici kopyada `nuxt build` başarılı. Emülatörde 60/60 güvenlik kuralı kontrolü. Tarayıcıda: hatalı ve geçerli profil/şifre, yeni şifreyle giriş, 3 adresle ekleme/düzenleme/silme/varsayılan, sipariş verme ve iptal, sayfa açıkken hazırlanmaya başlayan siparişte iptalin reddi, yorum yazma/düzenleme/silme, HTML içeren yorumun metin olarak gösterilmesi, misafirin giriş sonrası forma dönmesi, bağlantı yokken hata ve "Tekrar Dene". Hidrasyon uyarısı yok. Gerçek Firebase projesinde denenmedi.
+
+## #18: Modallar, bildirimler ve mobil menü (Adım 16)
+- **Tarih:** 20.12.2026
+- **Amaç:** Giriş, hızlı önizleme ve adres modallarını yapmak; bildirim ve mobil menüyü tamamlamak
+- **İstem (özet):** "Adım 16'ya geç"
+- **Çıktı:**
+  - Molekül `ModalDialog`; organizmalar `LoginModal`, `QuickViewModal`, `AddressFormModal`; composable `useDialog`.
+  - Ürün kartında "hızlı önizleme" düğmesi; `ProductBuyBox` önizlemede sade (`compact`) kullanılır.
+  - Bildirimlerde kalan süre çubuğu; fare veya klavye odağı üzerindeyken süre durur ve kaldığı yerden devam eder.
+  - Mobil menüde misafire giriş/üye ol düğmeleri, üyeye hesap kısayolları; bulunulan kategori vurgulanır.
+- **Kararlar:**
+  - Giriş modalını tek tek düğmeler değil `auth` middleware'i açar: misafir hangi korumalı bağlantıya basarsa bassın sayfasını kaybetmez. Adres doğrudan açılırsa veya korumalı sayfada oturum düşerse `/giris` sayfası kullanılır.
+  - Odak, Esc ve kaydırma kilidi çekmeceden `useDialog`'a taşındı. Açık pencereler ortak sayılır; önizleme kapanıp mini sepet açılırken kilit bozulmaz, odak en baştaki düğmeye döner.
+  - Adres modalı dışarı tıklanınca kapanmaz: yazılan form yanlışlıkla silinmesin.
+  - Hesapta hiç adres yoksa ödeme adımında form modalda değil sayfada gösterilir.
+- **Önceden kalan, düzeltilen sorunlar:**
+  - Hatalı alana odaklanma tüm sayfada aynı adlı ilk alanı arıyordu; modal açıkken arkadaki forma gidebilirdi → yalnızca gönderilen formda aranır.
+  - Bildirim fare üzerindeyken kapatılırsa sonraki bildirimler hiç kapanmayabilirdi.
+- **Yapay zekanın hataları (yakalanan):** Menüde aktif alt kategorinin rengi sonraki bir stil kuralınca eziliyordu. Bir tarayıcı testi yeni sayfayı beklemeden eski sayfanın kartlarında düğme aradı; kod değil test düzeltildi.
+- **Doğrulama:** typecheck ve geçici kopyada `nuxt build` başarılı. Yerel emülatörde: odak döngüsü, Esc, dışarı tıklama, önizleme → mini sepet, hatalı ve doğru şifre, sepetten ödemeye giriş modalıyla geçiş, misafirin yorum formuna dönmesi (aynı sayfada ikinci kez de), adres ekleme/düzenleme, oturum düşmesi, 375px görünüm. Hidrasyon uyarısı yok. Gerçek Firebase projesinde ve gerçek ekran okuyucuyla denenmedi.
