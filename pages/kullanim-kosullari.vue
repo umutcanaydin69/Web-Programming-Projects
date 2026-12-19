@@ -4,7 +4,7 @@ import type { InfoSection } from '~/types'
 // SSG: nuxt.config.ts > routeRules
 useSeoMeta({
   title: 'Kullanım Koşulları | BKM Kitap Klon',
-  description: 'Eğitim amaçlı kitapklon sitesinin kullanım koşulları.',
+  description: 'Eğitim amaçlı BKM Kitap Klon sitesinin kullanım koşulları.',
 })
 
 const sections: InfoSection[] = [
@@ -12,7 +12,7 @@ const sections: InfoSection[] = [
     id: 'nitelik',
     title: 'Sitenin niteliği',
     paragraphs: [
-      'kitapklon bir dönem projesidir. Ticari faaliyet yürütmez; verilen siparişler gerçek değildir ve teslim edilmez.',
+      'BKM Kitap Klon bir dönem projesidir. Ticari faaliyet yürütmez; verilen siparişler gerçek değildir ve teslim edilmez.',
     ],
   },
   {

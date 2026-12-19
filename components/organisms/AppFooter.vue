@@ -90,7 +90,7 @@ const year = new Date().getFullYear()
             </span>
           </li>
         </ul>
-        <p class="app-footer__line"><AppIcon name="mail" :size="16" /> destek@kitapklon.example</p>
+        <p class="app-footer__line"><AppIcon name="mail" :size="16" /> destek@bkmkitapklon.example</p>
         <p class="app-footer__line"><AppIcon name="phone" :size="16" /> 0 (850) 000 00 00 · Hafta içi 09:00–18:00</p>
         <ul class="app-footer__payments" aria-label="Ödeme yöntemleri">
           <li v-for="p in payments" :key="p" class="app-footer__payment">{{ p }}</li>
@@ -100,7 +100,7 @@ const year = new Date().getFullYear()
 
     <div class="app-footer__bottom">
       <p class="container">
-        © {{ year }} kitapklon · Eğitim amaçlı ön yüz klonudur; bkmkitap.com ile bir bağlantısı yoktur. Ürün,
+        © {{ year }} BKM Kitap Klon · Eğitim amaçlı ön yüz klonudur; bkmkitap.com ile bir bağlantısı yoktur. Ürün,
         yazar ve yayınevi adları kurmacadır.
       </p>
     </div>

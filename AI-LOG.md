@@ -204,3 +204,11 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Mobilde yatay bilgi menüsünde etkin sayfa ekran dışında kalıyordu → yüklenince görünür alana kaydırılıyor.
   - Önceki adımlardan kalan: breadcrumb `<ol>` varsayılan girintisiyle 40px içeriden başlıyordu → sıfırlandı.
 - **Doğrulama:** typecheck ve `api:test` (41/41) temiz. Geçici bir kopyada `nuxt build`: 7 sayfanın hepsi statik HTML üretti, kategori menüsü HTML'de. Tarayıcıda: boş form (5 hata, ilk alana odak), hatalı e-posta, başarılı gönderim, SSS araması, şehir süzgeci, `/urun/yok` → "Ürün bulunamadı" → ana sayfaya dönüş. 375px'te denenen sayfalarda yatay taşma yok, hidrasyon uyarısı yok. `nuxt generate` ve 500 ekranı ayrıca denenmedi (Adım 17).
+
+## #13: Görünen adın değiştirilmesi
+- **Tarih:** 19.12.2026
+- **Amaç:** Yapay zekanın Adım 4'te seçtiği "kitapklon" adını "BKM Kitap Klon" yapmak
+- **İstem (özet):** "projedeki görünen adı BKM Kitap Klon olarak değiştirir misin"
+- **Çıktı:** Logo yazısı, footer, giriş düzeni, bilgi sayfaları ve örnek e-posta adresi güncellendi; sekme başlıkları zaten bu addaydı.
+- **Kararlar:** Gereksinim PDF'i logo, fotoğraf ve metin kopyalamayı yasaklıyor, adla ilgili bir madde yok; logo yine kendi çizimimiz. `kitapklon:*` depolama anahtarları görünmediği ve değişirse kayıtlı sepetler kaybolacağı için korundu.
+- **Kontrolde yakalanan:** 320px genişlikte header 32px taşıyordu → çok dar ekranda logo yazısı küçülüyor, slogan gizleniyor.

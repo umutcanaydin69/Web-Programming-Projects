@@ -17,7 +17,7 @@
         <slot />
       </div>
     </main>
-    <footer class="layout-auth__footer">© {{ new Date().getFullYear() }} kitapklon · Eğitim amaçlı ön yüz klonu</footer>
+    <footer class="layout-auth__footer">© {{ new Date().getFullYear() }} BKM Kitap Klon · Eğitim amaçlı ön yüz klonu</footer>
     <ToastContainer />
   </div>
 </template>

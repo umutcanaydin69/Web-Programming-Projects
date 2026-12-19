@@ -9,7 +9,7 @@ useSeoMeta({
 
 // Kurmaca bilgiler (footer ile aynı)
 const channels: Array<{ icon: IconName; label: string; value: string }> = [
-  { icon: 'mail', label: 'E-posta', value: 'destek@kitapklon.example' },
+  { icon: 'mail', label: 'E-posta', value: 'destek@bkmkitapklon.example' },
   { icon: 'phone', label: 'Müşteri hizmetleri', value: '0 (850) 000 00 00' },
   { icon: 'info', label: 'Çalışma saatleri', value: 'Hafta içi 09:00–18:00' },
 ]
