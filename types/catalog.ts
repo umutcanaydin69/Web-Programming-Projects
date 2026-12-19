@@ -145,6 +145,8 @@ export type ProductSort =
 
 /** `GET /api/products` sorgu parametreleri */
 export interface ProductFilters {
+  /** Virgülle ürün kimlikleri (favoriler sayfası güncel fiyat ve stoku bununla alır) */
+  ids?: string
   category?: string
   /** Virgülle birden fazla yayınevi: "a-yayinlari,b-kitap" */
   publisher?: string

@@ -90,10 +90,12 @@ let failed = 0
 // Örnek veriden bir slug alıp detay uçlarını da dene
 const first = arr((await getJson('/products?limit=1')).body)[0]
 const slug = String(field(first, 'slug'))
+const productId = String(field(first, 'id'))
 const campaignSlug = String(field(arr((await getJson('/campaigns?status=all')).body)[0], 'slug'))
 const publisherSlug = String(field(arr((await getJson('/publishers')).body)[0], 'slug'))
 const authorSlug = String(field(arr((await getJson('/authors')).body)[0], 'slug'))
 checks.push(
+  { path: `/products?ids=${productId},olmayan`, status: 200, verify: (b) => (arr(b).length === 1 ? undefined : 'yalnızca istenen ürün dönmeli') },
   { path: `/products/${slug}`, status: 200 },
   { path: `/products/${slug}/similar`, status: 200 },
   { path: `/products/${slug}/reviews?sort=rating-desc`, status: 200 },

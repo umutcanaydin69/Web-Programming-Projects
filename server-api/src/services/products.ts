@@ -22,6 +22,7 @@ export function parseProductFilters(query: Record<string, unknown>): Required<Pi
     page: queryInt(query.page, 'page', { min: 1, max: 1000, fallback: 1 }),
     limit: queryInt(query.limit, 'limit', { min: 1, max: 60, fallback: 24 }),
   }
+  const ids = queryString(query.ids)
   const category = queryString(query.category)
   const publisher = queryString(query.publisher)
   const author = queryString(query.author)
@@ -34,6 +35,7 @@ export function parseProductFilters(query: Record<string, unknown>): Required<Pi
   if (minPrice !== undefined && maxPrice !== undefined && minPrice > maxPrice) {
     throw new ApiError(400, 'BAD_REQUEST', '"minPrice", "maxPrice" değerinden büyük olamaz')
   }
+  if (ids) filters.ids = ids
   if (category) filters.category = category
   if (publisher) filters.publisher = publisher
   if (author) filters.author = author
@@ -58,8 +60,10 @@ export function matchesQuery(p: Product, q: string): boolean {
 
 /** Bağlam filtreleri: sonuç kümesini belirler, facet'ler bunun üzerinden hesaplanır. */
 function applyContextFilters(list: readonly Product[], f: ProductFilters): Product[] {
+  const ids = splitList(f.ids)
   return list.filter(
     (p) =>
+      (ids.length === 0 || ids.includes(p.id)) &&
       (!f.category || p.categoryPath.includes(f.category)) &&
       (!f.type || p.type === f.type) &&
       (!f.q || matchesQuery(p, f.q)),
