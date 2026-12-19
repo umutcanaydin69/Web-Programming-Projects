@@ -96,8 +96,11 @@ Mini sepet çekmecesi · Mobil menü · Mobil filtre paneli · Adres ekle/düzen
 ### Molecules (hedef 12, plan 16)
 `SearchBar, ProductPrice (eski/yeni fiyat + indirim %), QuantitySelector, FormField, Breadcrumb, CartItem, Pagination, SortSelect, FilterGroup, RatingSummary, AddressCard, ToastItem, StepIndicator, CategoryTile, ReviewItem, EmptyState`
 
-### Organisms (hedef 8, plan 18)
-`AppHeader, AppFooter, MegaMenu, MobileMenu, HeroCarousel, ProductCard, ProductGrid, ProductCarousel (vitrin), ProductGallery, FilterSidebar, MiniCartDrawer, CheckoutSummary, ReviewList, AccountSidebar, LoginModal, QuickViewModal, AddressFormModal, ToastContainer`
+### Organisms (hedef 8, plan 23)
+✅ Adım 6 (19): `AppHeader, MegaMenu, MobileMenu, MobileTabBar, AppFooter, ScrollToTopButton, ToastContainer, MiniCartDrawer, HeroCarousel, ProductCard, ProductGrid, ProductCarousel, PublisherLogoSlider, AdvantagesStrip, FilterSidebar, ProductGallery, ReviewList, StickyAddToCartBar, AccountSidebar`
+Kullanıldıkları adımda: `CheckoutSummary` (14), `LoginModal, QuickViewModal, AddressFormModal` (16)
+
+Adım 6'da eklenen moleküller: `SideDrawer, CarouselTrack` (toplam 22)
 
 ---
 

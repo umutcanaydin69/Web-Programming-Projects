@@ -87,3 +87,27 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - `TabSwitcher`'da `useId()` bir `computed` içinde çağrılmıştı (setup dışı) → setup seviyesine alındı.
 - **Ajan hatası (önemli):** Ajan bir dosyayı PowerShell `Get-Content`/`Set-Content` ile düzenledi; Windows PowerShell 5.1 BOM'suz UTF-8'i ANSI sanıp Türkçe karakterleri bozdu ("Bileşen" → "BileÅŸen"). Tarayıcı kontrolünde fark edildi, dosya git'ten geri alınıp değişiklikler editörle yeniden yapıldı; tüm proje bozuk karakter için tarandı. Kural `AGENTS.md`'ye eklendi.
 - **Doğrulama:** typecheck temiz, `npm run api:test` 35/35; tüm molekül etkileşimleri tarayıcıda denendi; 375px ve 1280px'te yatay taşma yok; hidrasyon uyarısı yok.
+
+## #7: Organizmalar ve layout'lar (Adım 6)
+- **Tarih:** 19.12.2026
+- **Amaç:** Sitenin iskeletini görünür kılmak: header/footer, ürün kartı ve listeleme parçaları, 4 layout
+- **İstem (özet):** "Push et ve Adım 6'ya geç"
+- **Çıktı:**
+  - 19 organizma: `AppHeader, MegaMenu, MobileMenu, MobileTabBar, AppFooter, ScrollToTopButton, ToastContainer, MiniCartDrawer, HeroCarousel, ProductCard, ProductGrid, ProductCarousel, PublisherLogoSlider, AdvantagesStrip, FilterSidebar, ProductGallery, ReviewList, StickyAddToCartBar, AccountSidebar`
+  - 2 yeni molekül: `SideDrawer` (mini sepet, mobil menü, mobil filtre için ortak çekmece) ve `CarouselTrack` (scroll-snap kaydırıcı)
+  - 4 layout: `default`, `auth`, `checkout` (adım göstergesi rotadan hesaplanır), `account` (hesap menüsü)
+  - `stores/ui.ts`: çekmece/menü/bildirim durumu. Plan Adım 7 diyordu; ürün kartındaki "sepete ekle" ile header'daki mini sepet birbirinden uzak olduğu için ortak durum şimdiden gerekti.
+  - `/bilesen-vitrini/organizmalar`: organizmaları **gerçek API verisiyle** gösterir; aynı sayfayı 4 layout ile görüntüleme düğmeleri var (`setPageLayout`).
+- **Kararlar:**
+  - Sepet/favori/kullanıcı verisi henüz store'da yok; ilgili organizmalar şimdilik prop alıp olay yayıyor (`add-to-cart`, `toggle-favorite`). Adım 7/12/13'te store'lara bağlanacak.
+  - Header, kategori ağacını `useFetch` ile `category-tree` anahtarıyla çekiyor; mega menü ve mobil menü aynı veriyi paylaşıyor (tek istek). Arama önerileri 300 ms gecikmeli ve eski yanıt yenisinin üstüne yazmıyor. Adım 7'de `useApi`/`useDebounce` composable'larına taşınacak.
+  - Çekmece erişilebilirliği: `role="dialog"`, Esc ile kapanma, Tab odağının panelde dönmesi, kapanınca odağın açan düğmeye geri dönmesi, açıkken sayfa kaydırma kilidi.
+  - Ürün kartında fiyat şeridi aynı zamanda "Sepete Ekle" düğmesi (hedef sitedeki davranış); ekran okuyucu için "X sepete ekle, 69,93 TL" etiketi.
+- **Tarayıcıda yakalanan hatalar:**
+  - Mobil banner görselleri 3:2 iken kaydırıcı 4:5 kırpıyordu, başlık yazısı kesiliyordu → oran düzeltildi.
+  - Yayınevi logoları (2:1) kare kutuya sığdırılınca çok küçük kalıyordu → oran 2:1.
+  - Vitrin sayfasında mobilde 67px yatay taşma (ızgara sütunu `min-width: auto`, sekme bağlantıları sarmıyordu) → `minmax(0, 1fr)` ve `flex-wrap`.
+  - Filtre panelindeki yapışkan "Filtreyi Uygula" çubuğu fiyat "Uygula" düğmesinin üstüne biniyordu → yapışkanlık kaldırıldı.
+  - Bildirimler header ikonlarının, "yukarı çık" düğmesi sabit sepet çubuğunun üstüne biniyordu → konumlar kaydırıldı.
+- **Yanıltıcı test bulgusu:** Bildirimler ekranda kalıyor gibi göründü. İnceleyince store'dan 4 sn sonra silindikleri, yalnızca çıkış animasyonunun bitmediği görüldü: test paneli arka planda olduğu için `requestAnimationFrame` hiç çalışmıyordu. Kod değiştirilmedi; ders: animasyonlu davranışı test ortamında görsel değil, durum (store) üzerinden doğrulamak.
+- **Doğrulama:** typecheck temiz; mega menü, mini sepet (Esc + odak geri dönüşü), mobil menü (alt kategori açma), filtre uygula/temizle, yorum sıralama, favori/sepete ekle bildirimleri ve 4 layout tarayıcıda denendi; 375px ve 1280px'te yatay taşma yok; hidrasyon uyarısı ve konsol hatası yok. Ürün/yayınevi sayfaları henüz olmadığı için Vue Router "No match" uyarıları beklenen durum (Adım 8–10).
