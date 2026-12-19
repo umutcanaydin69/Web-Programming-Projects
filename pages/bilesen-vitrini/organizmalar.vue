@@ -40,17 +40,7 @@ const tabProducts = computed<Product[]>(() => {
   return showcaseTab.value === 'newArrivals' ? h.newArrivals : showcaseTab.value === 'discounted' ? h.discounted : h.bestSellers
 })
 
-// --- Sepet/favori olayları (Adım 13'te store'a bağlanacak) ---
-const favoriteIds = ref<string[]>([])
-function toggleFavorite(p: Product): void {
-  const has = favoriteIds.value.includes(p.id)
-  favoriteIds.value = has ? favoriteIds.value.filter((id) => id !== p.id) : [...favoriteIds.value, p.id]
-  ui.showToast({ type: 'info', message: has ? `"${p.title}" favorilerden çıkarıldı.` : `"${p.title}" favorilere eklendi.` })
-}
-function addToCart(p: Product): void {
-  ui.showToast({ type: 'success', title: 'Sepete eklendi', message: `"${p.title}" sepetinize eklendi.` })
-}
-
+const { addToCart } = useCart()
 const gridLoading = ref(false)
 
 // --- Filtre paneli ---
@@ -121,9 +111,6 @@ const demoCartOpen = ref(false)
         <ProductCarousel
           :products="tabProducts"
           label="Ürün vitrini"
-          :favorite-ids="favoriteIds"
-          @add-to-cart="addToCart"
-          @toggle-favorite="toggleFavorite"
         />
       </div>
     </section>
@@ -136,10 +123,7 @@ const demoCartOpen = ref(false)
       <ProductGrid
         :products="home?.discounted.slice(0, 8) ?? []"
         :loading="gridLoading"
-        :favorite-ids="favoriteIds"
         :eager-count="0"
-        @add-to-cart="addToCart"
-        @toggle-favorite="toggleFavorite"
       />
     </section>
 
@@ -201,7 +185,7 @@ const demoCartOpen = ref(false)
         </AppButton>
       </div>
       <div class="showcase__narrow">
-        <AccountSidebar display-name="Deniz Yılmaz" email="deniz@ornek.example" @logout="ui.showToast({ message: 'Çıkış yapıldı (örnek).' })" />
+        <AccountSidebar />
       </div>
       <SideDrawer v-model:open="demoCartOpen" title="Sepetim (örnek)" close-position="left">
         <ul class="showcase__stack">
