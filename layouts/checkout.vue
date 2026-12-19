@@ -2,13 +2,19 @@
 // Ödeme akışı: sade header (logo + güvenli ödeme), adım göstergesi ve içerik. Menü/footer yok, odak ödemede.
 const route = useRoute()
 
-const steps = [
+const finished = computed(() => route.path.startsWith('/siparis-onay'))
+
+const stepList = [
   { label: 'Adres', to: '/odeme/adres' },
   { label: 'Kargo', to: '/odeme/kargo' },
   { label: 'Ödeme', to: '/odeme/odeme' },
 ]
+// Sipariş verildikten sonra adımlara geri dönülemez, bu yüzden bağlantılar kaldırılır
+const steps = computed(() => (finished.value ? stepList.map(({ label }) => ({ label })) : stepList))
 // Mevcut adım rotadan bulunur; bilinmeyen rotada ilk adım sayılır
-const current = computed(() => Math.max(0, steps.findIndex((s) => route.path.startsWith(s.to))))
+const current = computed(() =>
+  finished.value ? stepList.length : Math.max(0, stepList.findIndex((s) => route.path.startsWith(s.to))),
+)
 </script>
 
 <template>
@@ -25,7 +31,7 @@ const current = computed(() => Math.max(0, steps.findIndex((s) => route.path.sta
     <main id="main" class="container layout-checkout__main">
       <slot />
     </main>
-    <footer class="layout-checkout__footer">
+    <footer v-if="!finished" class="layout-checkout__footer">
       <AppLink to="/sepet" variant="muted"><AppIcon name="chevron-left" :size="14" /> Sepete dön</AppLink>
     </footer>
     <ToastContainer />
