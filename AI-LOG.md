@@ -51,3 +51,18 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Tipler hem Express (NodeNext, uzantı zorunlu) hem Nuxt (bundler) çözümlemesinde derlensin diye `export type * from './api.js'` biçimi seçildi.
   - PowerShell `Set-Content -Encoding utf8` tsconfig dosyasına BOM ekledi; temizlendi. Git'in CRLF uyarıları için `.gitattributes` (LF) eklendi.
   - Kampanya uçlarında ürün id listesi yerine `productCount` dönen `CampaignSummary` tipi ayrıldı (gereksiz veri taşınmasın diye).
+
+## #5: Atom bileşenleri (Adım 4)
+- **Tarih:** 19.12.2026
+- **Amaç:** Tasarım tokenlarına dayanan, store/API'siz 18 atom bileşeni
+- **İstem (özet):** "GitHub'a push yap ve ardından Adım 4'e başla"
+- **Çıktı:**
+  - 18 atom: `AppButton, AppInput, AppTextarea, AppSelect, AppCheckbox, AppRadio, AppIcon, AppBadge, AppTag, AppRating, AppPrice, AppSpinner, AppSkeleton, AppImage, AppLink, AppLogo, AppDivider, AppHeading`
+  - `utils/icons.ts`: projeye özgü çizilmiş 42 ikonluk SVG seti (hazır ikon kütüphanesi yok); `utils/format.ts`: `formatPrice` ("1.234,50 TL"), `formatDate`, `formatCount`
+  - `/bilesen-vitrini`: tüm atomları durum ve varyantlarıyla gösteren katalog sayfası (sunumda kullanılacak, `noindex`)
+- **Değerlendirme / kararlar:**
+  - Form atomları `defineModel` (Vue 3.5) ile `v-model` destekliyor; `inheritAttrs: false` ile `id`, `name`, `aria-*` doğrudan `<input>`'a geçiyor. Etiket ve hata mesajı bilerek atomda değil, Adım 5'teki `FormField` molekülünde olacak.
+  - Erişilebilirlik: şifre göster düğmesi `aria-pressed`, puan verme `radiogroup`, eski fiyat `<del>` + gizli "Eski fiyat" metni, dekoratif ikonlar `aria-hidden`.
+  - Logo hedef sitenin logosu değil; projeye özgü "kitapklon" kelime markası çizildi.
+- **Yakalanan hata:** Tarayıcı testinde bozuk görselin yedek görsele (`placeholder.svg`) geçmediği görüldü. Sebep: SSR ile gelen `<img>` Vue hidrasyonundan önce hata verirse `@error` dinleyicisi kaçırılıyor. `onMounted`'da `complete && naturalWidth === 0` kontrolü eklendi ve tarayıcıda doğrulandı.
+- **Doğrulama:** typecheck temiz; vitrin sayfasında puan verme, şifre göster/gizle, etiket kaldırma, checkbox ve yükleniyor durumu tarayıcıda denendi; 375px mobil genişlikte yatay taşma yok; hidrasyon uyarısı yok.
