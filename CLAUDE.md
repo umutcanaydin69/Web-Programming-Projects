@@ -17,7 +17,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - **Tipler** tek yerde: `types/` (front-end ve Express ortak), `import type { … } from '~/types'`.
 - **API:** `plugins/api.ts` → `$api`; SSR veri için `useApi` / `useProducts`. Yanıtlar `{ data }`, `{ data, meta }`, hata `{ error: { code, message } }`.
 - **Store'lar:** `ui, cart, favorites, catalog, auth, checkout`. Store yalnızca veri tutar; bildirim/mini sepet kararı `useCart`, `useFavorites` composable'larında.
-- **Kalıcılık:** sepet/favori `localStorage`, ödeme taslağı `sessionStorage`. Geri yükleme `plugins/persisted-state.client.ts`'te **hidrasyon bittikten sonra** (`app:suspense:resolve`). Kart bilgisi hiçbir yere yazılmaz.
+- **Kalıcılık:** sepet/favori `localStorage`, ödeme taslağı `sessionStorage`. Geri yükleme `plugins/persisted-state.client.ts`'te **hidrasyon bittikten sonra** (`app:suspense:resolve`). Girişlide sepet/favori ayrıca Firestore'a eşitlenir: `plugins/user-data-sync.client.ts` + `utils/cloud-sync.ts` (misafir girişinde birleştirme, çıkışta yerel temizlik). Kart bilgisi hiçbir yere yazılmaz.
 - **Firebase:** SDK yalnızca `plugins/firebase.client.ts`'te, tembel yüklenir: `const { auth, sdk } = await $firebase.auth()` / `$firebase.firestore()`. Giriş/kayıt/çıkış `useAuth`, belge işlemleri `useFirestore`, hata metni `getFirebaseErrorMessage`. `carts|favorites|users/{uid}` tek belge; `addresses|orders|reviews` belgelerinde `userId` zorunlu. Gerçek projede test hesabı açma, emülatör kullan.
 - **Middleware:** `auth`, `guest` (redirect yalnızca site içi yol), `cart-not-empty`, `checkout-step`. `auth.waitUntilReady()` Firebase ilk kontrolünü bekler.
 - **Formlar:** `useFormValidation` + `utils/validators.ts` (`rules.required()`, `rules.email()` …).
@@ -31,12 +31,13 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (19.12.2026)
-Adım 1–12 tamam, 98 commit (son push: Adım 11). 18 atom, 29 molekül, 33 organizma, 4 layout, 6 store, 12 composable, 4 middleware, 21 API ucu.
+Adım 1–13 tamam (son push: Adım 12). 18 atom, 30 molekül, 34 organizma, 4 layout, 6 store, 12 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
 Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `LoginForm` Adım 16 modalında yeniden kullanılacak. `firestore.rules` yazıldı; kullanıcının konsola yapıştırması gerekiyor (yapılana dek Firestore yazmaları reddedilir).
-`/sepet`, `/odeme/*`, `/hesabim` yalnızca iskelet; `/hesabim/*` alt sayfaları henüz yok (404).
+Sepet hazır: `/sepet`, mini sepet, `/hesabim/favorilerim` (ürünler `GET /products?ids=` ile güncel çekilir).
+`/odeme/*`, `/hesabim` yalnızca iskelet; `/hesabim/favorilerim` dışındaki hesap alt sayfaları henüz yok (404).
 
 ## Sıradaki adım
-**Adım 13: Sepet + mini sepet + favoriler**: `/sepet` sayfası, `/hesabim/favorilerim`, girişte misafir sepet/favorilerini Firestore'dakiyle birleştirme, çıkışta yerel sepetin temizlenmesi.
-Sonra: 14 ödeme · 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
+**Adım 14: Ödeme akışı**: adres → kargo → ödeme → `/siparis-onay`, siparişin Firestore `orders`'a yazılması, `CheckoutSummary`.
+Sonra: 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.

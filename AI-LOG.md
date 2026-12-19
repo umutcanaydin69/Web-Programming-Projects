@@ -233,3 +233,23 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Firebase kullanıcısını `User` tipine çeviren kodu üç yere kopyaladım → `toAppUser` içinde birleştirildi.
   - `safeRedirect` yalnızca `//` ile başlayan adresleri engelliyordu; tarayıcılar `/\` ile başlayanı da dış adres sayabildiği için o da engellendi.
 - **Doğrulama:** typecheck temiz; geçici kopyada `nuxt build` başarılı. Emülatörde 50/50 güvenlik kuralı kontrolü (başkasının verisine erişim, uydurma sipariş durumu, 6 puanlık yorum vb. reddediliyor). Tarayıcıda: `/hesabim` → giriş → kayıt → profil belgesi, yenilemede oturumun korunması, girişliyken `/giris` → `/hesabim`, çıkış, hatalı şifre, `redirect=//evil.example` engeli, kayıtlı e-postayla tekrar kayıt, sıfırlama isteği. "Beni hatırla" kapalıyken oturumun bitmesi ve gerçek Firebase projesinde kayıt denenmedi.
+
+## #15: Sepet, mini sepet ve favoriler (Adım 13)
+- **Tarih:** 19.12.2026
+- **Amaç:** Sepet ve favoriler sayfalarını yapmak, girişli kullanıcının listelerini Firestore ile eşitlemek
+- **İstem (özet):** "Bir sonraki adıma geç"
+- **Çıktı:**
+  - `/sepet`: satırlar, sipariş özeti (`CartSummary`), ücretsiz kargo çubuğu (`FreeShippingBar`, mini sepette de var), onaylı "Sepeti Boşalt", çok satan önerileri.
+  - `/hesabim/favorilerim`: kartlar eklendiği andaki değil güncel fiyat ve stokla gösterilir. Bunun için API'ye `GET /products?ids=` filtresi eklendi.
+  - `utils/cloud-sync.ts` + `plugins/user-data-sync.client.ts`: sepet ve favoriler için ortak eşitleme.
+- **Kararlar:**
+  - Yerel liste her zaman çalışır, Firestore'a yazma arka plandadır. Yazılamayan değişiklik "bekliyor" diye işaretlenir ve sonraki değişiklikte, bağlantı gelince veya açılışta yeniden denenir.
+  - Misafir sepeti birleştirilirken aynı ürünün adetleri toplanmaz, büyük olan alınır: yarıda kalıp tekrarlanan birleştirme adedi katlamasın.
+  - Yerel listenin sahibi (uid) saklanır. Böylece sayfa yenilemek yeniden birleştirme yapmaz, çıkışta veya hesap değişince liste bu tarayıcıdan silinir.
+  - Firebase hiç yüklenemezse bu "çıkış yapıldı" sayılmaz (`auth.verified`), sepet silinmez.
+- **Yapay zekanın hataları (kontrolde yakalandı):**
+  - Breadcrumb'a "Ana Sayfa"yı elle ekledim; bileşen zaten eklediği için iki kez çıkacaktı → kaldırıldı.
+  - Adet seçicinin üst sınırı stoktu, store'unki 10: 10 adette "+" düğmesi etkin kalıp hiçbir şey yapmıyordu → `maxQuantity` prop'u.
+  - Adım 6'dan kalan: mobilde hesap menüsü içerik sütununu ekrandan geniş yapıyordu. `scrollWidth` ölçümü 0 taşma gösterdi, sorun ekran görüntüsünde fark edildi → `minmax(0, 1fr)`.
+- **Bilinen sınır:** Aynı hesap iki sekmede veya cihazda aynı anda açıksa canlı eşitleme yoktur; son yazan geçerli olur, diğeri yenilenince güncellenir.
+- **Doğrulama:** typecheck ve `api:test` (42/42) temiz; geçici kopyada `nuxt build` başarılı. Yerel emülatörde: misafir sepeti → ödeme → giriş yönlendirmesi, kayıtta listelerin Firestore'a geçmesi, çıkışta temizlik, mevcut hesapla birleştirme (1 ve 3 adet → 3), başka yerden değişen listenin yenilemede alınması, yazılmadan yenilenen değişikliğin korunması, favorilerde API hatası ve "Tekrar Dene". Hidrasyon uyarısı ve konsol hatası yok. Gerçek Firebase projesinde denenmedi.
