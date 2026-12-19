@@ -1,0 +1,38 @@
+{
+  "name": "bkm-kitap-klon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BKM Kitap e-ticaret sitesinin eğitim amaçlı ön yüz klonu (Nuxt 3 + Express + Firebase)",
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "tsx watch server-api/src/index.ts",
+    "api:start": "tsx server-api/src/index.ts",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck && tsc -p server-api",
+    "postinstall": "nuxt prepare"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "nuxt": "^3.21.11",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "sass": "^1.109.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.3"
+  }
+}
