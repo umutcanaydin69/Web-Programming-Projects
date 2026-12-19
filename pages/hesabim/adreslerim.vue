@@ -7,14 +7,19 @@ const { listAddresses, removeAddress, setDefaultAddress } = useAddresses()
 const toast = useToast()
 const { data: addresses, loading, error, load } = useLoad(listAddresses, 'Adresleriniz yüklenemedi.')
 
-/** 'new': yeni adres formu, Address: düzenleme, null: liste */
-const editing = ref<Address | 'new' | null>(null)
+const ui = useUiStore()
+/** Modalda düzenlenen adres; undefined ise yeni adres */
+const editing = ref<Address>()
 const busyId = ref('')
+
+function openForm(address?: Address): void {
+  editing.value = address
+  ui.openAddressModal()
+}
 
 const find = (id: string): Address | undefined => addresses.value?.find((a) => a.id === id)
 
 async function onSaved(): Promise<void> {
-  editing.value = null
   toast.success('Adresiniz kaydedildi.')
   await load()
 }
@@ -47,11 +52,10 @@ async function onSetDefault(id: string): Promise<void> {
   <section class="addresses">
     <header class="addresses__header">
       <AppHeading :level="1" size="lg">Adreslerim</AppHeading>
-      <AppButton v-if="!editing && addresses?.length" icon-left="plus" @click="editing = 'new'">Yeni Adres</AppButton>
+      <AppButton v-if="addresses?.length" icon-left="plus" @click="openForm()">Yeni Adres</AppButton>
     </header>
 
-    <AddressForm v-if="editing" :address="editing === 'new' ? undefined : editing" cancellable @saved="onSaved" @cancel="editing = null" />
-    <div v-else-if="loading" aria-busy="true"><AppSkeleton height="160px" /></div>
+    <div v-if="loading" aria-busy="true"><AppSkeleton height="160px" /></div>
     <EmptyState v-else-if="error" icon="alert" title="Adresleriniz yüklenemedi" :description="error" action-label="Tekrar Dene" @action="load" />
     <EmptyState
       v-else-if="!addresses?.length"
@@ -59,7 +63,7 @@ async function onSetDefault(id: string): Promise<void> {
       title="Kayıtlı adresiniz yok"
       description="Adres ekleyerek siparişlerinizi daha hızlı tamamlayabilirsiniz."
       action-label="Adres Ekle"
-      @action="editing = 'new'"
+      @action="openForm()"
     />
     <ul v-else class="addresses__list">
       <li v-for="address in addresses" :key="address.id">
@@ -67,12 +71,14 @@ async function onSetDefault(id: string): Promise<void> {
           :address="address"
           editable
           :busy="busyId === address.id"
-          @edit="(id) => (editing = find(id) ?? null)"
+          @edit="(id) => openForm(find(id))"
           @remove="onRemove"
           @set-default="onSetDefault"
         />
       </li>
     </ul>
+
+    <AddressFormModal :address="editing" @saved="onSaved" />
   </section>
 </template>
 

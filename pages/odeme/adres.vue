@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Address } from '~/types'
 
-// Ödeme 1. adım: kayıtlı adreslerden seçim veya yeni adres.
+// Ödeme 1. adım: kayıtlı adreslerden seçim veya yeni adres. Hiç adres yoksa form doğrudan sayfadadır.
 const checkout = useCheckoutStore()
 const { listAddresses } = useAddresses()
 
@@ -9,7 +9,7 @@ const addresses = ref<Address[]>([])
 const selectedId = ref('')
 const loading = ref(true)
 const loadError = ref('')
-const adding = ref(false)
+const ui = useUiStore()
 
 async function load(): Promise<void> {
   loading.value = true
@@ -28,7 +28,6 @@ async function load(): Promise<void> {
 void load()
 
 async function onSaved(address: Address): Promise<void> {
-  adding.value = false
   checkout.setAddress(address)
   await load()
 }
@@ -52,7 +51,7 @@ async function onContinue(): Promise<void> {
       <AppButton variant="outline" @click="load">Tekrar Dene</AppButton>
     </template>
 
-    <AddressForm v-else-if="adding || addresses.length === 0" :cancellable="addresses.length > 0" @saved="onSaved" @cancel="adding = false" />
+    <AddressForm v-else-if="addresses.length === 0" @saved="onSaved" />
 
     <template v-else>
       <div class="address-step__list" role="radiogroup" aria-label="Teslimat adresi">
@@ -68,10 +67,12 @@ async function onContinue(): Promise<void> {
         />
       </div>
       <div class="address-step__actions">
-        <AppButton variant="outline" size="lg" icon-left="plus" @click="adding = true">Yeni Adres Ekle</AppButton>
+        <AppButton variant="outline" size="lg" icon-left="plus" @click="ui.openAddressModal()">Yeni Adres Ekle</AppButton>
         <AppButton size="lg" icon-right="chevron-right" @click="onContinue">Kargoya Geç</AppButton>
       </div>
     </template>
+
+    <AddressFormModal @saved="onSaved" />
   </section>
 </template>
 
