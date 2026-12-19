@@ -113,7 +113,7 @@ const toasts = ref([
 <template>
   <div class="showcase">
     <p class="showcase__intro">
-      20 molekül. Atomları birleştirir, yalnızca prop/emit/v-model ile konuşur; store veya API çağırmaz.
+      22 molekül. Atomları birleştirir, yalnızca prop/emit/v-model ile konuşur; store veya API çağırmaz.
     </p>
 
     <section class="showcase__section">

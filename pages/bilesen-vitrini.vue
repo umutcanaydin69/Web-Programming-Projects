@@ -1,8 +1,9 @@
 <script setup lang="ts">
-// İç içe rota: /bilesen-vitrini (atomlar) ve /bilesen-vitrini/molekuller alt sayfaları bu sayfanın <NuxtPage> alanında açılır.
+// İç içe rota: /bilesen-vitrini (atomlar), /molekuller ve /organizmalar alt sayfaları bu sayfanın <NuxtPage> alanında açılır.
 const sections = [
   { to: '/bilesen-vitrini', label: 'Atomlar', count: 18 },
-  { to: '/bilesen-vitrini/molekuller', label: 'Moleküller', count: 20 },
+  { to: '/bilesen-vitrini/molekuller', label: 'Moleküller', count: 22 },
+  { to: '/bilesen-vitrini/organizmalar', label: 'Organizmalar', count: 19 },
 ]
 </script>
 
@@ -40,6 +41,7 @@ const sections = [
 
   &__nav {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--space-2);
   }
 
