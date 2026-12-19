@@ -147,3 +147,19 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - 12 ana kategori mobilde 2 sütunlu ızgarada 6 satır tutuyordu → yatay kaydırıcıya (`CarouselTrack`) çevrildi.
 - **Doğrulama:** typecheck temiz. `curl` ile sunucu HTML'inde ürün kartları, kampanya başlığı ve `og:description` var (SSR). Tarayıcıda 375px ve 1280px'te yatay taşma yok, sekme tıklama ve ok tuşu geçişi çalışıyor, hidrasyon uyarısı yok. Kategori/ürün/kampanya sayfaları henüz olmadığından Vue Router "No match" uyarıları beklenen durum (Adım 9–10).
 
+## #10: Kategori, arama ve filtre paneli (Adım 9)
+- **Tarih:** 19.12.2026
+- **Amaç:** Listeleme sayfalarını SSR olarak kurmak; filtre, sıralama ve sayfalamayı paylaşılabilir hâle getirmek
+- **İstem (özet):** "Push et, Adım 9'a geç"
+- **Çıktı:**
+  - `composables/useListingQuery.ts`: yayınevi/yazar (virgülle çoklu), fiyat aralığı, stok, sıralama ve sayfa URL sorgusundan okunur ve oraya yazılır.
+  - `ProductListing` organizması: masaüstünde solda `FilterSidebar`, mobil/tablette "Filtrele (n)" düğmesiyle `SideDrawer`; sonuç sayısı, `SortSelect`, `ProductGrid`, bağlantılı `PaginationNav`.
+  - Sayfalar: `/kategori/:slug` (breadcrumb, açıklama, alt kategoriler, yoksa 404), `/arama` (`noindex, follow`; 2 karakterden kısa terimde istek atılmaz), `/cok-satanlar` (varsayılan sıralama en çok satan), `/kategoriler` (kategori ağacı, header ile aynı `category-tree` anahtarı → ek istek yok).
+- **Kararlar:**
+  - Tek doğruluk kaynağı URL: yenileme, geri tuşu ve bağlantı paylaşımı aynı listeyi verir; sunucu da aynı sorguyla render eder. Filtre/sıralama değişince sayfa 1'e dönülür; varsayılan sıralama ve `page=1` sorgudan silinir (temiz URL).
+  - Sayfalama düğme değil gerçek `<a href="?page=2">`: arama motorları sonraki sayfaları gezebilir.
+  - Sayfanın bağlam filtresi (`{ category }`, `{ q }`) `computed` olarak verilir; şablonda satır içi nesne verilseydi her render'da yeni nesne oluşup gereksiz yeniden istek riski doğardı.
+  - Arama sayfasında filtre panelindeki kategoriler kategori sayfasına değil `?q=…&category=…`'ya gider: terim korunarak arama daraltılır.
+- **Yapay zekanın hatası:** `vue-router`'ın `LocationQuery[string]` tipini parametre tipi olarak kullandım; `noUncheckedIndexedAccess` açık olduğu için `undefined` içeren değerler kabul edilmedi ve `navigateTo`'nun dönüş tipi `Promise` varsayıldı → typecheck yakaladı; açık `QueryValue` tipi ve `async/await` ile düzeltildi.
+- **Doğrulama:** typecheck temiz. SSR: `/kategori/yok-boyle` 404 dönüyor, arama HTML'inde sonuçlar ve `noindex` var. Tarayıcıda (1280px): sayfa 2'ye geçiş, yayınevi filtresi (28 → 7 ürün, sayfa sıfırlanıyor), fiyata göre sıralama, geri tuşuyla önceki duruma dönüş, aramada kategori daraltma (11 → 5). 375px'te filtre çekmecesi açılıp uygulanıyor, kapanınca sayfa kilidi kalkıyor, yatay taşma yok. Hidrasyon uyarısı ve konsol hatası yok.
+
