@@ -31,7 +31,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (20.12.2026)
-Adım 1–17 ve 19 tamam (son push: Adım 17). 18 atom, 37 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
+Adım 1–17 ve 19 tamam (son push: Adım 19). 18 atom, 37 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
 Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
