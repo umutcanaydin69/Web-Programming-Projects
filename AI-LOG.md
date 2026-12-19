@@ -271,3 +271,24 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - İki test kurgum yanlıştı: `disableNetwork` transaction isteklerini durdurmadı (sipariş gerçekten yazıldı), ilk "yanıt kaybı" denemesinde yetki başlığı eksikti (403). İkisi de istek düzeyinde yeniden kuruldu.
 - **Bilinen sınır:** Tutarlar tarayıcıda hesaplanır; güvenlik kuralları fiyatı API ile karşılaştıramaz. Gerçek bir mağazada siparişi sunucu oluşturmalıdır.
 - **Doğrulama:** typecheck ve `api:test` (42/42) temiz; geçici kopyada `nuxt build` başarılı. Yerel emülatörde: adım atlama engeli, boş ve hatalı formlar, ücretsiz kargo, mağaza seçimi, kartlı ve havaleli sipariş, bağlantı kesintisinde hata ve korunan sepet, yanıtı kaybolan istekte tek sipariş, sipariş sonrası boşalan sepet, onay sayfasının yenilenmesi, başka kullanıcının siparişi görememesi. Kart numarası depoda ve siparişte aranıp bulunmadı. 375px'te taşma yok. Gerçek Firebase projesinde denenmedi.
+
+## #17: Hesabım alanı ve yorum yazma (Adım 15)
+- **Tarih:** 19.12.2026
+- **Amaç:** Profil, siparişler, adresler ve yorumlar sayfalarını yapmak, ürün sayfasında yorum yazmayı açmak
+- **İstem (özet):** "Bir sonraki adıma geç"
+- **Çıktı:**
+  - `/hesabim` (ad, telefon, şifre değiştirme), `/hesabim/siparislerim` ve `/:id` (durum geçmişi, iptal), `/hesabim/adreslerim` (ekle, düzenle, sil, varsayılan), `/hesabim/yorumlarim` (düzenle, sil).
+  - Organizmalar `ProfileForm`, `PasswordChangeForm`, `ReviewForm`, `OrderDetails` (sipariş onayıyla ortak); moleküller `ConfirmButton`, `OrderCard`, `OrderTimeline`; composable `useReviews`, `useLoad`.
+  - `firestore.rules`: yorum kuralları sıkılaştırıldı. **Güncel dosya Firebase konsoluna yeniden yapıştırılmalı.**
+- **Kararlar:**
+  - Yorum belgesinin kimliği kullanıcı + üründür ve bunu kurallar da zorunlu tutar: bir kullanıcı bir ürüne tek yorum yazar, ikinci yazış öncekini günceller.
+  - Yorumlar herkese açık okunduğu için tam soyadı veritabanına hiç yazılmaz ("Ayşe Nur D.").
+  - Ürün sayfasında Firestore ancak yorumlar bölümüne yaklaşılınca yüklenir; ulaşılamazsa API'nin örnek yorumları yine görünür.
+  - Varsayılan adres silinince sıradaki adres aynı işlemde varsayılan olur. Düzenlenen veya silinen adres yarım kalan ödeme taslağına da yansır.
+  - Şifre değişikliği mevcut şifreyi ister. E-posta değiştirme eklenmedi (doğrulama e-postası gerektirir).
+- **Yapay zekanın hataları (yakalanan):**
+  - Durum geçmişinde `ol` listesinin tarayıcı girintisi kalmıştı (genel stil yalnızca `ul`'u sıfırlıyor); ekran görüntüsünde fark edildi.
+  - Uygulama içi geçişte yorumların gelmemesini önce kod hatası sandım; ölçünce testin sayfayı, yönlendirici başa sarmadan önce kaydırdığı anlaşıldı. Kod değişmedi.
+  - Önceki adımlardan kalan: hesap menüsünde uzun e-posta karttan taşıyordu → düzeltildi.
+- **Bilinen sınır:** Yorum yazmak için ürünü satın almış olma şartı yok. Ürün kartlarındaki ve ürün başlığındaki puan API'den gelir, kullanıcı yorumları yalnızca yorumlar bölümündeki ortalamaya katılır. Sipariş durumunu ilerletecek bir yönetim ekranı olmadığından siparişler "Sipariş alındı"da kalır.
+- **Doğrulama:** typecheck, `api:test` (42/42) ve geçici kopyada `nuxt build` başarılı. Emülatörde 60/60 güvenlik kuralı kontrolü. Tarayıcıda: hatalı ve geçerli profil/şifre, yeni şifreyle giriş, 3 adresle ekleme/düzenleme/silme/varsayılan, sipariş verme ve iptal, sayfa açıkken hazırlanmaya başlayan siparişte iptalin reddi, yorum yazma/düzenleme/silme, HTML içeren yorumun metin olarak gösterilmesi, misafirin giriş sonrası forma dönmesi, bağlantı yokken hata ve "Tekrar Dene". Hidrasyon uyarısı yok. Gerçek Firebase projesinde denenmedi.

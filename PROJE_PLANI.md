@@ -211,7 +211,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 | **12** | Firebase kurulumu + auth store + giriş/kayıt/şifre sıfırlama + middleware | ✅ Giriş çalışıyor | Firebase projesini oluştur, `.env` doldur, `firestore.rules`'u konsola yapıştır |
 | **13** | Sepet + mini sepet + favoriler (Firestore senkronu) | ✅ | |
 | **14** | Ödeme akışı (adres → kargo → ödeme → onay) | ✅ Sipariş Firestore'a yazılıyor | |
-| **15** | Hesabım alanı (profil, siparişler, adresler, favoriler, yorumlar) + yorum yazma | | |
+| **15** | Hesabım alanı (profil, siparişler, adresler, favoriler, yorumlar) + yorum yazma | ✅ | Güncel `firestore.rules`'u konsola yapıştır |
 | **16** | Modallar: giriş, hızlı önizleme, adres; toast; mobil menü | | |
 | **17** | Cila: responsive, skeleton/hata/boş durumlar, hidrasyon & konsol temizliği, `nuxt build` + `nuxt generate` | Kontrol listesi yeşil | |
 | **18** | Bonus: Vitest testleri, Lighthouse ≥80, erişilebilirlik, karanlık tema | +puan | |

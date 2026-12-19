@@ -31,14 +31,15 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (19.12.2026)
-Adım 1–14 tamam (son push: Adım 13). 18 atom, 32 molekül, 37 organizma, 4 layout, 6 store, 14 composable, 4 middleware, 21 API ucu.
+Adım 1–15 tamam (Adım 15 push edilmedi). 18 atom, 35 molekül, 41 organizma, 4 layout, 6 store, 16 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
-Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `LoginForm` Adım 16 modalında yeniden kullanılacak. `firestore.rules` yazıldı; kullanıcının konsola yapıştırması gerekiyor (yapılana dek Firestore yazmaları reddedilir).
+Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `LoginForm` Adım 16 modalında yeniden kullanılacak. `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
 Sepet hazır: `/sepet`, mini sepet, `/hesabim/favorilerim` (ürünler `GET /products?ids=` ile güncel çekilir).
 Ödeme hazır: `/odeme/adres|kargo|odeme`, `/siparis-onay/:id`. Adres `useAddresses`, sipariş `useOrders`; ikisi de `useFirestore().writeNow` ile yazar (çevrimdışıyken sıraya almaz, hata verir).
-`/hesabim` yalnızca iskelet; `/hesabim/favorilerim` dışındaki hesap alt sayfaları henüz yok (404).
+Hesabım hazır: `/hesabim` (profil + şifre), `/hesabim/siparislerim` + `/:id` (iptal yalnızca `pending`), `/hesabim/adreslerim`, `/hesabim/yorumlarim`. Firestore'dan okuyan sayfalar `useLoad` kullanır; silme/iptal onayı `ConfirmButton`.
+Yorumlar: kullanıcı yorumları Firestore `reviews`'ta, belge kimliği `{uid}_{productId}` (ürün başına tek yorum), ad `publicName` ile kısaltılır; ürün sayfasında `ProductReviews` bunları API'nin örnek yorumlarıyla birleştirir. `?yorum=yaz` formu açar.
 
 ## Sıradaki adım
-**Adım 15: Hesabım**: profil, siparişlerim (liste + detay, iptal), adreslerim (`useAddresses`'e düzenle/sil/varsayılan), yorumlarım + yorum yazma. Sipariş onayına "Siparişlerim" bağlantısı eklenecek.
-Sonra: 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
+**Adım 16: Modallar**: giriş modalı (`LoginForm` yeniden kullanılır), hızlı önizleme, adres modalı (`AddressForm`); toast ve mobil menü cilası.
+Sonra: 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
