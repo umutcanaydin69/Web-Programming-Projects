@@ -31,7 +31,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (20.12.2026)
-Adım 1–17 tamam (son push: Adım 17). 18 atom, 37 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
+Adım 1–17 ve 19 tamam (son push: Adım 17). 18 atom, 37 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
 Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
@@ -45,4 +45,6 @@ Cila tamam: API hatasında her liste sayfası `EmptyState` + "Tekrar Dene" göst
 
 ## Sıradaki adım
 **Adım 18: Bonus** (Vitest, Lighthouse ≥80, erişilebilirlik, karanlık tema). Lighthouse için aday: Firestore parçasının (577 KB) `prefetch`'ini kapatmak.
-Sonra: 19 README/rapor · 20 video.
+Adım 19 (README, `RAPOR.md`, temiz kurulum testi) 18'den önce yapıldı; sayılar veya eksikler değişirse README tablolarını güncelle.
+Açık eksikler: bilgi ve bazı liste sayfalarında Open Graph yok; test kullanıcısı + örnek sipariş yok.
+Sonra: 20 video.

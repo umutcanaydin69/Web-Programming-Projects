@@ -215,7 +215,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 | **16** | Modallar: giriş, hızlı önizleme, adres; toast; mobil menü | ✅ | |
 | **17** | Cila: responsive, skeleton/hata/boş durumlar, hidrasyon & konsol temizliği, `nuxt build` + `nuxt generate` | Kontrol listesi yeşil | |
 | **18** | Bonus: Vitest testleri, Lighthouse ≥80, erişilebilirlik, karanlık tema | +puan | |
-| **19** | README, RAPOR.md, son AI-LOG kayıtları, temiz kurulum testi (`npm install` sıfırdan) | Teslim paketi | |
+| **19** | README, RAPOR.md, son AI-LOG kayıtları, temiz kurulum testi (`npm install` sıfırdan) | ✅ README, rapor, kurulum testi (Adım 18'den önce yapıldı) | |
 | **20** | Video çekimi + savunma provası | Video | Kayıt |
 
 > Not: Bonus listesindeki "canlı yayın (deploy)" ile telif notundaki "yayımlanmaz" çelişiyor; deploy yapılacaksa hocaya sorulmalı.
@@ -242,21 +242,21 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 
 ## 9. Teslim öncesi kontrol listesi (PDF Ek'i)
 
-- [ ] Hedef site onaylandı
-- [ ] ≥15 sayfa + hedef sitenin tüm sayfaları
-- [ ] ≥4 layout
-- [ ] ≥15 atom, ≥12 molecule, ≥8 organism; bağımlılık yönü doğru
-- [ ] ≥5 store, ≥6 composable
-- [ ] ≥3 middleware, ≥4 dinamik/iç içe rota
-- [ ] routeRules: SSR 6 · SSG 4 · CSR 2
+- [x] Hedef site onaylandı
+- [x] ≥15 sayfa + hedef sitenin tüm sayfaları
+- [x] ≥4 layout
+- [x] ≥15 atom, ≥12 molecule, ≥8 organism; bağımlılık yönü doğru
+- [x] ≥5 store, ≥6 composable
+- [x] ≥3 middleware, ≥4 dinamik/iç içe rota
+- [x] routeRules: SSR 6 · SSG 4 · CSR 2
 - [x] `nuxt build` + `nuxt generate` hatasız, hidrasyon hatası yok
-- [ ] TS strict, açık `any` yok
-- [ ] Express ≥12 uç, filtre/sıralama/sayfalama
+- [x] TS strict, açık `any` yok
+- [x] Express ≥12 uç, filtre/sıralama/sayfalama
 - [ ] Firebase Auth + ≥4 koleksiyon + güvenlik kuralları
 - [ ] Modal/çekmeceler çalışıyor
 - [x] Mobil/tablet/masaüstü kontrol edildi
-- [ ] Gizli anahtar repoda yok, `.env.example` var
-- [ ] AGENTS.md + AI-LOG.md (≥10 kayıt)
-- [ ] README + video + kısa rapor (≤2 sayfa)
-- [ ] ≥50 anlamlı commit
+- [x] Gizli anahtar repoda yok, `.env.example` var
+- [x] AGENTS.md + AI-LOG.md (≥10 kayıt)
+- [ ] README ✅ + kısa rapor ✅ (2 sayfa) + video
+- [x] ≥50 anlamlı commit
 - [ ] Her bölümü açıklayabiliyorum

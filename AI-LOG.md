@@ -325,3 +325,13 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Yapay zekanın hataları (yakalanan):** Üretim sunucusu ilk denemede bütün dinamik sayfalarda 500 verdi. Kod değil kurgu hatasıydı: derleme çıktısını başka klasöre taşımak Nitro'nun mutlak yollu `node_modules` bağlantılarını kırmıştı.
 - **Bilinen sınır:** Firestore SDK'sı tek parça 577 KB'dir; çalıştırılması tembel olsa da tarayıcı her sayfada `prefetch` ile indirir. Statik çıktıda filtre ve sayfalama için API yine gerekir. 320px'te klasik kaydırma çubuğu açıkken üst bölüm 1px taşar (telefonda çubuk yer kaplamaz).
 - **Doğrulama:** typecheck temiz; geçici kopyada `nuxt build` ve `nuxt generate` başarılı (447 rota, 229 HTML). Üretim sunucusunda sayfa kodları, SSR içeriği ve 404; herkese açık sayfalar 320–1440px arasında ölçüldü. Yerel emülatörde kayıt → sepet → adres → kargo → havale → onay → hesap sayfaları. Hata durumları tarayıcıda API istekleri kesilerek denendi. Hidrasyon uyarısı yok. Gerçek telefonda ve gerçek Firebase projesinde denenmedi.
+
+## #20: README, kısa rapor ve temiz kurulum testi (Adım 19)
+- **Tarih:** 20.12.2026
+- **Amaç:** Teslim belgelerini tamamlamak, projenin sıfırdan kurulabildiğini doğrulamak
+- **İstem (özet):** "önce README/rapor" (Adım 18'deki bonuslardan önce)
+- **Çıktı:** `README.md` (seçim gerekçesi, kurulum, sayfa ve render modu tablosu, asgari gereksinim tablosu, bilinen eksikler), `RAPOR.md` (A4'te 2 sayfa).
+- **Kararlar:** Sayılar plandan değil repodan sayıldı. Rapordaki zorluklar ve yapay zeka hataları bu günlükteki kayıtlardan alındı.
+- **Bulunan eksikler:** Open Graph etiketleri bilgi sayfalarında ve bazı liste sayfalarında yok; ödevin istediği test kullanıcısı ve örnek sipariş hazır değil. İkisi de README'de "Bilinen eksikler"e yazıldı, kod değiştirilmedi.
+- **Yapay zekanın hataları (yakalanan):** Rota sayısını önce 35 yazdı, dosyalar sayılınca 34 olduğu görüldü. README'deki API testi sayısı eskiydi (41 → 42).
+- **Doğrulama:** Reponun temiz kopyasında `npm install`, `typecheck`, `api:test` (42/42), `nuxt build` ve `nuxt generate` başarılı (`.env.example` değerleriyle, Firebase ayarsız). Kopyada site tarayıcıda açılmadı.
