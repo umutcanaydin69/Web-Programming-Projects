@@ -1,0 +1,18 @@
+// Yalnızca SCSS değişkenleri ve mixin'ler: CSS çıktısı ÜRETMEZ.
+// nuxt.config.ts > vite.additionalData ile her bileşene otomatik eklenir.
+
+// Responsive kırılımlar (SCSS @media için). Mobil öncelikli: min-width kullan.
+$bp-tablet: 768px;
+$bp-desktop: 1200px;
+
+@mixin tablet {
+  @media (min-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
+}

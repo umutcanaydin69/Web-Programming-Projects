@@ -1,35 +1,77 @@
-// Tasarım tokenları: GEÇİCİ değerler. Adım 2'de BKM Kitap ekran görüntülerine göre güncellenecek.
-
-// Responsive kırılımlar (SCSS içinde @media için)
-$bp-tablet: 768px;
-$bp-desktop: 1200px;
+// Tasarım tokenları: bkmkitap.com'un hesaplanmış stillerinden ölçüldü (19.12.2026).
+// Ayrıntılı notlar: TASARIM_NOTLARI.md
 
 :root {
-  // Renkler
-  --color-primary: #f60;
-  --color-primary-dark: #e05a00;
-  --color-text: #333;
-  --color-text-muted: #777;
-  --color-border: #e5e5e5;
+  // --- Renkler ---
+  --color-primary: #e30613; // marka kırmızısı: butonlar, aktif menü, indirim %, rozetler
+  --color-primary-dark: #b8050f; // hover
+  --color-primary-soft: #fdecee; // açık kırmızı zemin (seçili sekme vb.)
+  --color-text: #373738; // gövde metni
+  --color-text-strong: #000; // başlıklar, ürün adı
+  --color-text-dark: #2c2a28; // menü alt başlıkları, yorum başlığı
+  --color-text-muted: #979797; // eski fiyat, ikincil metin
+  --color-text-soft: #888; // breadcrumb
+  --color-border: #f0f0f0; // input ve kart kenarlıkları
+  --color-border-strong: #d9d9d9;
   --color-bg: #fff;
-  --color-bg-soft: #f6f6f6;
-  --color-success: #2e9e4f;
-  --color-danger: #d93025;
+  --color-bg-soft: #f9f9f9; // footer zemini
+  --color-bg-muted: #ececec; // pasif sekme / buton
+  --color-success: #43b54c; // indirim kutusu, kazanç
+  --color-success-dark: #16803b; // sabit alt bardaki fiyat
+  --color-rating: #ffb400; // yıldızlar (ürün detay)
+  --color-warning: #ff9800;
+  --color-overlay: rgb(0 0 0 / 50%); // çekmece/modal arka planı
 
-  // Tipografi
-  --font-family-base: 'Open Sans', Arial, sans-serif;
-  --font-size-base: 14px;
+  // --- Tipografi ---
+  --font-family-base: 'Poppins', 'Open Sans', Arial, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
 
-  // Boşluk ölçeği (4px tabanlı)
+  // --- Boşluk ölçeği (4px tabanlı) ---
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
   --space-4: 16px;
+  --space-5: 20px;
   --space-6: 24px;
   --space-8: 32px;
+  --space-10: 40px;
 
-  // Diğer
-  --radius-sm: 4px;
+  // --- Köşe yuvarlama ---
+  --radius-sm: 4px; // buton, input
   --radius-md: 8px;
+  --radius-lg: 16px; // kategori/ödül kutucukları, banner
+  --radius-card: 30px; // ürün kartı
+
+  // --- Gölgeler ---
+  --shadow-card: 0 2px 7px 0 rgb(0 0 0 / 30%);
+  --shadow-header-btn: 0 2px 8px 0 rgb(0 0 0 / 10%);
+  --shadow-drawer: -4px 0 16px rgb(0 0 0 / 15%);
+
+  // --- Yerleşim ---
   --container-max: 1200px;
+  --header-height-desktop: 118px;
+  --header-btn-size: 55px;
+  --input-height: 55px;
+  --button-height: 34px;
+  --button-height-lg: 42px;
+  --drawer-width: 420px;
+  --mobile-tabbar-height: 60px;
+
+  // --- Katmanlar ---
+  --z-header: 100;
+  --z-dropdown: 200;
+  --z-drawer: 300;
+  --z-modal: 400;
+  --z-toast: 500;
 }

@@ -1,4 +1,4 @@
-// Global stiller. Tasarım tokenları (renk, font, boşluk) Adım 2'de BKM ekran görüntülerinden çıkarılacak.
+// Global stiller
 @use './tokens';
 
 *,
@@ -16,9 +16,24 @@ body {
 body {
   font-family: var(--font-family-base);
   font-size: var(--font-size-base);
+  line-height: 1.5;
   color: var(--color-text);
   background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--color-text-strong);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
 }
 
 a {
@@ -26,9 +41,27 @@ a {
   text-decoration: none;
 }
 
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
 img {
   max-width: 100%;
   display: block;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .container {
@@ -36,4 +69,13 @@ img {
   max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 var(--space-4);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
