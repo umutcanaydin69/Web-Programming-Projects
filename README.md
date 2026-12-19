@@ -30,7 +30,7 @@ Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck`
 
 | Komut | Açıklama |
 |---|---|
-| `npm run api:test` | Çalışan API'ye 34 kontrollük duman testi (API açıkken) |
+| `npm run api:test` | Çalışan API'ye 41 kontrollük duman testi (API açıkken) |
 | `npm run data:generate` | Örnek veriyi ve SVG görselleri sabit tohumla yeniden üretir |
 
 ## API (Express, `server-api/`)
@@ -47,6 +47,7 @@ Başarılı yanıt `{ data }` (listelerde `{ data, meta }`), hata yanıtı `{ er
 | `GET /api/campaigns` · `/:slug` · `/:slug/products` | `status=active\|ended\|all`; ürünlerde `/api/products` ile aynı |
 | `GET /api/search` · `/suggestions` | `q` (en az 2 karakter) |
 | `GET /api/home` · `/api/banners` · `/api/health` | – |
+| `POST /api/contact` | JSON gövde: `name, email, phone?, subject, message`; mesaj kaydedilmez |
 
 `sort` değerleri: `recommended, bestseller, newest, price-asc, price-desc, discount, rating, name-asc`
 

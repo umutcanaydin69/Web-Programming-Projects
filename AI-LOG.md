@@ -184,3 +184,23 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Yanıltıcı test bulgusu:** Sabit alt çubuk ilk ölçümde ekranın dışında (top=800) göründü; birkaç saniye sonra doğru yerdeydi (top=724). Sebep, test panelinde giriş animasyonunun geç bitmesi (Adım 6'daki bildirim durumuyla aynı). Kod değiştirilmedi.
 - **Doğrulama:** typecheck ve `api:test` (38/38) temiz. SSR durum kodları: olmayan ürün/yayınevi/yazar/kampanya 404, diğerleri 200; tükenmiş ürün HTML'inde `OutOfStock`, sona eren kampanyada uyarı var. Tarayıcıda: varyant fiyatı (579,90 → 639,90), sepete varyantlı ekleme + mini sepet, sabit çubukta aynı fiyat, yorum "daha fazla" (5 → 6), yayınevi sayfasında "Yayınevi" grubu gizli ve sayaç 9, yazar harf süzgeci, kampanya sekmeleri; 375px'te yatay taşma yok. Hidrasyon uyarısı ve konsol hatası yok.
 
+## #12: Statik sayfalar, 404 ve hata sayfası (Adım 11)
+- **Tarih:** 19.12.2026
+- **Amaç:** Bilgi sayfalarını SSG olarak kurmak, bulunamayan adres ve hatalar için tasarıma uygun ekran hazırlamak
+- **İstem (özet):** "11. adıma geç"
+- **Çıktı:**
+  - 7 SSG sayfası: `/hakkimizda`, `/yardim` (aranabilir SSS + FAQPage JSON-LD), `/iletisim`, `/magazalarimiz` (şehir süzgeci), `/iade-degisim`, `/gizlilik-politikasi`, `/kullanim-kosullari`.
+  - Organizmalar `InfoPage` (breadcrumb + yan menü + bölümler), `FaqList`, `ContactForm`, `ErrorPanel`; moleküller `AccordionItem`, `StoreCard`.
+  - `POST /api/contact`: sunucu tarafı doğrulama, 201 + talep numarası. Bozuk JSON gövdesi artık 500 değil 400 döner.
+  - `pages/[...slug].vue` (tanımsız adres, gerçek 404 kodu, `noindex`) ve kök `error.vue` (olmayan ürün/yazar vb. ve beklenmeyen hatalar).
+- **Kararlar:**
+  - Form "gönderildi" demekle yetinmesin diye planda olmayan küçük bir API ucu eklendi. Mesaj kişisel veri içerdiği için kaydedilmez ve loglanmaz; kullanıcıya da bu açıkça yazılır.
+  - Akordeon yerel `<details>` ile: statik HTML'de JavaScript olmadan da açılır. Form düğmesi ise hidrasyona kadar pasiftir (erken tıklama yerel form gönderimi yapmasın).
+  - Metinler özgün yazıldı; mağaza ve iletişim bilgileri kurmaca, yasal metinler "örnek" olarak işaretli. Gizlilik sayfası uygulamanın gerçekte yaptığını anlatır.
+  - `error.vue` beklenmeyen hatalarda ham hata metnini göstermez.
+- **Yapay zekanın hataları (kontrolde yakalandı):**
+  - 404 için Türkçe HTTP durum metni verdim; başlıkta yalnızca ASCII geçerli olduğundan "Sayfa bulunamad" diye kırpıldı → standart metne bırakıldı.
+  - `error.statusCode` tipinin `undefined` olabileceğini atladım → typecheck yakaladı, varsayılan 500.
+  - Mobilde yatay bilgi menüsünde etkin sayfa ekran dışında kalıyordu → yüklenince görünür alana kaydırılıyor.
+  - Önceki adımlardan kalan: breadcrumb `<ol>` varsayılan girintisiyle 40px içeriden başlıyordu → sıfırlandı.
+- **Doğrulama:** typecheck ve `api:test` (41/41) temiz. Geçici bir kopyada `nuxt build`: 7 sayfanın hepsi statik HTML üretti, kategori menüsü HTML'de. Tarayıcıda: boş form (5 hata, ilk alana odak), hatalı e-posta, başarılı gönderim, SSS araması, şehir süzgeci, `/urun/yok` → "Ürün bulunamadı" → ana sayfaya dönüş. 375px'te denenen sayfalarda yatay taşma yok, hidrasyon uyarısı yok. `nuxt generate` ve 500 ekranı ayrıca denenmedi (Adım 17).
