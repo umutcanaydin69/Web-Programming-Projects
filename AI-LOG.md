@@ -335,3 +335,15 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Bulunan eksikler:** Open Graph etiketleri bilgi sayfalarında ve bazı liste sayfalarında yok; ödevin istediği test kullanıcısı ve örnek sipariş hazır değil. İkisi de README'de "Bilinen eksikler"e yazıldı, kod değiştirilmedi.
 - **Yapay zekanın hataları (yakalanan):** Rota sayısını önce 35 yazdı, dosyalar sayılınca 34 olduğu görüldü. README'deki API testi sayısı eskiydi (41 → 42).
 - **Doğrulama:** Reponun temiz kopyasında `npm install`, `typecheck`, `api:test` (42/42), `nuxt build` ve `nuxt generate` başarılı (`.env.example` değerleriyle, Firebase ayarsız). Kopyada site tarayıcıda açılmadı.
+
+## #21: Open Graph etiketleri, test kullanıcısı ve örnek sipariş
+- **Tarih:** 20.12.2026
+- **Amaç:** Adım 19'da bulunan iki ödev eksiğini kapatmak
+- **İstem (özet):** "Eksikleri tamamla"
+- **Çıktı:** Herkese açık tüm sayfalarda Open Graph başlığı ve açıklaması; ortak etiketler (`og:url`, `og:type`, `og:locale`, `og:site_name`) `app.vue`'da. `npm run seed:emulator` ve `npm run seed`: test kullanıcısı, adres ve örnek sipariş.
+- **Kararlar:**
+  - Betik yönetici yetkisiyle değil kullanıcının oturumuyla yazar; gizli servis anahtarı gerekmez ve güvenlik kuralları geçerli kalır.
+  - Yeniden çalıştırılınca ikinci sipariş açmaz. Yalnızca emülatörün uydurma şifresi repodadır; gerçek projenin değerlerini öğrenci `.env`'e yazar.
+  - Görseller SVG olduğu ve sosyal ağlar SVG önizlemeyi genelde göstermediği için genel bir `og:image` eklenmedi; ürün sayfasındaki duruyor.
+- **Önceden kalan, düzeltilen sorun:** Terimsiz `/arama` sayfasının açıklaması `"" için …` diye başlıyordu.
+- **Doğrulama:** typecheck ve ayrı kopyada `nuxt build` başarılı. 19 adresin sunucu HTML'inde 6 etiket de var. Emülatörde betik iki kez çalıştırıldı, boş ayarda anlaşılır hata verdi; tarayıcıda test kullanıcısıyla giriş, sipariş listesi ve detayı, adres görüldü. Hidrasyon uyarısı yok. Gerçek Firebase projesinde çalıştırılmadı.

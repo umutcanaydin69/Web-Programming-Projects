@@ -44,6 +44,8 @@ npm run dev   # Nuxt        → http://localhost:3000
 | `npm run typecheck` | Nuxt ve API için tip denetimi |
 | `npm run api:test` | Çalışan API'ye 42 kontrollük duman testi |
 | `npm run dev:emulator` | Siteyi gerçek Firebase yerine yerel emülatöre bağlar |
+| `npm run seed:emulator` | Emülatörde test kullanıcısı, adres ve örnek sipariş oluşturur |
+| `npm run seed` | Aynısını `.env`'deki Firebase projesinde yapar |
 | `npm run data:generate` | Örnek veriyi ve SVG görselleri sabit tohumla yeniden üretir |
 
 ## Firebase
@@ -53,13 +55,17 @@ npm run dev   # Nuxt        → http://localhost:3000
 1. Konsolda proje ve web uygulaması oluşturun, **Authentication → E-posta/Şifre** ile **Firestore**'u açın.
 2. Web uygulaması değerlerini `.env` dosyasına yazın.
 3. [`firestore.rules`](firestore.rules) içeriğini **Firestore → Rules** sekmesine yapıştırıp yayımlayın.
+4. İsteğe bağlı: `.env`'e `SEED_USER_EMAIL` ve `SEED_USER_PASSWORD` yazıp `npm run seed` ile test kullanıcısı ve örnek sipariş oluşturun.
 
 **Yol 2: Yerel emülatör** (Firebase hesabı gerekmez, Java 21+ gerekir). `npm run dev` yerine:
 
 ```bash
 npx firebase-tools emulators:start --project demo-kitapklon
 npm run dev:emulator
+npm run seed:emulator   # ayrı terminalde, emülatör açıkken
 ```
+
+Test kullanıcısının e-postası ve şifresi [`emulator.env`](emulator.env) dosyasındadır. Emülatör kapanınca veriler silinir; betik yeniden çalıştırılabilir.
 
 Koleksiyonlar: `users`, `carts`, `favorites` (belge kimliği kullanıcının uid'si) · `addresses`, `orders`, `reviews` (`userId` alanı). Kullanıcı yalnızca kendi verisine erişir; yorumlar herkese açık okunur.
 
@@ -168,10 +174,8 @@ Başarılı yanıt `{ data }` (listelerde `{ data, meta }`), hata yanıtı `{ er
 
 - **Sipariş tutarı tarayıcıda hesaplanır.** Firestore kuralları fiyatı API ile karşılaştıramaz; gerçek bir mağazada siparişi sunucu oluşturmalıdır.
 - **Sipariş durumu ilerlemez.** Yönetim ekranı olmadığından siparişler "Sipariş alındı" durumunda kalır; kullanıcı yalnızca iptal edebilir.
-- **Hazır test kullanıcısı ve örnek sipariş repoda yoktur.** `/uye-ol` üzerinden hesap açıp sipariş vermek gerekir.
 - **Canlı eşitleme yoktur.** Aynı hesap iki cihazda açıksa son yazılan sepet geçerli olur, diğeri yenilenince güncellenir.
 - **Yorumlar:** Ürünü satın alma şartı aranmaz. Ürün kartındaki puan API'den gelir, kullanıcı yorumlarını içermez.
-- **Open Graph etiketleri** bilgi sayfalarında, aramada ve liste sayfalarının bir kısmında (kategoriler, yayınevleri, yazarlar, kampanyalar) yoktur; başlık ve açıklama hepsinde vardır.
 - **Atom bağımlılığı:** `AppButton`, `AppInput` gibi bazı atomlar `AppIcon` ve `AppSpinner` atomlarını kullanır.
 - **Google ve telefonla giriş** yoktur; e-posta/şifre kullanılır. E-posta adresi değiştirilemez.
 - **Firestore SDK'sı** 577 KB'lik tek parçadır ve her sayfada önceden indirilir.

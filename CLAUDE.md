@@ -9,7 +9,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - **Express 5** yerel API (`server-api/`, :3001, json-server yasak), **Firebase 13** Auth + Firestore
 
 ## Komutlar
-`npm run dev` (:3000) · `npm run api` (:3001) · `npm run typecheck` · `npm run api:test` · `npm run data:generate` · `npm run dev:emulator` (yerel Firebase emülatörü, `emulator.env`)
+`npm run dev` (:3000) · `npm run api` (:3001) · `npm run typecheck` · `npm run api:test` · `npm run data:generate` · `npm run dev:emulator` (yerel Firebase emülatörü, `emulator.env`) · `npm run seed:emulator` / `npm run seed` (test kullanıcısı + adres + sipariş)
 
 ## Mimari kararlar
 - **Atomic Design:** `components/atoms` (App önekli, store/API yok) → `molecules` (yalnızca prop/emit/v-model) → `organisms` (store/composable kullanabilir). Auto-import, `pathPrefix: false`.
@@ -46,5 +46,5 @@ Cila tamam: API hatasında her liste sayfası `EmptyState` + "Tekrar Dene" göst
 ## Sıradaki adım
 **Adım 18: Bonus** (Vitest, Lighthouse ≥80, erişilebilirlik, karanlık tema). Lighthouse için aday: Firestore parçasının (577 KB) `prefetch`'ini kapatmak.
 Adım 19 (README, `RAPOR.md`, temiz kurulum testi) 18'den önce yapıldı; sayılar veya eksikler değişirse README tablolarını güncelle.
-Açık eksikler: bilgi ve bazı liste sayfalarında Open Graph yok; test kullanıcısı + örnek sipariş yok.
+SEO: sayfa `title, description, ogTitle, ogDescription` verir; ortak `og:*` etiketleri `app.vue`'da. `npm run seed` gerçek projede henüz çalıştırılmadı (kullanıcı çalıştıracak).
 Sonra: 20 video.
