@@ -13,6 +13,8 @@ interface Props {
   name?: string
   /** Düzenle / sil / varsayılan yap düğmelerini gösterir */
   editable?: boolean
+  /** Kart üzerindeki işlem sürüyor */
+  busy?: boolean
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -20,6 +22,7 @@ const props = withDefaults(defineProps<Props>(), {
   selected: false,
   name: 'address',
   editable: false,
+  busy: false,
 })
 
 const emit = defineEmits<{ select: [id: string]; edit: [id: string]; remove: [id: string]; 'set-default': [id: string] }>()
@@ -53,11 +56,18 @@ const radioModel = computed({
     </address>
 
     <footer v-if="editable" class="address-card__actions">
-      <AppButton variant="ghost" size="sm" icon-left="edit" @click="emit('edit', address.id)">Düzenle</AppButton>
-      <AppButton variant="ghost" size="sm" icon-left="trash" @click="emit('remove', address.id)">Sil</AppButton>
-      <AppButton v-if="!address.isDefault" variant="ghost" size="sm" icon-left="check" @click="emit('set-default', address.id)">
+      <AppButton variant="ghost" size="sm" icon-left="edit" :disabled="busy" @click="emit('edit', address.id)">Düzenle</AppButton>
+      <AppButton v-if="!address.isDefault" variant="ghost" size="sm" icon-left="check" :disabled="busy" @click="emit('set-default', address.id)">
         Varsayılan yap
       </AppButton>
+      <ConfirmButton
+        label="Sil"
+        question="Adres silinsin mi?"
+        confirm-label="Evet, sil"
+        :aria-label="`${address.title} adresini sil`"
+        :loading="busy"
+        @confirm="emit('remove', address.id)"
+      />
     </footer>
   </article>
 </template>

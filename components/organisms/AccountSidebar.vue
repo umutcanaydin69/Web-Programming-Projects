@@ -30,7 +30,7 @@ const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean 
   <aside class="account-sidebar">
     <div class="account-sidebar__user">
       <span class="account-sidebar__avatar" aria-hidden="true">{{ auth.initials || 'M' }}</span>
-      <span>
+      <span class="account-sidebar__identity">
         <strong class="account-sidebar__name">{{ auth.displayName }}</strong>
         <span v-if="auth.user" class="account-sidebar__email">{{ auth.user.email }}</span>
       </span>
@@ -93,6 +93,11 @@ const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean 
     font-weight: var(--font-weight-bold);
   }
 
+  // Uzun e-posta kartı taşırmasın, "…" ile kesilsin
+  &__identity {
+    min-width: 0;
+  }
+
   &__name {
     display: block;
     color: var(--color-text-strong);
@@ -101,7 +106,6 @@ const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean 
   &__email {
     display: block;
     overflow: hidden;
-    max-width: 180px;
     font-size: var(--font-size-sm);
     color: var(--color-text-muted);
     text-overflow: ellipsis;
