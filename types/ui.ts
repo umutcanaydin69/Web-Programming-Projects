@@ -1,5 +1,7 @@
 /** Arayüz bileşenlerinin paylaştığı tipler */
 
+import type { Product } from './catalog.js'
+
 export interface SelectOption {
   value: string
   label: string
@@ -30,3 +32,12 @@ export interface ActiveFilters {
 }
 
 export type ReviewSort = 'newest' | 'rating-desc' | 'rating-asc'
+
+/** Ana sayfa sekmeli vitrininin bir sekmesi */
+export interface ShowcaseTab {
+  key: string
+  label: string
+  products: Product[]
+  /** "Tümünü gör" bağlantısı */
+  to: string
+}
