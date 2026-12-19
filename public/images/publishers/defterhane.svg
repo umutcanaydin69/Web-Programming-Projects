@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150">
+<rect width="300" height="150" fill="#fff"/>
+<circle cx="60" cy="75" r="38" fill="hsl(236 55% 42%)"/>
+<text x="60" y="87" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">D</text>
+<text x="112" y="70" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="600" fill="#333" text-anchor="start">Defterhane</text>
+</svg>

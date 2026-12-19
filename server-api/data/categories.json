@@ -1,0 +1,344 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "edebiyat",
+    "name": "Edebiyat",
+    "parentId": null,
+    "description": "Roman, öykü, şiir ve denemelerden oluşan edebiyat seçkisi.",
+    "image": "/images/categories/edebiyat.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-2",
+    "slug": "roman",
+    "name": "Roman",
+    "parentId": "cat-1",
+    "description": "Roman kategorisindeki ürünler.",
+    "image": "/images/categories/roman.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-3",
+    "slug": "oyku",
+    "name": "Öykü",
+    "parentId": "cat-1",
+    "description": "Öykü kategorisindeki ürünler.",
+    "image": "/images/categories/oyku.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-4",
+    "slug": "siir",
+    "name": "Şiir",
+    "parentId": "cat-1",
+    "description": "Şiir kategorisindeki ürünler.",
+    "image": "/images/categories/siir.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-5",
+    "slug": "deneme",
+    "name": "Deneme",
+    "parentId": "cat-1",
+    "description": "Deneme kategorisindeki ürünler.",
+    "image": "/images/categories/deneme.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-6",
+    "slug": "cocuk",
+    "name": "Çocuk",
+    "parentId": null,
+    "description": "Okul öncesinden ilk gençliğe çocuk kitapları.",
+    "image": "/images/categories/cocuk.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-7",
+    "slug": "masal",
+    "name": "Masal",
+    "parentId": "cat-6",
+    "description": "Masal kategorisindeki ürünler.",
+    "image": "/images/categories/masal.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-8",
+    "slug": "ilk-okuma",
+    "name": "İlk Okuma",
+    "parentId": "cat-6",
+    "description": "İlk Okuma kategorisindeki ürünler.",
+    "image": "/images/categories/ilk-okuma.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-9",
+    "slug": "boyama-ve-etkinlik",
+    "name": "Boyama ve Etkinlik",
+    "parentId": "cat-6",
+    "description": "Boyama ve Etkinlik kategorisindeki ürünler.",
+    "image": "/images/categories/boyama-ve-etkinlik.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-10",
+    "slug": "egitim",
+    "name": "Eğitim",
+    "parentId": null,
+    "description": "Okula yardımcı kaynaklar ve yabancı dil kitapları.",
+    "image": "/images/categories/egitim.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-11",
+    "slug": "okula-yardimci",
+    "name": "Okula Yardımcı",
+    "parentId": "cat-10",
+    "description": "Okula Yardımcı kategorisindeki ürünler.",
+    "image": "/images/categories/okula-yardimci.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-12",
+    "slug": "yabanci-dil",
+    "name": "Yabancı Dil",
+    "parentId": "cat-10",
+    "description": "Yabancı Dil kategorisindeki ürünler.",
+    "image": "/images/categories/yabanci-dil.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-13",
+    "slug": "kpss",
+    "name": "KPSS",
+    "parentId": null,
+    "description": "KPSS hazırlık kitapları, soru bankaları ve denemeler.",
+    "image": "/images/categories/kpss.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-14",
+    "slug": "kpss-genel-kultur",
+    "name": "KPSS Genel Kültür",
+    "parentId": "cat-13",
+    "description": "KPSS Genel Kültür kategorisindeki ürünler.",
+    "image": "/images/categories/kpss-genel-kultur.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-15",
+    "slug": "kpss-egitim-bilimleri",
+    "name": "KPSS Eğitim Bilimleri",
+    "parentId": "cat-13",
+    "description": "KPSS Eğitim Bilimleri kategorisindeki ürünler.",
+    "image": "/images/categories/kpss-egitim-bilimleri.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-16",
+    "slug": "tarih",
+    "name": "Tarih",
+    "parentId": null,
+    "description": "Yakın ve uzak geçmişe dair araştırma ve anlatılar.",
+    "image": "/images/categories/tarih.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-17",
+    "slug": "osmanli-tarihi",
+    "name": "Osmanlı Tarihi",
+    "parentId": "cat-16",
+    "description": "Osmanlı Tarihi kategorisindeki ürünler.",
+    "image": "/images/categories/osmanli-tarihi.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-18",
+    "slug": "dunya-tarihi",
+    "name": "Dünya Tarihi",
+    "parentId": "cat-16",
+    "description": "Dünya Tarihi kategorisindeki ürünler.",
+    "image": "/images/categories/dunya-tarihi.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-19",
+    "slug": "psikoloji",
+    "name": "Psikoloji",
+    "parentId": null,
+    "description": "Kişisel gelişim ve popüler psikoloji kitapları.",
+    "image": "/images/categories/psikoloji.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-20",
+    "slug": "kisisel-gelisim",
+    "name": "Kişisel Gelişim",
+    "parentId": "cat-19",
+    "description": "Kişisel Gelişim kategorisindeki ürünler.",
+    "image": "/images/categories/kisisel-gelisim.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-21",
+    "slug": "populer-psikoloji",
+    "name": "Popüler Psikoloji",
+    "parentId": "cat-19",
+    "description": "Popüler Psikoloji kategorisindeki ürünler.",
+    "image": "/images/categories/populer-psikoloji.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-22",
+    "slug": "saglik",
+    "name": "Sağlık",
+    "parentId": null,
+    "description": "Beslenme, spor ve sağlıklı yaşam kitapları.",
+    "image": "/images/categories/saglik.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-23",
+    "slug": "beslenme",
+    "name": "Beslenme",
+    "parentId": "cat-22",
+    "description": "Beslenme kategorisindeki ürünler.",
+    "image": "/images/categories/beslenme.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-24",
+    "slug": "spor-ve-yasam",
+    "name": "Spor ve Yaşam",
+    "parentId": "cat-22",
+    "description": "Spor ve Yaşam kategorisindeki ürünler.",
+    "image": "/images/categories/spor-ve-yasam.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-25",
+    "slug": "bilim-ve-felsefe",
+    "name": "Bilim ve Felsefe",
+    "parentId": null,
+    "description": "Popüler bilim ve felsefeye giriş kitapları.",
+    "image": "/images/categories/bilim-ve-felsefe.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-26",
+    "slug": "populer-bilim",
+    "name": "Popüler Bilim",
+    "parentId": "cat-25",
+    "description": "Popüler Bilim kategorisindeki ürünler.",
+    "image": "/images/categories/populer-bilim.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-27",
+    "slug": "felsefe",
+    "name": "Felsefe",
+    "parentId": "cat-25",
+    "description": "Felsefe kategorisindeki ürünler.",
+    "image": "/images/categories/felsefe.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-28",
+    "slug": "gezi-ve-rehber",
+    "name": "Gezi ve Rehber",
+    "parentId": null,
+    "description": "Gezi yazıları ve şehir rehberleri.",
+    "image": "/images/categories/gezi-ve-rehber.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-29",
+    "slug": "gezi-yazilari",
+    "name": "Gezi Yazıları",
+    "parentId": "cat-28",
+    "description": "Gezi Yazıları kategorisindeki ürünler.",
+    "image": "/images/categories/gezi-yazilari.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-30",
+    "slug": "sehir-rehberleri",
+    "name": "Şehir Rehberleri",
+    "parentId": "cat-28",
+    "description": "Şehir Rehberleri kategorisindeki ürünler.",
+    "image": "/images/categories/sehir-rehberleri.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-31",
+    "slug": "cizgi-roman",
+    "name": "Çizgi Roman",
+    "parentId": null,
+    "description": "Yerli ve yabancı çizgi romanlar, grafik romanlar.",
+    "image": "/images/categories/cizgi-roman.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-32",
+    "slug": "grafik-roman",
+    "name": "Grafik Roman",
+    "parentId": "cat-31",
+    "description": "Grafik Roman kategorisindeki ürünler.",
+    "image": "/images/categories/grafik-roman.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-33",
+    "slug": "kirtasiye",
+    "name": "Kırtasiye",
+    "parentId": null,
+    "description": "Defter, ajanda, kalem ve ofis ürünleri.",
+    "image": "/images/categories/kirtasiye.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-34",
+    "slug": "defter-ve-ajanda",
+    "name": "Defter ve Ajanda",
+    "parentId": "cat-33",
+    "description": "Defter ve Ajanda kategorisindeki ürünler.",
+    "image": "/images/categories/defter-ve-ajanda.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-35",
+    "slug": "kalem",
+    "name": "Kalem",
+    "parentId": "cat-33",
+    "description": "Kalem kategorisindeki ürünler.",
+    "image": "/images/categories/kalem.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-36",
+    "slug": "hobi-ve-oyuncak",
+    "name": "Hobi ve Oyuncak",
+    "parentId": null,
+    "description": "Yapboz, akıl oyunları ve hobi ürünleri.",
+    "image": "/images/categories/hobi-ve-oyuncak.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-37",
+    "slug": "yapboz",
+    "name": "Yapboz",
+    "parentId": "cat-36",
+    "description": "Yapboz kategorisindeki ürünler.",
+    "image": "/images/categories/yapboz.svg",
+    "productCount": 0
+  },
+  {
+    "id": "cat-38",
+    "slug": "akil-oyunlari",
+    "name": "Akıl Oyunları",
+    "parentId": "cat-36",
+    "description": "Akıl Oyunları kategorisindeki ürünler.",
+    "image": "/images/categories/akil-oyunlari.svg",
+    "productCount": 0
+  }
+]

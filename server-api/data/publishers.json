@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pub-1",
+    "slug": "kuzey-yildizi-yayinlari",
+    "name": "Kuzey Yıldızı Yayınları",
+    "city": "İstanbul",
+    "foundedYear": 2001,
+    "description": "Kuzey Yıldızı Yayınları, İstanbul merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/kuzey-yildizi-yayinlari.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-2",
+    "slug": "mavi-kalem-yayinevi",
+    "name": "Mavi Kalem Yayınevi",
+    "city": "İstanbul",
+    "foundedYear": 1972,
+    "description": "Mavi Kalem Yayınevi, İstanbul merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/mavi-kalem-yayinevi.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-3",
+    "slug": "cinaralti-kitap",
+    "name": "Çınaraltı Kitap",
+    "city": "Ankara",
+    "foundedYear": 1986,
+    "description": "Çınaraltı Kitap, Ankara merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/cinaralti-kitap.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-4",
+    "slug": "pergel-yayincilik",
+    "name": "Pergel Yayıncılık",
+    "city": "İzmir",
+    "foundedYear": 2007,
+    "description": "Pergel Yayıncılık, İzmir merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/pergel-yayincilik.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-5",
+    "slug": "ada-cocuk-yayinlari",
+    "name": "Ada Çocuk Yayınları",
+    "city": "İstanbul",
+    "foundedYear": 2014,
+    "description": "Ada Çocuk Yayınları, İstanbul merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/ada-cocuk-yayinlari.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-6",
+    "slug": "sarmasik-yayinlari",
+    "name": "Sarmaşık Yayınları",
+    "city": "Eskişehir",
+    "foundedYear": 1993,
+    "description": "Sarmaşık Yayınları, Eskişehir merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/sarmasik-yayinlari.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-7",
+    "slug": "basamak-akademi-yayinlari",
+    "name": "Basamak Akademi Yayınları",
+    "city": "Ankara",
+    "foundedYear": 1976,
+    "description": "Basamak Akademi Yayınları, Ankara merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/basamak-akademi-yayinlari.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-8",
+    "slug": "rota-kitap",
+    "name": "Rota Kitap",
+    "city": "Bursa",
+    "foundedYear": 1993,
+    "description": "Rota Kitap, Bursa merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/rota-kitap.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-9",
+    "slug": "defterhane",
+    "name": "Defterhane",
+    "city": "İstanbul",
+    "foundedYear": 1990,
+    "description": "Defterhane, İstanbul merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/defterhane.svg",
+    "productCount": 0
+  },
+  {
+    "id": "pub-10",
+    "slug": "oyun-atolyesi",
+    "name": "Oyun Atölyesi",
+    "city": "İzmir",
+    "foundedYear": 1985,
+    "description": "Oyun Atölyesi, İzmir merkezli kurmaca bir yayınevi/marka örneğidir. Bu proje için üretilmiştir.",
+    "logo": "/images/publishers/oyun-atolyesi.svg",
+    "productCount": 0
+  }
+]

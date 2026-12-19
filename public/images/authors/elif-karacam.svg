@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<rect width="200" height="200" fill="hsl(41 45% 88%)"/>
+<circle cx="100" cy="80" r="38" fill="hsl(41 45% 60%)"/>
+<path d="M30 200c10-50 45-70 70-70s60 20 70 70z" fill="hsl(41 45% 60%)"/>
+<text x="100" y="93" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">EK</text>
+</svg>

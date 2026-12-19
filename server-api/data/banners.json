@@ -1,0 +1,52 @@
+[
+  {
+    "id": "banner-1",
+    "title": "Yeni Yıla Kitapla Gir",
+    "subtitle": "Seçili kitaplarda %40'a varan indirim",
+    "href": "/kampanyalar/yeni-yila-ozel-indirimler",
+    "cta": "Fırsatları Gör",
+    "order": 1,
+    "image": "/images/banners/banner-1.svg",
+    "imageMobile": "/images/banners/banner-1-mobil.svg"
+  },
+  {
+    "id": "banner-2",
+    "title": "Çocuk Kitaplarında 3 Al 2 Öde",
+    "subtitle": "Masallar, ilk okuma ve etkinlik kitapları",
+    "href": "/kampanyalar/cocuk-kitaplarinda-3-al-2-ode",
+    "cta": "Hemen İncele",
+    "order": 2,
+    "image": "/images/banners/banner-2.svg",
+    "imageMobile": "/images/banners/banner-2-mobil.svg"
+  },
+  {
+    "id": "banner-3",
+    "title": "KPSS 2027 Hazırlık",
+    "subtitle": "Soru bankaları ve denemeler bir arada",
+    "href": "/kategori/kpss",
+    "cta": "Kitaplara Göz At",
+    "order": 3,
+    "image": "/images/banners/banner-3.svg",
+    "imageMobile": "/images/banners/banner-3-mobil.svg"
+  },
+  {
+    "id": "banner-4",
+    "title": "Kırtasiyede Kış Fırsatı",
+    "subtitle": "2027 ajandaları raflarda",
+    "href": "/kampanyalar/kirtasiyede-kis-firsati",
+    "cta": "Alışverişe Başla",
+    "order": 4,
+    "image": "/images/banners/banner-4.svg",
+    "imageMobile": "/images/banners/banner-4-mobil.svg"
+  },
+  {
+    "id": "banner-5",
+    "title": "Ayın Yeni Çıkanları",
+    "subtitle": "Edebiyattan bilime en yeni kitaplar",
+    "href": "/kategori/edebiyat?sort=newest",
+    "cta": "Yenileri Keşfet",
+    "order": 5,
+    "image": "/images/banners/banner-5.svg",
+    "imageMobile": "/images/banners/banner-5-mobil.svg"
+  }
+]

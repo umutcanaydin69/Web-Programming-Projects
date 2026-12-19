@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+<rect width="400" height="600" fill="hsl(207 55% 38%)"/>
+<rect x="0" y="0" width="22" height="600" fill="hsl(207 55% 28%)"/>
+<circle cx="320" cy="140" r="120" fill="hsl(247 60% 55%)" opacity="0.35"/>
+<rect x="50" y="420" width="300" height="2" fill="#fff" opacity="0.6"/>
+<text x="211" y="230" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle">Pratik</text><text x="211" y="272.5" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle">İngilizce</text><text x="211" y="315" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff" text-anchor="middle">Gramer</text>
+<text x="211" y="465" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="500" fill="#fff" text-anchor="middle">Zeynep Sönmezler</text>
+<text x="211" y="560" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="400" fill="#fff" text-anchor="middle">Basamak Akademi Yayınları</text>
+</svg>

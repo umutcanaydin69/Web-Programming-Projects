@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+<rect width="400" height="600" fill="#f6f6f6"/>
+<rect x="90" y="80" width="220" height="300" rx="10" fill="hsl(194 60% 50%)"/><rect x="90" y="80" width="26" height="300" fill="hsl(194 60% 38%)"/><circle cx="103" cy="105" r="5" fill="#eee"/><circle cx="103" cy="137" r="5" fill="#eee"/><circle cx="103" cy="169" r="5" fill="#eee"/><circle cx="103" cy="201" r="5" fill="#eee"/><circle cx="103" cy="233" r="5" fill="#eee"/><circle cx="103" cy="265" r="5" fill="#eee"/><circle cx="103" cy="297" r="5" fill="#eee"/><circle cx="103" cy="329" r="5" fill="#eee"/><circle cx="103" cy="361" r="5" fill="#eee"/>
+<text x="200" y="450" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#333" text-anchor="middle">Jel Kalem Seti</text>
+<text x="200" y="560" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="500" fill="#777" text-anchor="middle">Defterhane</text>
+</svg>

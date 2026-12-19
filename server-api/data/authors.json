@@ -1,0 +1,242 @@
+[
+  {
+    "id": "aut-1",
+    "slug": "elif-karacam",
+    "name": "Elif Karaçam",
+    "birthYear": 1979,
+    "nationality": "Türkiye",
+    "bio": "Elif Karaçam, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/elif-karacam.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-2",
+    "slug": "deniz-akyol",
+    "name": "Deniz Akyol",
+    "birthYear": 1956,
+    "nationality": "Türkiye",
+    "bio": "Deniz Akyol, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/deniz-akyol.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-3",
+    "slug": "selin-tunali",
+    "name": "Selin Tunalı",
+    "birthYear": 1953,
+    "nationality": "Türkiye",
+    "bio": "Selin Tunalı, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/selin-tunali.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-4",
+    "slug": "kerem-erdemir",
+    "name": "Kerem Erdemir",
+    "birthYear": 1988,
+    "nationality": "Türkiye",
+    "bio": "Kerem Erdemir, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/kerem-erdemir.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-5",
+    "slug": "ayse-yucesoy",
+    "name": "Ayşe Yücesoy",
+    "birthYear": 1981,
+    "nationality": "Türkiye",
+    "bio": "Ayşe Yücesoy, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/ayse-yucesoy.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-6",
+    "slug": "mehmet-ilgaz",
+    "name": "Mehmet Ilgaz",
+    "birthYear": 1991,
+    "nationality": "Türkiye",
+    "bio": "Mehmet Ilgaz, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/mehmet-ilgaz.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-7",
+    "slug": "zeynep-sonmezler",
+    "name": "Zeynep Sönmezler",
+    "birthYear": 1958,
+    "nationality": "Türkiye",
+    "bio": "Zeynep Sönmezler, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/zeynep-sonmezler.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-8",
+    "slug": "emre-kayalar",
+    "name": "Emre Kayalar",
+    "birthYear": 1976,
+    "nationality": "Türkiye",
+    "bio": "Emre Kayalar, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/emre-kayalar.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-9",
+    "slug": "nazli-demirtas",
+    "name": "Nazlı Demirtaş",
+    "birthYear": 1983,
+    "nationality": "Türkiye",
+    "bio": "Nazlı Demirtaş, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/nazli-demirtas.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-10",
+    "slug": "burak-aksoylu",
+    "name": "Burak Aksoylu",
+    "birthYear": 1953,
+    "nationality": "Türkiye",
+    "bio": "Burak Aksoylu, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/burak-aksoylu.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-11",
+    "slug": "ece-bayramoglu",
+    "name": "Ece Bayramoğlu",
+    "birthYear": 1963,
+    "nationality": "Türkiye",
+    "bio": "Ece Bayramoğlu, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/ece-bayramoglu.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-12",
+    "slug": "okan-ertunc",
+    "name": "Okan Ertunç",
+    "birthYear": 1963,
+    "nationality": "Türkiye",
+    "bio": "Okan Ertunç, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/okan-ertunc.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-13",
+    "slug": "derya-gokdere",
+    "name": "Derya Gökdere",
+    "birthYear": 1964,
+    "nationality": "Türkiye",
+    "bio": "Derya Gökdere, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/derya-gokdere.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-14",
+    "slug": "tolga-uzunyayla",
+    "name": "Tolga Uzunyayla",
+    "birthYear": 1991,
+    "nationality": "Türkiye",
+    "bio": "Tolga Uzunyayla, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/tolga-uzunyayla.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-15",
+    "slug": "melis-cetinkaya",
+    "name": "Melis Çetinkaya",
+    "birthYear": 1985,
+    "nationality": "Türkiye",
+    "bio": "Melis Çetinkaya, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/melis-cetinkaya.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-16",
+    "slug": "kaan-ozbilgin",
+    "name": "Kaan Özbilgin",
+    "birthYear": 1991,
+    "nationality": "Türkiye",
+    "bio": "Kaan Özbilgin, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/kaan-ozbilgin.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-17",
+    "slug": "sevgi-sarihan",
+    "name": "Sevgi Sarıhan",
+    "birthYear": 1969,
+    "nationality": "Türkiye",
+    "bio": "Sevgi Sarıhan, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/sevgi-sarihan.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-18",
+    "slug": "arda-tekinalp",
+    "name": "Arda Tekinalp",
+    "birthYear": 1977,
+    "nationality": "Türkiye",
+    "bio": "Arda Tekinalp, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/arda-tekinalp.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-19",
+    "slug": "ipek-ulusoy",
+    "name": "İpek Ulusoy",
+    "birthYear": 1973,
+    "nationality": "Türkiye",
+    "bio": "İpek Ulusoy, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/ipek-ulusoy.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-20",
+    "slug": "cem-varlikli",
+    "name": "Cem Varlıklı",
+    "birthYear": 1974,
+    "nationality": "Türkiye",
+    "bio": "Cem Varlıklı, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/cem-varlikli.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-21",
+    "slug": "leyla-yazicioglu",
+    "name": "Leyla Yazıcıoğlu",
+    "birthYear": 1991,
+    "nationality": "Türkiye",
+    "bio": "Leyla Yazıcıoğlu, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/leyla-yazicioglu.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-22",
+    "slug": "onur-zorlutuna",
+    "name": "Onur Zorlutuna",
+    "birthYear": 1994,
+    "nationality": "Türkiye",
+    "bio": "Onur Zorlutuna, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/onur-zorlutuna.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-23",
+    "slug": "gizem-altinbas",
+    "name": "Gizem Altınbaş",
+    "birthYear": 1952,
+    "nationality": "Türkiye",
+    "bio": "Gizem Altınbaş, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/gizem-altinbas.svg",
+    "productCount": 0
+  },
+  {
+    "id": "aut-24",
+    "slug": "sinan-bilgesu",
+    "name": "Sinan Bilgesu",
+    "birthYear": 1968,
+    "nationality": "Türkiye",
+    "bio": "Sinan Bilgesu, bu proje için oluşturulmuş kurmaca bir yazardır. Eserlerinde gündelik hayatı sade bir dille anlatır.",
+    "photo": "/images/authors/sinan-bilgesu.svg",
+    "productCount": 0
+  }
+]

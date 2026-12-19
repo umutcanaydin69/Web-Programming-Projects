@@ -1,0 +1,6849 @@
+[
+  {
+    "id": "p-001",
+    "slug": "eski-mektuplar",
+    "title": "Eski Mektuplar",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-11",
+        "slug": "ece-bayramoglu",
+        "name": "Ece Bayramoğlu"
+      }
+    ],
+    "price": 71.44,
+    "listPrice": 109.9,
+    "discountRate": 35,
+    "stock": 74,
+    "images": [
+      "/images/products/eski-mektuplar-1.svg",
+      "/images/products/eski-mektuplar-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 3,
+    "salesCount": 4483,
+    "publishedAt": "2026-12-06",
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057726520",
+      "pageCount": 308,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-002",
+    "slug": "kirmizi-kis",
+    "title": "Kırmızı Kış",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-7",
+        "slug": "zeynep-sonmezler",
+        "name": "Zeynep Sönmezler"
+      }
+    ],
+    "price": 526.92,
+    "listPrice": 619.9,
+    "discountRate": 15,
+    "stock": 0,
+    "images": [
+      "/images/products/kirmizi-kis-1.svg",
+      "/images/products/kirmizi-kis-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 50,
+    "publishedAt": "2020-05-14",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058611047",
+      "pageCount": 213,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-003",
+    "slug": "uzak-kopru",
+    "title": "Uzak Köprü",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-23",
+        "slug": "gizem-altinbas",
+        "name": "Gizem Altınbaş"
+      }
+    ],
+    "price": 579.9,
+    "listPrice": 579.9,
+    "discountRate": 0,
+    "stock": 22,
+    "images": [
+      "/images/products/uzak-kopru-1.svg",
+      "/images/products/uzak-kopru-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 1256,
+    "publishedAt": "2026-09-18",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786054290710",
+      "pageCount": 535,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-004",
+    "slug": "ruzgarli-kopru",
+    "title": "Rüzgârlı Köprü",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-16",
+        "slug": "kaan-ozbilgin",
+        "name": "Kaan Özbilgin"
+      }
+    ],
+    "price": 579.9,
+    "listPrice": 579.9,
+    "discountRate": 0,
+    "stock": 134,
+    "images": [
+      "/images/products/ruzgarli-kopru-1.svg",
+      "/images/products/ruzgarli-kopru-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4.2,
+    "reviewCount": 6,
+    "salesCount": 1273,
+    "publishedAt": "2023-06-27",
+    "tags": [],
+    "variants": [
+      {
+        "id": "ruzgarli-kopru-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 134
+      },
+      {
+        "id": "ruzgarli-kopru-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 32
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786054157051",
+      "pageCount": 493,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-005",
+    "slug": "kayip-kis",
+    "title": "Kayıp Kış",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-1",
+        "slug": "elif-karacam",
+        "name": "Elif Karaçam"
+      }
+    ],
+    "price": 209.9,
+    "listPrice": 209.9,
+    "discountRate": 0,
+    "stock": 21,
+    "images": [
+      "/images/products/kayip-kis-1.svg",
+      "/images/products/kayip-kis-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1410,
+    "publishedAt": "2026-11-22",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "id": "kayip-kis-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 21
+      },
+      {
+        "id": "kayip-kis-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 21
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786059472012",
+      "pageCount": 83,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-006",
+    "slug": "uzak-bahce",
+    "title": "Uzak Bahçe",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-10",
+        "slug": "burak-aksoylu",
+        "name": "Burak Aksoylu"
+      }
+    ],
+    "price": 353.94,
+    "listPrice": 589.9,
+    "discountRate": 40,
+    "stock": 28,
+    "images": [
+      "/images/products/uzak-bahce-1.svg",
+      "/images/products/uzak-bahce-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2336,
+    "publishedAt": "2025-09-28",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051238425",
+      "pageCount": 221,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-007",
+    "slug": "eski-bahce",
+    "title": "Eski Bahçe",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-12",
+        "slug": "okan-ertunc",
+        "name": "Okan Ertunç"
+      }
+    ],
+    "price": 353.94,
+    "listPrice": 589.9,
+    "discountRate": 40,
+    "stock": 122,
+    "images": [
+      "/images/products/eski-bahce-1.svg",
+      "/images/products/eski-bahce-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3222,
+    "publishedAt": "2023-08-07",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "eski-bahce-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 122
+      },
+      {
+        "id": "eski-bahce-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 22
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786057681140",
+      "pageCount": 49,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-008",
+    "slug": "sessiz-mektuplar",
+    "title": "Sessiz Mektuplar",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-17",
+        "slug": "sevgi-sarihan",
+        "name": "Sevgi Sarıhan"
+      }
+    ],
+    "price": 207.92,
+    "listPrice": 259.9,
+    "discountRate": 20,
+    "stock": 118,
+    "images": [
+      "/images/products/sessiz-mektuplar-1.svg",
+      "/images/products/sessiz-mektuplar-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 1968,
+    "publishedAt": "2026-10-31",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059317535",
+      "pageCount": 293,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-009",
+    "slug": "eski-kis",
+    "title": "Eski Kış",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-24",
+        "slug": "sinan-bilgesu",
+        "name": "Sinan Bilgesu"
+      },
+      {
+        "id": "aut-3",
+        "slug": "selin-tunali",
+        "name": "Selin Tunalı"
+      }
+    ],
+    "price": 247.43,
+    "listPrice": 329.9,
+    "discountRate": 25,
+    "stock": 238,
+    "images": [
+      "/images/products/eski-kis-1.svg",
+      "/images/products/eski-kis-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4316,
+    "publishedAt": "2025-08-10",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053128229",
+      "pageCount": 520,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-010",
+    "slug": "son-sehir",
+    "title": "Son Şehir",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-18",
+        "slug": "arda-tekinalp",
+        "name": "Arda Tekinalp"
+      }
+    ],
+    "price": 185.94,
+    "listPrice": 309.9,
+    "discountRate": 40,
+    "stock": 217,
+    "images": [
+      "/images/products/son-sehir-1.svg",
+      "/images/products/son-sehir-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1386,
+    "publishedAt": "2022-06-15",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056307461",
+      "pageCount": 160,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-011",
+    "slug": "uzak-saat",
+    "title": "Uzak Saat",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-21",
+        "slug": "leyla-yazicioglu",
+        "name": "Leyla Yazıcıoğlu"
+      }
+    ],
+    "price": 329.94,
+    "listPrice": 549.9,
+    "discountRate": 40,
+    "stock": 77,
+    "images": [
+      "/images/products/uzak-saat-1.svg",
+      "/images/products/uzak-saat-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4.2,
+    "reviewCount": 6,
+    "salesCount": 3626,
+    "publishedAt": "2026-11-01",
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058019010",
+      "pageCount": 473,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-012",
+    "slug": "unutulmus-mektuplar",
+    "title": "Unutulmuş Mektuplar",
+    "type": "book",
+    "category": {
+      "id": "cat-2",
+      "slug": "roman",
+      "name": "Roman"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "roman"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-4",
+        "slug": "kerem-erdemir",
+        "name": "Kerem Erdemir"
+      }
+    ],
+    "price": 183.92,
+    "listPrice": 229.9,
+    "discountRate": 20,
+    "stock": 95,
+    "images": [
+      "/images/products/unutulmus-mektuplar-1.svg",
+      "/images/products/unutulmus-mektuplar-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3287,
+    "publishedAt": "2022-12-15",
+    "tags": [],
+    "variants": [
+      {
+        "id": "unutulmus-mektuplar-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 95
+      },
+      {
+        "id": "unutulmus-mektuplar-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 38
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786053972846",
+      "pageCount": 607,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-013",
+    "slug": "pencere-oykuleri",
+    "title": "Pencere Öyküleri",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-9",
+        "slug": "nazli-demirtas",
+        "name": "Nazlı Demirtaş"
+      }
+    ],
+    "price": 183.92,
+    "listPrice": 229.9,
+    "discountRate": 20,
+    "stock": 212,
+    "images": [
+      "/images/products/pencere-oykuleri-1.svg",
+      "/images/products/pencere-oykuleri-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 857,
+    "publishedAt": "2024-04-08",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055404130",
+      "pageCount": 304,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-014",
+    "slug": "tren-hikayeleri",
+    "title": "Tren Hikâyeleri",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-15",
+        "slug": "melis-cetinkaya",
+        "name": "Melis Çetinkaya"
+      }
+    ],
+    "price": 479.92,
+    "listPrice": 599.9,
+    "discountRate": 20,
+    "stock": 221,
+    "images": [
+      "/images/products/tren-hikayeleri-1.svg",
+      "/images/products/tren-hikayeleri-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 2328,
+    "publishedAt": "2024-11-12",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051484075",
+      "pageCount": 582,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-015",
+    "slug": "yagmur-notlari",
+    "title": "Yağmur Notları",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-8",
+        "slug": "emre-kayalar",
+        "name": "Emre Kayalar"
+      }
+    ],
+    "price": 215.92,
+    "listPrice": 269.9,
+    "discountRate": 20,
+    "stock": 101,
+    "images": [
+      "/images/products/yagmur-notlari-1.svg",
+      "/images/products/yagmur-notlari-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4,
+    "reviewCount": 6,
+    "salesCount": 2907,
+    "publishedAt": "2025-01-06",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057344076",
+      "pageCount": 124,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-016",
+    "slug": "kiyida-defteri",
+    "title": "Kıyıda Defteri",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-5",
+        "slug": "ayse-yucesoy",
+        "name": "Ayşe Yücesoy"
+      }
+    ],
+    "price": 589.9,
+    "listPrice": 589.9,
+    "discountRate": 0,
+    "stock": 210,
+    "images": [
+      "/images/products/kiyida-defteri-1.svg",
+      "/images/products/kiyida-defteri-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.4,
+    "reviewCount": 5,
+    "salesCount": 1066,
+    "publishedAt": "2026-12-06",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "id": "kiyida-defteri-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 210
+      },
+      {
+        "id": "kiyida-defteri-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 17
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786058883826",
+      "pageCount": 171,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-017",
+    "slug": "aksamustu-defteri",
+    "title": "Akşamüstü Defteri",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-6",
+        "slug": "mehmet-ilgaz",
+        "name": "Mehmet Ilgaz"
+      }
+    ],
+    "price": 272.94,
+    "listPrice": 419.9,
+    "discountRate": 35,
+    "stock": 19,
+    "images": [
+      "/images/products/aksamustu-defteri-1.svg",
+      "/images/products/aksamustu-defteri-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4.5,
+    "reviewCount": 6,
+    "salesCount": 4179,
+    "publishedAt": "2026-11-05",
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059476867",
+      "pageCount": 638,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-018",
+    "slug": "aksamustu-notlari",
+    "title": "Akşamüstü Notları",
+    "type": "book",
+    "category": {
+      "id": "cat-3",
+      "slug": "oyku",
+      "name": "Öykü"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "oyku"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-19",
+        "slug": "ipek-ulusoy",
+        "name": "İpek Ulusoy"
+      },
+      {
+        "id": "aut-2",
+        "slug": "deniz-akyol",
+        "name": "Deniz Akyol"
+      }
+    ],
+    "price": 317.94,
+    "listPrice": 529.9,
+    "discountRate": 40,
+    "stock": 48,
+    "images": [
+      "/images/products/aksamustu-notlari-1.svg",
+      "/images/products/aksamustu-notlari-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 3357,
+    "publishedAt": "2026-12-10",
+    "tags": [
+      "yeni",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056362958",
+      "pageCount": 554,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-019",
+    "slug": "toprak-sesi",
+    "title": "Toprak Sesi",
+    "type": "book",
+    "category": {
+      "id": "cat-4",
+      "slug": "siir",
+      "name": "Şiir"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "siir"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-22",
+        "slug": "onur-zorlutuna",
+        "name": "Onur Zorlutuna"
+      }
+    ],
+    "price": 377.91,
+    "listPrice": 419.9,
+    "discountRate": 10,
+    "stock": 31,
+    "images": [
+      "/images/products/toprak-sesi-1.svg",
+      "/images/products/toprak-sesi-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3.8,
+    "reviewCount": 4,
+    "salesCount": 1907,
+    "publishedAt": "2023-06-28",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059235853",
+      "pageCount": 251,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-020",
+    "slug": "gokyuzu-siirleri",
+    "title": "Gökyüzü Şiirleri",
+    "type": "book",
+    "category": {
+      "id": "cat-4",
+      "slug": "siir",
+      "name": "Şiir"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "siir"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-13",
+        "slug": "derya-gokdere",
+        "name": "Derya Gökdere"
+      }
+    ],
+    "price": 296.91,
+    "listPrice": 329.9,
+    "discountRate": 10,
+    "stock": 193,
+    "images": [
+      "/images/products/gokyuzu-siirleri-1.svg",
+      "/images/products/gokyuzu-siirleri-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4,
+    "reviewCount": 6,
+    "salesCount": 1481,
+    "publishedAt": "2022-07-07",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058116931",
+      "pageCount": 531,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-021",
+    "slug": "gokyuzu-dizeleri",
+    "title": "Gökyüzü Dizeleri",
+    "type": "book",
+    "category": {
+      "id": "cat-4",
+      "slug": "siir",
+      "name": "Şiir"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "siir"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-20",
+        "slug": "cem-varlikli",
+        "name": "Cem Varlıklı"
+      }
+    ],
+    "price": 107.94,
+    "listPrice": 179.9,
+    "discountRate": 40,
+    "stock": 111,
+    "images": [
+      "/images/products/gokyuzu-dizeleri-1.svg",
+      "/images/products/gokyuzu-dizeleri-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3393,
+    "publishedAt": "2021-09-08",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "gokyuzu-dizeleri-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 111
+      },
+      {
+        "id": "gokyuzu-dizeleri-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 6
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786058430945",
+      "pageCount": 231,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-022",
+    "slug": "gokyuzu-sesi",
+    "title": "Gökyüzü Sesi",
+    "type": "book",
+    "category": {
+      "id": "cat-4",
+      "slug": "siir",
+      "name": "Şiir"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "siir"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-14",
+        "slug": "tolga-uzunyayla",
+        "name": "Tolga Uzunyayla"
+      }
+    ],
+    "price": 246.94,
+    "listPrice": 379.9,
+    "discountRate": 35,
+    "stock": 0,
+    "images": [
+      "/images/products/gokyuzu-sesi-1.svg",
+      "/images/products/gokyuzu-sesi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 4535,
+    "publishedAt": "2023-12-30",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "gokyuzu-sesi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 0
+      },
+      {
+        "id": "gokyuzu-sesi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 0
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786050557459",
+      "pageCount": 324,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-023",
+    "slug": "mavi-sesi",
+    "title": "Mavi Sesi",
+    "type": "book",
+    "category": {
+      "id": "cat-4",
+      "slug": "siir",
+      "name": "Şiir"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "siir"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-21",
+        "slug": "leyla-yazicioglu",
+        "name": "Leyla Yazıcıoğlu"
+      }
+    ],
+    "price": 350.94,
+    "listPrice": 539.9,
+    "discountRate": 35,
+    "stock": 123,
+    "images": [
+      "/images/products/mavi-sesi-1.svg",
+      "/images/products/mavi-sesi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4192,
+    "publishedAt": "2021-09-18",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059549813",
+      "pageCount": 404,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 7
+    }
+  },
+  {
+    "id": "p-024",
+    "slug": "yurumek-ustune-notlar",
+    "title": "Yürümek Üstüne Notlar",
+    "type": "book",
+    "category": {
+      "id": "cat-5",
+      "slug": "deneme",
+      "name": "Deneme"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "deneme"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-9",
+        "slug": "nazli-demirtas",
+        "name": "Nazlı Demirtaş"
+      }
+    ],
+    "price": 110.44,
+    "listPrice": 169.9,
+    "discountRate": 35,
+    "stock": 223,
+    "images": [
+      "/images/products/yurumek-ustune-notlar-1.svg",
+      "/images/products/yurumek-ustune-notlar-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 2,
+    "reviewCount": 1,
+    "salesCount": 1522,
+    "publishedAt": "2024-01-30",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050200003",
+      "pageCount": 332,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-025",
+    "slug": "okumak-ve-zaman",
+    "title": "Okumak ve Zaman",
+    "type": "book",
+    "category": {
+      "id": "cat-5",
+      "slug": "deneme",
+      "name": "Deneme"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "deneme"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-23",
+        "slug": "gizem-altinbas",
+        "name": "Gizem Altınbaş"
+      }
+    ],
+    "price": 397.42,
+    "listPrice": 529.9,
+    "discountRate": 25,
+    "stock": 20,
+    "images": [
+      "/images/products/okumak-ve-zaman-1.svg",
+      "/images/products/okumak-ve-zaman-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3.3,
+    "reviewCount": 4,
+    "salesCount": 24,
+    "publishedAt": "2022-12-02",
+    "tags": [],
+    "variants": [
+      {
+        "id": "okumak-ve-zaman-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 20
+      },
+      {
+        "id": "okumak-ve-zaman-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 20
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786053899914",
+      "pageCount": 105,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-026",
+    "slug": "beklemek-ustune-notlar",
+    "title": "Beklemek Üstüne Notlar",
+    "type": "book",
+    "category": {
+      "id": "cat-5",
+      "slug": "deneme",
+      "name": "Deneme"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "deneme"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-6",
+        "slug": "mehmet-ilgaz",
+        "name": "Mehmet Ilgaz"
+      }
+    ],
+    "price": 233.91,
+    "listPrice": 259.9,
+    "discountRate": 10,
+    "stock": 68,
+    "images": [
+      "/images/products/beklemek-ustune-notlar-1.svg",
+      "/images/products/beklemek-ustune-notlar-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2281,
+    "publishedAt": "2026-11-14",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "id": "beklemek-ustune-notlar-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 68
+      },
+      {
+        "id": "beklemek-ustune-notlar-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 28
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786051904542",
+      "pageCount": 74,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 3
+    }
+  },
+  {
+    "id": "p-027",
+    "slug": "hatirlamak-ve-zaman",
+    "title": "Hatırlamak ve Zaman",
+    "type": "book",
+    "category": {
+      "id": "cat-5",
+      "slug": "deneme",
+      "name": "Deneme"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "deneme"
+    ],
+    "publisher": {
+      "id": "pub-2",
+      "slug": "mavi-kalem-yayinevi",
+      "name": "Mavi Kalem Yayınevi"
+    },
+    "authors": [
+      {
+        "id": "aut-2",
+        "slug": "deniz-akyol",
+        "name": "Deniz Akyol"
+      }
+    ],
+    "price": 450.42,
+    "listPrice": 529.9,
+    "discountRate": 15,
+    "stock": 51,
+    "images": [
+      "/images/products/hatirlamak-ve-zaman-1.svg",
+      "/images/products/hatirlamak-ve-zaman-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3.2,
+    "reviewCount": 5,
+    "salesCount": 261,
+    "publishedAt": "2022-06-29",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058545335",
+      "pageCount": 377,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-028",
+    "slug": "yazmak-ustune-notlar",
+    "title": "Yazmak Üstüne Notlar",
+    "type": "book",
+    "category": {
+      "id": "cat-5",
+      "slug": "deneme",
+      "name": "Deneme"
+    },
+    "categoryPath": [
+      "edebiyat",
+      "deneme"
+    ],
+    "publisher": {
+      "id": "pub-1",
+      "slug": "kuzey-yildizi-yayinlari",
+      "name": "Kuzey Yıldızı Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-3",
+        "slug": "selin-tunali",
+        "name": "Selin Tunalı"
+      }
+    ],
+    "price": 275.94,
+    "listPrice": 459.9,
+    "discountRate": 40,
+    "stock": 219,
+    "images": [
+      "/images/products/yazmak-ustune-notlar-1.svg",
+      "/images/products/yazmak-ustune-notlar-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4.5,
+    "reviewCount": 4,
+    "salesCount": 1784,
+    "publishedAt": "2026-05-24",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057254177",
+      "pageCount": 358,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-029",
+    "slug": "kucuk-tavsan",
+    "title": "Küçük Tavşan",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-18",
+        "slug": "arda-tekinalp",
+        "name": "Arda Tekinalp"
+      }
+    ],
+    "price": 293.94,
+    "listPrice": 489.9,
+    "discountRate": 40,
+    "stock": 33,
+    "images": [
+      "/images/products/kucuk-tavsan-1.svg",
+      "/images/products/kucuk-tavsan-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4.3,
+    "reviewCount": 4,
+    "salesCount": 4097,
+    "publishedAt": "2022-04-05",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "kucuk-tavsan-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 33
+      },
+      {
+        "id": "kucuk-tavsan-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 24
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786052182031",
+      "pageCount": 123,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-030",
+    "slug": "merakli-tavsan",
+    "title": "Meraklı Tavşan",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-7",
+        "slug": "zeynep-sonmezler",
+        "name": "Zeynep Sönmezler"
+      }
+    ],
+    "price": 433.42,
+    "listPrice": 509.9,
+    "discountRate": 15,
+    "stock": 68,
+    "images": [
+      "/images/products/merakli-tavsan-1.svg",
+      "/images/products/merakli-tavsan-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4214,
+    "publishedAt": "2025-07-25",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786054296521",
+      "pageCount": 156,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-031",
+    "slug": "neseli-ejderha",
+    "title": "Neşeli Ejderha",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-24",
+        "slug": "sinan-bilgesu",
+        "name": "Sinan Bilgesu"
+      },
+      {
+        "id": "aut-5",
+        "slug": "ayse-yucesoy",
+        "name": "Ayşe Yücesoy"
+      }
+    ],
+    "price": 217.43,
+    "listPrice": 289.9,
+    "discountRate": 25,
+    "stock": 216,
+    "images": [
+      "/images/products/neseli-ejderha-1.svg",
+      "/images/products/neseli-ejderha-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1935,
+    "publishedAt": "2025-10-23",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050432121",
+      "pageCount": 632,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-032",
+    "slug": "kucuk-ayicik",
+    "title": "Küçük Ayıcık",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-11",
+        "slug": "ece-bayramoglu",
+        "name": "Ece Bayramoğlu"
+      }
+    ],
+    "price": 293.94,
+    "listPrice": 489.9,
+    "discountRate": 40,
+    "stock": 153,
+    "images": [
+      "/images/products/kucuk-ayicik-1.svg",
+      "/images/products/kucuk-ayicik-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1857,
+    "publishedAt": "2025-02-12",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051176178",
+      "pageCount": 130,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-033",
+    "slug": "uykucu-kaplumbaga",
+    "title": "Uykucu Kaplumbağa",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-19",
+        "slug": "ipek-ulusoy",
+        "name": "İpek Ulusoy"
+      }
+    ],
+    "price": 476.91,
+    "listPrice": 529.9,
+    "discountRate": 10,
+    "stock": 139,
+    "images": [
+      "/images/products/uykucu-kaplumbaga-1.svg",
+      "/images/products/uykucu-kaplumbaga-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "salesCount": 943,
+    "publishedAt": "2022-02-08",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058263093",
+      "pageCount": 129,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-034",
+    "slug": "merakli-bulut",
+    "title": "Meraklı Bulut",
+    "type": "book",
+    "category": {
+      "id": "cat-7",
+      "slug": "masal",
+      "name": "Masal"
+    },
+    "categoryPath": [
+      "cocuk",
+      "masal"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-16",
+        "slug": "kaan-ozbilgin",
+        "name": "Kaan Özbilgin"
+      }
+    ],
+    "price": 79.92,
+    "listPrice": 99.9,
+    "discountRate": 20,
+    "stock": 0,
+    "images": [
+      "/images/products/merakli-bulut-1.svg",
+      "/images/products/merakli-bulut-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2461,
+    "publishedAt": "2026-10-25",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057009340",
+      "pageCount": 247,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-035",
+    "slug": "ali-ile-parkta-bir-gun",
+    "title": "Ali ile Parkta Bir Gün",
+    "type": "book",
+    "category": {
+      "id": "cat-8",
+      "slug": "ilk-okuma",
+      "name": "İlk Okuma"
+    },
+    "categoryPath": [
+      "cocuk",
+      "ilk-okuma"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-10",
+        "slug": "burak-aksoylu",
+        "name": "Burak Aksoylu"
+      }
+    ],
+    "price": 377.91,
+    "listPrice": 419.9,
+    "discountRate": 10,
+    "stock": 14,
+    "images": [
+      "/images/products/ali-ile-parkta-bir-gun-1.svg",
+      "/images/products/ali-ile-parkta-bir-gun-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 964,
+    "publishedAt": "2020-03-06",
+    "tags": [],
+    "variants": [
+      {
+        "id": "ali-ile-parkta-bir-gun-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 14
+      },
+      {
+        "id": "ali-ile-parkta-bir-gun-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 14
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786051548289",
+      "pageCount": 626,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-036",
+    "slug": "can-ile-yaz-tatili",
+    "title": "Can ile Yaz Tatili",
+    "type": "book",
+    "category": {
+      "id": "cat-8",
+      "slug": "ilk-okuma",
+      "name": "İlk Okuma"
+    },
+    "categoryPath": [
+      "cocuk",
+      "ilk-okuma"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-20",
+        "slug": "cem-varlikli",
+        "name": "Cem Varlıklı"
+      },
+      {
+        "id": "aut-14",
+        "slug": "tolga-uzunyayla",
+        "name": "Tolga Uzunyayla"
+      }
+    ],
+    "price": 440.91,
+    "listPrice": 489.9,
+    "discountRate": 10,
+    "stock": 214,
+    "images": [
+      "/images/products/can-ile-yaz-tatili-1.svg",
+      "/images/products/can-ile-yaz-tatili-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4524,
+    "publishedAt": "2026-02-05",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "id": "can-ile-yaz-tatili-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 214
+      },
+      {
+        "id": "can-ile-yaz-tatili-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 32
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786052793930",
+      "pageCount": 381,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-037",
+    "slug": "defne-ile-bahce-partisi",
+    "title": "Defne ile Bahçe Partisi",
+    "type": "book",
+    "category": {
+      "id": "cat-8",
+      "slug": "ilk-okuma",
+      "name": "İlk Okuma"
+    },
+    "categoryPath": [
+      "cocuk",
+      "ilk-okuma"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-17",
+        "slug": "sevgi-sarihan",
+        "name": "Sevgi Sarıhan"
+      },
+      {
+        "id": "aut-8",
+        "slug": "emre-kayalar",
+        "name": "Emre Kayalar"
+      }
+    ],
+    "price": 271.92,
+    "listPrice": 339.9,
+    "discountRate": 20,
+    "stock": 135,
+    "images": [
+      "/images/products/defne-ile-bahce-partisi-1.svg",
+      "/images/products/defne-ile-bahce-partisi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 4.2,
+    "reviewCount": 6,
+    "salesCount": 1521,
+    "publishedAt": "2026-07-29",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053719137",
+      "pageCount": 143,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-038",
+    "slug": "can-ile-kayip-top",
+    "title": "Can ile Kayıp Top",
+    "type": "book",
+    "category": {
+      "id": "cat-8",
+      "slug": "ilk-okuma",
+      "name": "İlk Okuma"
+    },
+    "categoryPath": [
+      "cocuk",
+      "ilk-okuma"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-12",
+        "slug": "okan-ertunc",
+        "name": "Okan Ertunç"
+      }
+    ],
+    "price": 356.93,
+    "listPrice": 509.9,
+    "discountRate": 30,
+    "stock": 26,
+    "images": [
+      "/images/products/can-ile-kayip-top-1.svg",
+      "/images/products/can-ile-kayip-top-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3,
+    "reviewCount": 1,
+    "salesCount": 1826,
+    "publishedAt": "2025-09-07",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055534875",
+      "pageCount": 309,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-039",
+    "slug": "ece-ile-parkta-bir-gun",
+    "title": "Ece ile Parkta Bir Gün",
+    "type": "book",
+    "category": {
+      "id": "cat-8",
+      "slug": "ilk-okuma",
+      "name": "İlk Okuma"
+    },
+    "categoryPath": [
+      "cocuk",
+      "ilk-okuma"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-22",
+        "slug": "onur-zorlutuna",
+        "name": "Onur Zorlutuna"
+      }
+    ],
+    "price": 132.93,
+    "listPrice": 189.9,
+    "discountRate": 30,
+    "stock": 250,
+    "images": [
+      "/images/products/ece-ile-parkta-bir-gun-1.svg",
+      "/images/products/ece-ile-parkta-bir-gun-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2518,
+    "publishedAt": "2021-05-29",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059452878",
+      "pageCount": 331,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-040",
+    "slug": "hayvanlar-boyama-kitabi",
+    "title": "Hayvanlar Boyama Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-9",
+      "slug": "boyama-ve-etkinlik",
+      "name": "Boyama ve Etkinlik"
+    },
+    "categoryPath": [
+      "cocuk",
+      "boyama-ve-etkinlik"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-15",
+        "slug": "melis-cetinkaya",
+        "name": "Melis Çetinkaya"
+      }
+    ],
+    "price": 368.91,
+    "listPrice": 409.9,
+    "discountRate": 10,
+    "stock": 234,
+    "images": [
+      "/images/products/hayvanlar-boyama-kitabi-1.svg",
+      "/images/products/hayvanlar-boyama-kitabi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2844,
+    "publishedAt": "2026-12-04",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058601130",
+      "pageCount": 508,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-041",
+    "slug": "mevsimler-boyama-kitabi",
+    "title": "Mevsimler Boyama Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-9",
+      "slug": "boyama-ve-etkinlik",
+      "name": "Boyama ve Etkinlik"
+    },
+    "categoryPath": [
+      "cocuk",
+      "boyama-ve-etkinlik"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-13",
+        "slug": "derya-gokdere",
+        "name": "Derya Gökdere"
+      }
+    ],
+    "price": 127.92,
+    "listPrice": 159.9,
+    "discountRate": 20,
+    "stock": 223,
+    "images": [
+      "/images/products/mevsimler-boyama-kitabi-1.svg",
+      "/images/products/mevsimler-boyama-kitabi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1154,
+    "publishedAt": "2024-12-26",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058044043",
+      "pageCount": 522,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-042",
+    "slug": "uzay-boyama-kitabi",
+    "title": "Uzay Boyama Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-9",
+      "slug": "boyama-ve-etkinlik",
+      "name": "Boyama ve Etkinlik"
+    },
+    "categoryPath": [
+      "cocuk",
+      "boyama-ve-etkinlik"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-4",
+        "slug": "kerem-erdemir",
+        "name": "Kerem Erdemir"
+      }
+    ],
+    "price": 259.9,
+    "listPrice": 259.9,
+    "discountRate": 0,
+    "stock": 63,
+    "images": [
+      "/images/products/uzay-boyama-kitabi-1.svg",
+      "/images/products/uzay-boyama-kitabi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4.8,
+    "reviewCount": 4,
+    "salesCount": 1245,
+    "publishedAt": "2026-11-13",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "id": "uzay-boyama-kitabi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 63
+      },
+      {
+        "id": "uzay-boyama-kitabi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 23
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786055628819",
+      "pageCount": 247,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-043",
+    "slug": "uzay-cikartmali-etkinlik",
+    "title": "Uzay Çıkartmalı Etkinlik",
+    "type": "book",
+    "category": {
+      "id": "cat-9",
+      "slug": "boyama-ve-etkinlik",
+      "name": "Boyama ve Etkinlik"
+    },
+    "categoryPath": [
+      "cocuk",
+      "boyama-ve-etkinlik"
+    ],
+    "publisher": {
+      "id": "pub-5",
+      "slug": "ada-cocuk-yayinlari",
+      "name": "Ada Çocuk Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-1",
+        "slug": "elif-karacam",
+        "name": "Elif Karaçam"
+      },
+      {
+        "id": "aut-20",
+        "slug": "cem-varlikli",
+        "name": "Cem Varlıklı"
+      }
+    ],
+    "price": 389.9,
+    "listPrice": 389.9,
+    "discountRate": 0,
+    "stock": 130,
+    "images": [
+      "/images/products/uzay-cikartmali-etkinlik-1.svg",
+      "/images/products/uzay-cikartmali-etkinlik-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 5,
+    "salesCount": 4506,
+    "publishedAt": "2022-06-12",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "id": "uzay-cikartmali-etkinlik-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 130
+      },
+      {
+        "id": "uzay-cikartmali-etkinlik-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 26
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786057725776",
+      "pageCount": 500,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-044",
+    "slug": "7-sinif-sosyal-bilgiler-kitabi",
+    "title": "7. Sınıf Sosyal Bilgiler Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-11",
+      "slug": "okula-yardimci",
+      "name": "Okula Yardımcı"
+    },
+    "categoryPath": [
+      "egitim",
+      "okula-yardimci"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-13",
+        "slug": "derya-gokdere",
+        "name": "Derya Gökdere"
+      }
+    ],
+    "price": 111.92,
+    "listPrice": 139.9,
+    "discountRate": 20,
+    "stock": 0,
+    "images": [
+      "/images/products/7-sinif-sosyal-bilgiler-kitabi-1.svg",
+      "/images/products/7-sinif-sosyal-bilgiler-kitabi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 848,
+    "publishedAt": "2021-02-16",
+    "tags": [],
+    "variants": [
+      {
+        "id": "7-sinif-sosyal-bilgiler-kitabi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 0
+      },
+      {
+        "id": "7-sinif-sosyal-bilgiler-kitabi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 0
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786051808932",
+      "pageCount": 103,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 7
+    }
+  },
+  {
+    "id": "p-045",
+    "slug": "8-sinif-matematik-soru-bankasi",
+    "title": "8. Sınıf Matematik Soru Bankası",
+    "type": "book",
+    "category": {
+      "id": "cat-11",
+      "slug": "okula-yardimci",
+      "name": "Okula Yardımcı"
+    },
+    "categoryPath": [
+      "egitim",
+      "okula-yardimci"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-15",
+        "slug": "melis-cetinkaya",
+        "name": "Melis Çetinkaya"
+      }
+    ],
+    "price": 127.42,
+    "listPrice": 149.9,
+    "discountRate": 15,
+    "stock": 93,
+    "images": [
+      "/images/products/8-sinif-matematik-soru-bankasi-1.svg",
+      "/images/products/8-sinif-matematik-soru-bankasi-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3016,
+    "publishedAt": "2026-06-08",
+    "tags": [],
+    "variants": [
+      {
+        "id": "8-sinif-matematik-soru-bankasi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 93
+      },
+      {
+        "id": "8-sinif-matematik-soru-bankasi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 5
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786057249173",
+      "pageCount": 480,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-046",
+    "slug": "6-sinif-matematik-soru-bankasi",
+    "title": "6. Sınıf Matematik Soru Bankası",
+    "type": "book",
+    "category": {
+      "id": "cat-11",
+      "slug": "okula-yardimci",
+      "name": "Okula Yardımcı"
+    },
+    "categoryPath": [
+      "egitim",
+      "okula-yardimci"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-8",
+        "slug": "emre-kayalar",
+        "name": "Emre Kayalar"
+      }
+    ],
+    "price": 99.9,
+    "listPrice": 99.9,
+    "discountRate": 0,
+    "stock": 18,
+    "images": [
+      "/images/products/6-sinif-matematik-soru-bankasi-1.svg",
+      "/images/products/6-sinif-matematik-soru-bankasi-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 1122,
+    "publishedAt": "2021-12-09",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051468860",
+      "pageCount": 540,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-047",
+    "slug": "6-sinif-fen-bilimleri-deneme",
+    "title": "6. Sınıf Fen Bilimleri Deneme",
+    "type": "book",
+    "category": {
+      "id": "cat-11",
+      "slug": "okula-yardimci",
+      "name": "Okula Yardımcı"
+    },
+    "categoryPath": [
+      "egitim",
+      "okula-yardimci"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-4",
+        "slug": "kerem-erdemir",
+        "name": "Kerem Erdemir"
+      }
+    ],
+    "price": 649.9,
+    "listPrice": 649.9,
+    "discountRate": 0,
+    "stock": 103,
+    "images": [
+      "/images/products/6-sinif-fen-bilimleri-deneme-1.svg",
+      "/images/products/6-sinif-fen-bilimleri-deneme-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 3.2,
+    "reviewCount": 5,
+    "salesCount": 3341,
+    "publishedAt": "2023-04-04",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057341716",
+      "pageCount": 137,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-048",
+    "slug": "7-sinif-matematik-soru-bankasi",
+    "title": "7. Sınıf Matematik Soru Bankası",
+    "type": "book",
+    "category": {
+      "id": "cat-11",
+      "slug": "okula-yardimci",
+      "name": "Okula Yardımcı"
+    },
+    "categoryPath": [
+      "egitim",
+      "okula-yardimci"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-3",
+        "slug": "selin-tunali",
+        "name": "Selin Tunalı"
+      }
+    ],
+    "price": 181.94,
+    "listPrice": 279.9,
+    "discountRate": 35,
+    "stock": 56,
+    "images": [
+      "/images/products/7-sinif-matematik-soru-bankasi-1.svg",
+      "/images/products/7-sinif-matematik-soru-bankasi-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3,
+    "reviewCount": 1,
+    "salesCount": 3389,
+    "publishedAt": "2024-11-29",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053208518",
+      "pageCount": 270,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-049",
+    "slug": "pratik-ingilizce",
+    "title": "Pratik İngilizce",
+    "type": "book",
+    "category": {
+      "id": "cat-12",
+      "slug": "yabanci-dil",
+      "name": "Yabancı Dil"
+    },
+    "categoryPath": [
+      "egitim",
+      "yabanci-dil"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-1",
+        "slug": "elif-karacam",
+        "name": "Elif Karaçam"
+      }
+    ],
+    "price": 272.93,
+    "listPrice": 389.9,
+    "discountRate": 30,
+    "stock": 95,
+    "images": [
+      "/images/products/pratik-ingilizce-1.svg",
+      "/images/products/pratik-ingilizce-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 2403,
+    "publishedAt": "2022-01-20",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056879975",
+      "pageCount": 558,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-050",
+    "slug": "gunluk-ingilizce",
+    "title": "Günlük İngilizce",
+    "type": "book",
+    "category": {
+      "id": "cat-12",
+      "slug": "yabanci-dil",
+      "name": "Yabancı Dil"
+    },
+    "categoryPath": [
+      "egitim",
+      "yabanci-dil"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-10",
+        "slug": "burak-aksoylu",
+        "name": "Burak Aksoylu"
+      }
+    ],
+    "price": 579.9,
+    "listPrice": 579.9,
+    "discountRate": 0,
+    "stock": 136,
+    "images": [
+      "/images/products/gunluk-ingilizce-1.svg",
+      "/images/products/gunluk-ingilizce-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3,
+    "reviewCount": 2,
+    "salesCount": 3175,
+    "publishedAt": "2024-09-28",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055794323",
+      "pageCount": 392,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-051",
+    "slug": "pratik-ingilizce-gramer",
+    "title": "Pratik İngilizce Gramer",
+    "type": "book",
+    "category": {
+      "id": "cat-12",
+      "slug": "yabanci-dil",
+      "name": "Yabancı Dil"
+    },
+    "categoryPath": [
+      "egitim",
+      "yabanci-dil"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-7",
+        "slug": "zeynep-sonmezler",
+        "name": "Zeynep Sönmezler"
+      }
+    ],
+    "price": 399.9,
+    "listPrice": 399.9,
+    "discountRate": 0,
+    "stock": 199,
+    "images": [
+      "/images/products/pratik-ingilizce-gramer-1.svg",
+      "/images/products/pratik-ingilizce-gramer-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 3392,
+    "publishedAt": "2024-11-12",
+    "tags": [],
+    "variants": [
+      {
+        "id": "pratik-ingilizce-gramer-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 199
+      },
+      {
+        "id": "pratik-ingilizce-gramer-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 12
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786057382528",
+      "pageCount": 162,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-052",
+    "slug": "adim-adim-ingilizce",
+    "title": "Adım Adım İngilizce",
+    "type": "book",
+    "category": {
+      "id": "cat-12",
+      "slug": "yabanci-dil",
+      "name": "Yabancı Dil"
+    },
+    "categoryPath": [
+      "egitim",
+      "yabanci-dil"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-12",
+        "slug": "okan-ertunc",
+        "name": "Okan Ertunç"
+      }
+    ],
+    "price": 119.9,
+    "listPrice": 119.9,
+    "discountRate": 0,
+    "stock": 221,
+    "images": [
+      "/images/products/adim-adim-ingilizce-1.svg",
+      "/images/products/adim-adim-ingilizce-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3.5,
+    "reviewCount": 4,
+    "salesCount": 3402,
+    "publishedAt": "2023-08-28",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050805376",
+      "pageCount": 619,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-053",
+    "slug": "kpss-guncel-bilgiler-deneme-seti-2027",
+    "title": "KPSS Güncel Bilgiler Deneme Seti 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-14",
+      "slug": "kpss-genel-kultur",
+      "name": "KPSS Genel Kültür"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-genel-kultur"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-11",
+        "slug": "ece-bayramoglu",
+        "name": "Ece Bayramoğlu"
+      }
+    ],
+    "price": 377.94,
+    "listPrice": 629.9,
+    "discountRate": 40,
+    "stock": 171,
+    "images": [
+      "/images/products/kpss-guncel-bilgiler-deneme-seti-2027-1.svg",
+      "/images/products/kpss-guncel-bilgiler-deneme-seti-2027-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3.8,
+    "reviewCount": 6,
+    "salesCount": 1274,
+    "publishedAt": "2026-11-15",
+    "tags": [
+      "yeni",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055202859",
+      "pageCount": 338,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-054",
+    "slug": "kpss-genel-kultur-konu-anlatimi-2027",
+    "title": "KPSS Genel Kültür Konu Anlatımı 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-14",
+      "slug": "kpss-genel-kultur",
+      "name": "KPSS Genel Kültür"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-genel-kultur"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-24",
+        "slug": "sinan-bilgesu",
+        "name": "Sinan Bilgesu"
+      }
+    ],
+    "price": 69.93,
+    "listPrice": 99.9,
+    "discountRate": 30,
+    "stock": 191,
+    "images": [
+      "/images/products/kpss-genel-kultur-konu-anlatimi-2027-1.svg",
+      "/images/products/kpss-genel-kultur-konu-anlatimi-2027-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3,
+    "reviewCount": 2,
+    "salesCount": 4856,
+    "publishedAt": "2026-12-17",
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050291902",
+      "pageCount": 183,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-055",
+    "slug": "kpss-guncel-bilgiler-soru-bankasi-2027",
+    "title": "KPSS Güncel Bilgiler Soru Bankası 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-14",
+      "slug": "kpss-genel-kultur",
+      "name": "KPSS Genel Kültür"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-genel-kultur"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-18",
+        "slug": "arda-tekinalp",
+        "name": "Arda Tekinalp"
+      }
+    ],
+    "price": 339.9,
+    "listPrice": 339.9,
+    "discountRate": 0,
+    "stock": 61,
+    "images": [
+      "/images/products/kpss-guncel-bilgiler-soru-bankasi-2027-1.svg",
+      "/images/products/kpss-guncel-bilgiler-soru-bankasi-2027-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 834,
+    "publishedAt": "2023-03-16",
+    "tags": [],
+    "variants": [
+      {
+        "id": "kpss-guncel-bilgiler-soru-bankasi-2027-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 61
+      },
+      {
+        "id": "kpss-guncel-bilgiler-soru-bankasi-2027-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 3
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786050316438",
+      "pageCount": 639,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-056",
+    "slug": "kpss-tarih-cikmis-sorular-2027",
+    "title": "KPSS Tarih Çıkmış Sorular 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-14",
+      "slug": "kpss-genel-kultur",
+      "name": "KPSS Genel Kültür"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-genel-kultur"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-23",
+        "slug": "gizem-altinbas",
+        "name": "Gizem Altınbaş"
+      }
+    ],
+    "price": 300.93,
+    "listPrice": 429.9,
+    "discountRate": 30,
+    "stock": 114,
+    "images": [
+      "/images/products/kpss-tarih-cikmis-sorular-2027-1.svg",
+      "/images/products/kpss-tarih-cikmis-sorular-2027-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3,
+    "reviewCount": 1,
+    "salesCount": 3135,
+    "publishedAt": "2025-01-27",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786052583999",
+      "pageCount": 278,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-057",
+    "slug": "kpss-cografya-soru-bankasi-2027",
+    "title": "KPSS Coğrafya Soru Bankası 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-14",
+      "slug": "kpss-genel-kultur",
+      "name": "KPSS Genel Kültür"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-genel-kultur"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-5",
+        "slug": "ayse-yucesoy",
+        "name": "Ayşe Yücesoy"
+      }
+    ],
+    "price": 434.92,
+    "listPrice": 579.9,
+    "discountRate": 25,
+    "stock": 0,
+    "images": [
+      "/images/products/kpss-cografya-soru-bankasi-2027-1.svg",
+      "/images/products/kpss-cografya-soru-bankasi-2027-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4725,
+    "publishedAt": "2026-10-24",
+    "tags": [
+      "yeni",
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051633787",
+      "pageCount": 50,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-058",
+    "slug": "kpss-program-gelistirme-soru-bankasi-2027",
+    "title": "KPSS Program Geliştirme Soru Bankası 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-15",
+      "slug": "kpss-egitim-bilimleri",
+      "name": "KPSS Eğitim Bilimleri"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-egitim-bilimleri"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-17",
+        "slug": "sevgi-sarihan",
+        "name": "Sevgi Sarıhan"
+      }
+    ],
+    "price": 87.92,
+    "listPrice": 109.9,
+    "discountRate": 20,
+    "stock": 142,
+    "images": [
+      "/images/products/kpss-program-gelistirme-soru-bankasi-2027-1.svg",
+      "/images/products/kpss-program-gelistirme-soru-bankasi-2027-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4.2,
+    "reviewCount": 5,
+    "salesCount": 2874,
+    "publishedAt": "2021-04-27",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053336792",
+      "pageCount": 532,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-059",
+    "slug": "kpss-ogrenme-psikolojisi-konu-anlatimi-2027",
+    "title": "KPSS Öğrenme Psikolojisi Konu Anlatımı 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-15",
+      "slug": "kpss-egitim-bilimleri",
+      "name": "KPSS Eğitim Bilimleri"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-egitim-bilimleri"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-22",
+        "slug": "onur-zorlutuna",
+        "name": "Onur Zorlutuna"
+      }
+    ],
+    "price": 194.94,
+    "listPrice": 299.9,
+    "discountRate": 35,
+    "stock": 220,
+    "images": [
+      "/images/products/kpss-ogrenme-psikolojisi-konu-anlatimi-2027-1.svg",
+      "/images/products/kpss-ogrenme-psikolojisi-konu-anlatimi-2027-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 3617,
+    "publishedAt": "2023-05-08",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786052505335",
+      "pageCount": 454,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-060",
+    "slug": "kpss-program-gelistirme-cep-kitabi-2027",
+    "title": "KPSS Program Geliştirme Cep Kitabı 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-15",
+      "slug": "kpss-egitim-bilimleri",
+      "name": "KPSS Eğitim Bilimleri"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-egitim-bilimleri"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-14",
+        "slug": "tolga-uzunyayla",
+        "name": "Tolga Uzunyayla"
+      }
+    ],
+    "price": 335.92,
+    "listPrice": 419.9,
+    "discountRate": 20,
+    "stock": 44,
+    "images": [
+      "/images/products/kpss-program-gelistirme-cep-kitabi-2027-1.svg",
+      "/images/products/kpss-program-gelistirme-cep-kitabi-2027-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 5,
+    "reviewCount": 2,
+    "salesCount": 1848,
+    "publishedAt": "2026-11-14",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056647949",
+      "pageCount": 198,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-061",
+    "slug": "kpss-ogrenme-psikolojisi-soru-bankasi-2027",
+    "title": "KPSS Öğrenme Psikolojisi Soru Bankası 2027",
+    "type": "book",
+    "category": {
+      "id": "cat-15",
+      "slug": "kpss-egitim-bilimleri",
+      "name": "KPSS Eğitim Bilimleri"
+    },
+    "categoryPath": [
+      "kpss",
+      "kpss-egitim-bilimleri"
+    ],
+    "publisher": {
+      "id": "pub-7",
+      "slug": "basamak-akademi-yayinlari",
+      "name": "Basamak Akademi Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-9",
+        "slug": "nazli-demirtas",
+        "name": "Nazlı Demirtaş"
+      }
+    ],
+    "price": 229.9,
+    "listPrice": 229.9,
+    "discountRate": 0,
+    "stock": 0,
+    "images": [
+      "/images/products/kpss-ogrenme-psikolojisi-soru-bankasi-2027-1.svg",
+      "/images/products/kpss-ogrenme-psikolojisi-soru-bankasi-2027-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3227,
+    "publishedAt": "2025-08-31",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058072770",
+      "pageCount": 451,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-062",
+    "slug": "saray-ve-sehir-sanat-ve-toplum",
+    "title": "Saray ve Şehir Sanat ve Toplum",
+    "type": "book",
+    "category": {
+      "id": "cat-17",
+      "slug": "osmanli-tarihi",
+      "name": "Osmanlı Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "osmanli-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-19",
+        "slug": "ipek-ulusoy",
+        "name": "İpek Ulusoy"
+      }
+    ],
+    "price": 271.91,
+    "listPrice": 319.9,
+    "discountRate": 15,
+    "stock": 132,
+    "images": [
+      "/images/products/saray-ve-sehir-sanat-ve-toplum-1.svg",
+      "/images/products/saray-ve-sehir-sanat-ve-toplum-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2790,
+    "publishedAt": "2020-12-10",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059405249",
+      "pageCount": 485,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-063",
+    "slug": "kurulustan-cokuse-ekonomi",
+    "title": "Kuruluştan Çöküşe Ekonomi",
+    "type": "book",
+    "category": {
+      "id": "cat-17",
+      "slug": "osmanli-tarihi",
+      "name": "Osmanlı Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "osmanli-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-21",
+        "slug": "leyla-yazicioglu",
+        "name": "Leyla Yazıcıoğlu"
+      }
+    ],
+    "price": 409.44,
+    "listPrice": 629.9,
+    "discountRate": 35,
+    "stock": 0,
+    "images": [
+      "/images/products/kurulustan-cokuse-ekonomi-1.svg",
+      "/images/products/kurulustan-cokuse-ekonomi-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 3,
+    "salesCount": 2274,
+    "publishedAt": "2026-12-10",
+    "tags": [
+      "yeni",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053174134",
+      "pageCount": 190,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-064",
+    "slug": "lale-devrinde-osmanli",
+    "title": "Lale Devrinde Osmanlı",
+    "type": "book",
+    "category": {
+      "id": "cat-17",
+      "slug": "osmanli-tarihi",
+      "name": "Osmanlı Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "osmanli-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-6",
+        "slug": "mehmet-ilgaz",
+        "name": "Mehmet Ilgaz"
+      }
+    ],
+    "price": 398.93,
+    "listPrice": 569.9,
+    "discountRate": 30,
+    "stock": 73,
+    "images": [
+      "/images/products/lale-devrinde-osmanli-1.svg",
+      "/images/products/lale-devrinde-osmanli-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 57,
+    "publishedAt": "2022-12-13",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059319324",
+      "pageCount": 590,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-065",
+    "slug": "kervan-yollari-osmanli",
+    "title": "Kervan Yolları Osmanlı",
+    "type": "book",
+    "category": {
+      "id": "cat-17",
+      "slug": "osmanli-tarihi",
+      "name": "Osmanlı Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "osmanli-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-2",
+        "slug": "deniz-akyol",
+        "name": "Deniz Akyol"
+      }
+    ],
+    "price": 134.93,
+    "listPrice": 179.9,
+    "discountRate": 25,
+    "stock": 142,
+    "images": [
+      "/images/products/kervan-yollari-osmanli-1.svg",
+      "/images/products/kervan-yollari-osmanli-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4608,
+    "publishedAt": "2021-03-12",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059929660",
+      "pageCount": 353,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-066",
+    "slug": "saray-ve-sehir-gundelik-hayat",
+    "title": "Saray ve Şehir Gündelik Hayat",
+    "type": "book",
+    "category": {
+      "id": "cat-17",
+      "slug": "osmanli-tarihi",
+      "name": "Osmanlı Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "osmanli-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-16",
+        "slug": "kaan-ozbilgin",
+        "name": "Kaan Özbilgin"
+      }
+    ],
+    "price": 629.9,
+    "listPrice": 629.9,
+    "discountRate": 0,
+    "stock": 109,
+    "images": [
+      "/images/products/saray-ve-sehir-gundelik-hayat-1.svg",
+      "/images/products/saray-ve-sehir-gundelik-hayat-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4429,
+    "publishedAt": "2025-11-06",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057895936",
+      "pageCount": 156,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 7
+    }
+  },
+  {
+    "id": "p-067",
+    "slug": "kuresel-orta-cag-tarihi",
+    "title": "Küresel Orta Çağ Tarihi",
+    "type": "book",
+    "category": {
+      "id": "cat-18",
+      "slug": "dunya-tarihi",
+      "name": "Dünya Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "dunya-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-13",
+        "slug": "derya-gokdere",
+        "name": "Derya Gökdere"
+      }
+    ],
+    "price": 79.92,
+    "listPrice": 99.9,
+    "discountRate": 20,
+    "stock": 133,
+    "images": [
+      "/images/products/kuresel-orta-cag-tarihi-1.svg",
+      "/images/products/kuresel-orta-cag-tarihi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2848,
+    "publishedAt": "2026-12-02",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050629873",
+      "pageCount": 466,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "16 x 24 cm",
+      "edition": 2
+    }
+  },
+  {
+    "id": "p-068",
+    "slug": "kisa-orta-cag-tarihi",
+    "title": "Kısa Orta Çağ Tarihi",
+    "type": "book",
+    "category": {
+      "id": "cat-18",
+      "slug": "dunya-tarihi",
+      "name": "Dünya Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "dunya-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-10",
+        "slug": "burak-aksoylu",
+        "name": "Burak Aksoylu"
+      }
+    ],
+    "price": 215.92,
+    "listPrice": 269.9,
+    "discountRate": 20,
+    "stock": 125,
+    "images": [
+      "/images/products/kisa-orta-cag-tarihi-1.svg",
+      "/images/products/kisa-orta-cag-tarihi-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1812,
+    "publishedAt": "2020-05-13",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053637202",
+      "pageCount": 217,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-069",
+    "slug": "kuresel-kesifler-tarihi",
+    "title": "Küresel Keşifler Tarihi",
+    "type": "book",
+    "category": {
+      "id": "cat-18",
+      "slug": "dunya-tarihi",
+      "name": "Dünya Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "dunya-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-3",
+        "slug": "selin-tunali",
+        "name": "Selin Tunalı"
+      }
+    ],
+    "price": 464.92,
+    "listPrice": 619.9,
+    "discountRate": 25,
+    "stock": 106,
+    "images": [
+      "/images/products/kuresel-kesifler-tarihi-1.svg",
+      "/images/products/kuresel-kesifler-tarihi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4.3,
+    "reviewCount": 4,
+    "salesCount": 2515,
+    "publishedAt": "2023-04-06",
+    "tags": [],
+    "variants": [
+      {
+        "id": "kuresel-kesifler-tarihi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 106
+      },
+      {
+        "id": "kuresel-kesifler-tarihi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 37
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786057931191",
+      "pageCount": 331,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 3
+    }
+  },
+  {
+    "id": "p-070",
+    "slug": "kisa-antik-caglar-tarihi",
+    "title": "Kısa Antik Çağlar Tarihi",
+    "type": "book",
+    "category": {
+      "id": "cat-18",
+      "slug": "dunya-tarihi",
+      "name": "Dünya Tarihi"
+    },
+    "categoryPath": [
+      "tarih",
+      "dunya-tarihi"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-15",
+        "slug": "melis-cetinkaya",
+        "name": "Melis Çetinkaya"
+      }
+    ],
+    "price": 232.43,
+    "listPrice": 309.9,
+    "discountRate": 25,
+    "stock": 8,
+    "images": [
+      "/images/products/kisa-antik-caglar-tarihi-1.svg",
+      "/images/products/kisa-antik-caglar-tarihi-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 3308,
+    "publishedAt": "2025-06-07",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053206651",
+      "pageCount": 578,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 7
+    }
+  },
+  {
+    "id": "p-071",
+    "slug": "sakin-zihin-kitabi",
+    "title": "Sakin Zihin Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-12",
+        "slug": "okan-ertunc",
+        "name": "Okan Ertunç"
+      }
+    ],
+    "price": 104.93,
+    "listPrice": 139.9,
+    "discountRate": 25,
+    "stock": 32,
+    "images": [
+      "/images/products/sakin-zihin-kitabi-1.svg",
+      "/images/products/sakin-zihin-kitabi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 712,
+    "publishedAt": "2024-11-15",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786054545896",
+      "pageCount": 137,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-072",
+    "slug": "zamani-yonetmek-kitabi",
+    "title": "Zamanı Yönetmek Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-2",
+        "slug": "deniz-akyol",
+        "name": "Deniz Akyol"
+      }
+    ],
+    "price": 149.93,
+    "listPrice": 199.9,
+    "discountRate": 25,
+    "stock": 0,
+    "images": [
+      "/images/products/zamani-yonetmek-kitabi-1.svg",
+      "/images/products/zamani-yonetmek-kitabi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4,
+    "reviewCount": 3,
+    "salesCount": 2263,
+    "publishedAt": "2023-04-05",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050768244",
+      "pageCount": 160,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-073",
+    "slug": "aliskanliklar-kitabi",
+    "title": "Alışkanlıklar Kitabı",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-6",
+        "slug": "mehmet-ilgaz",
+        "name": "Mehmet Ilgaz"
+      }
+    ],
+    "price": 485.91,
+    "listPrice": 539.9,
+    "discountRate": 10,
+    "stock": 161,
+    "images": [
+      "/images/products/aliskanliklar-kitabi-1.svg",
+      "/images/products/aliskanliklar-kitabi-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3367,
+    "publishedAt": "2020-04-11",
+    "tags": [],
+    "variants": [
+      {
+        "id": "aliskanliklar-kitabi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 161
+      },
+      {
+        "id": "aliskanliklar-kitabi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 28
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786056868672",
+      "pageCount": 353,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-074",
+    "slug": "yeniden-baslamak-rehberi",
+    "title": "Yeniden Başlamak Rehberi",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-9",
+        "slug": "nazli-demirtas",
+        "name": "Nazlı Demirtaş"
+      },
+      {
+        "id": "aut-4",
+        "slug": "kerem-erdemir",
+        "name": "Kerem Erdemir"
+      }
+    ],
+    "price": 269.9,
+    "listPrice": 269.9,
+    "discountRate": 0,
+    "stock": 241,
+    "images": [
+      "/images/products/yeniden-baslamak-rehberi-1.svg",
+      "/images/products/yeniden-baslamak-rehberi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3.8,
+    "reviewCount": 6,
+    "salesCount": 3188,
+    "publishedAt": "2020-04-15",
+    "tags": [],
+    "variants": [
+      {
+        "id": "yeniden-baslamak-rehberi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 241
+      },
+      {
+        "id": "yeniden-baslamak-rehberi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 24
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786050647785",
+      "pageCount": 282,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 3
+    }
+  },
+  {
+    "id": "p-075",
+    "slug": "odaklanmak-sanati",
+    "title": "Odaklanmak Sanatı",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-11",
+        "slug": "ece-bayramoglu",
+        "name": "Ece Bayramoğlu"
+      }
+    ],
+    "price": 609.9,
+    "listPrice": 609.9,
+    "discountRate": 0,
+    "stock": 193,
+    "images": [
+      "/images/products/odaklanmak-sanati-1.svg",
+      "/images/products/odaklanmak-sanati-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 2017,
+    "publishedAt": "2026-01-18",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786052218525",
+      "pageCount": 335,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-076",
+    "slug": "kucuk-adimlar-rehberi",
+    "title": "Küçük Adımlar Rehberi",
+    "type": "book",
+    "category": {
+      "id": "cat-20",
+      "slug": "kisisel-gelisim",
+      "name": "Kişisel Gelişim"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "kisisel-gelisim"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-22",
+        "slug": "onur-zorlutuna",
+        "name": "Onur Zorlutuna"
+      }
+    ],
+    "price": 71.44,
+    "listPrice": 109.9,
+    "discountRate": 35,
+    "stock": 213,
+    "images": [
+      "/images/products/kucuk-adimlar-rehberi-1.svg",
+      "/images/products/kucuk-adimlar-rehberi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.5,
+    "reviewCount": 2,
+    "salesCount": 3831,
+    "publishedAt": "2026-10-28",
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "kucuk-adimlar-rehberi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 213
+      },
+      {
+        "id": "kucuk-adimlar-rehberi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 7
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786052142868",
+      "pageCount": 395,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-077",
+    "slug": "bellegin-gizli-yuzu",
+    "title": "Belleğin Gizli Yüzü",
+    "type": "book",
+    "category": {
+      "id": "cat-21",
+      "slug": "populer-psikoloji",
+      "name": "Popüler Psikoloji"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "populer-psikoloji"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-8",
+        "slug": "emre-kayalar",
+        "name": "Emre Kayalar"
+      }
+    ],
+    "price": 389.92,
+    "listPrice": 519.9,
+    "discountRate": 25,
+    "stock": 16,
+    "images": [
+      "/images/products/bellegin-gizli-yuzu-1.svg",
+      "/images/products/bellegin-gizli-yuzu-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3012,
+    "publishedAt": "2021-11-11",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786058448322",
+      "pageCount": 214,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-078",
+    "slug": "iliskilerin-haritasi",
+    "title": "İlişkilerin Haritası",
+    "type": "book",
+    "category": {
+      "id": "cat-21",
+      "slug": "populer-psikoloji",
+      "name": "Popüler Psikoloji"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "populer-psikoloji"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-18",
+        "slug": "arda-tekinalp",
+        "name": "Arda Tekinalp"
+      }
+    ],
+    "price": 356.93,
+    "listPrice": 509.9,
+    "discountRate": 30,
+    "stock": 226,
+    "images": [
+      "/images/products/iliskilerin-haritasi-1.svg",
+      "/images/products/iliskilerin-haritasi-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1050,
+    "publishedAt": "2023-03-12",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786054616619",
+      "pageCount": 312,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-079",
+    "slug": "kararlarin-haritasi",
+    "title": "Kararların Haritası",
+    "type": "book",
+    "category": {
+      "id": "cat-21",
+      "slug": "populer-psikoloji",
+      "name": "Popüler Psikoloji"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "populer-psikoloji"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-7",
+        "slug": "zeynep-sonmezler",
+        "name": "Zeynep Sönmezler"
+      }
+    ],
+    "price": 475.92,
+    "listPrice": 559.9,
+    "discountRate": 15,
+    "stock": 218,
+    "images": [
+      "/images/products/kararlarin-haritasi-1.svg",
+      "/images/products/kararlarin-haritasi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3305,
+    "publishedAt": "2026-11-15",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [
+      {
+        "id": "kararlarin-haritasi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 218
+      },
+      {
+        "id": "kararlarin-haritasi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 25
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786058085855",
+      "pageCount": 69,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-080",
+    "slug": "bellegin-haritasi",
+    "title": "Belleğin Haritası",
+    "type": "book",
+    "category": {
+      "id": "cat-21",
+      "slug": "populer-psikoloji",
+      "name": "Popüler Psikoloji"
+    },
+    "categoryPath": [
+      "psikoloji",
+      "populer-psikoloji"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-23",
+        "slug": "gizem-altinbas",
+        "name": "Gizem Altınbaş"
+      }
+    ],
+    "price": 379.9,
+    "listPrice": 379.9,
+    "discountRate": 0,
+    "stock": 157,
+    "images": [
+      "/images/products/bellegin-haritasi-1.svg",
+      "/images/products/bellegin-haritasi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 1639,
+    "publishedAt": "2020-10-23",
+    "tags": [],
+    "variants": [
+      {
+        "id": "bellegin-haritasi-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 157
+      },
+      {
+        "id": "bellegin-haritasi-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 18
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786055712808",
+      "pageCount": 523,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-081",
+    "slug": "dengeli-sofralar",
+    "title": "Dengeli Sofralar",
+    "type": "book",
+    "category": {
+      "id": "cat-23",
+      "slug": "beslenme",
+      "name": "Beslenme"
+    },
+    "categoryPath": [
+      "saglik",
+      "beslenme"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-17",
+        "slug": "sevgi-sarihan",
+        "name": "Sevgi Sarıhan"
+      }
+    ],
+    "price": 172.43,
+    "listPrice": 229.9,
+    "discountRate": 25,
+    "stock": 119,
+    "images": [
+      "/images/products/dengeli-sofralar-1.svg",
+      "/images/products/dengeli-sofralar-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 2,
+    "reviewCount": 1,
+    "salesCount": 1982,
+    "publishedAt": "2021-10-02",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055936136",
+      "pageCount": 343,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-082",
+    "slug": "akdeniz-usulu-mutfak",
+    "title": "Akdeniz Usulü Mutfak",
+    "type": "book",
+    "category": {
+      "id": "cat-23",
+      "slug": "beslenme",
+      "name": "Beslenme"
+    },
+    "categoryPath": [
+      "saglik",
+      "beslenme"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-5",
+        "slug": "ayse-yucesoy",
+        "name": "Ayşe Yücesoy"
+      }
+    ],
+    "price": 144.42,
+    "listPrice": 169.9,
+    "discountRate": 15,
+    "stock": 0,
+    "images": [
+      "/images/products/akdeniz-usulu-mutfak-1.svg",
+      "/images/products/akdeniz-usulu-mutfak-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 5,
+    "salesCount": 2729,
+    "publishedAt": "2026-10-23",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050018257",
+      "pageCount": 394,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-083",
+    "slug": "akdeniz-usulu-tarifler",
+    "title": "Akdeniz Usulü Tarifler",
+    "type": "book",
+    "category": {
+      "id": "cat-23",
+      "slug": "beslenme",
+      "name": "Beslenme"
+    },
+    "categoryPath": [
+      "saglik",
+      "beslenme"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-14",
+        "slug": "tolga-uzunyayla",
+        "name": "Tolga Uzunyayla"
+      }
+    ],
+    "price": 375.92,
+    "listPrice": 469.9,
+    "discountRate": 20,
+    "stock": 225,
+    "images": [
+      "/images/products/akdeniz-usulu-tarifler-1.svg",
+      "/images/products/akdeniz-usulu-tarifler-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 262,
+    "publishedAt": "2024-08-31",
+    "tags": [],
+    "variants": [
+      {
+        "id": "akdeniz-usulu-tarifler-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 225
+      },
+      {
+        "id": "akdeniz-usulu-tarifler-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 11
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786055141530",
+      "pageCount": 161,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 3
+    }
+  },
+  {
+    "id": "p-084",
+    "slug": "pratik-mutfak",
+    "title": "Pratik Mutfak",
+    "type": "book",
+    "category": {
+      "id": "cat-23",
+      "slug": "beslenme",
+      "name": "Beslenme"
+    },
+    "categoryPath": [
+      "saglik",
+      "beslenme"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-24",
+        "slug": "sinan-bilgesu",
+        "name": "Sinan Bilgesu"
+      }
+    ],
+    "price": 383.92,
+    "listPrice": 479.9,
+    "discountRate": 20,
+    "stock": 26,
+    "images": [
+      "/images/products/pratik-mutfak-1.svg",
+      "/images/products/pratik-mutfak-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4244,
+    "publishedAt": "2022-08-14",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056719851",
+      "pageCount": 364,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 5
+    }
+  },
+  {
+    "id": "p-085",
+    "slug": "yeni-baslayanlar-icin-esneme-hareketleri",
+    "title": "Yeni Başlayanlar İçin Esneme Hareketleri",
+    "type": "book",
+    "category": {
+      "id": "cat-24",
+      "slug": "spor-ve-yasam",
+      "name": "Spor ve Yaşam"
+    },
+    "categoryPath": [
+      "saglik",
+      "spor-ve-yasam"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-20",
+        "slug": "cem-varlikli",
+        "name": "Cem Varlıklı"
+      }
+    ],
+    "price": 404.92,
+    "listPrice": 539.9,
+    "discountRate": 25,
+    "stock": 0,
+    "images": [
+      "/images/products/yeni-baslayanlar-icin-esneme-hareketleri-1.svg",
+      "/images/products/yeni-baslayanlar-icin-esneme-hareketleri-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4.5,
+    "reviewCount": 2,
+    "salesCount": 3762,
+    "publishedAt": "2022-12-31",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050352368",
+      "pageCount": 338,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-086",
+    "slug": "yeni-baslayanlar-icin-yoga",
+    "title": "Yeni Başlayanlar İçin Yoga",
+    "type": "book",
+    "category": {
+      "id": "cat-24",
+      "slug": "spor-ve-yasam",
+      "name": "Spor ve Yaşam"
+    },
+    "categoryPath": [
+      "saglik",
+      "spor-ve-yasam"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-19",
+        "slug": "ipek-ulusoy",
+        "name": "İpek Ulusoy"
+      }
+    ],
+    "price": 287.91,
+    "listPrice": 319.9,
+    "discountRate": 10,
+    "stock": 54,
+    "images": [
+      "/images/products/yeni-baslayanlar-icin-yoga-1.svg",
+      "/images/products/yeni-baslayanlar-icin-yoga-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 3991,
+    "publishedAt": "2024-02-05",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051515618",
+      "pageCount": 246,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-087",
+    "slug": "evde-yoga",
+    "title": "Evde Yoga",
+    "type": "book",
+    "category": {
+      "id": "cat-24",
+      "slug": "spor-ve-yasam",
+      "name": "Spor ve Yaşam"
+    },
+    "categoryPath": [
+      "saglik",
+      "spor-ve-yasam"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-16",
+        "slug": "kaan-ozbilgin",
+        "name": "Kaan Özbilgin"
+      }
+    ],
+    "price": 239.93,
+    "listPrice": 319.9,
+    "discountRate": 25,
+    "stock": 165,
+    "images": [
+      "/images/products/evde-yoga-1.svg",
+      "/images/products/evde-yoga-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2959,
+    "publishedAt": "2026-03-21",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057498656",
+      "pageCount": 409,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 8
+    }
+  },
+  {
+    "id": "p-088",
+    "slug": "evrenin-sirlari",
+    "title": "Evrenin Sırları",
+    "type": "book",
+    "category": {
+      "id": "cat-26",
+      "slug": "populer-bilim",
+      "name": "Popüler Bilim"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "populer-bilim"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-21",
+        "slug": "leyla-yazicioglu",
+        "name": "Leyla Yazıcıoğlu"
+      }
+    ],
+    "price": 629.9,
+    "listPrice": 629.9,
+    "discountRate": 0,
+    "stock": 55,
+    "images": [
+      "/images/products/evrenin-sirlari-1.svg",
+      "/images/products/evrenin-sirlari-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 2,
+    "salesCount": 2362,
+    "publishedAt": "2023-04-13",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059699006",
+      "pageCount": 275,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 13
+    }
+  },
+  {
+    "id": "p-089",
+    "slug": "zamanin-dili",
+    "title": "Zamanın Dili",
+    "type": "book",
+    "category": {
+      "id": "cat-26",
+      "slug": "populer-bilim",
+      "name": "Popüler Bilim"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "populer-bilim"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-1",
+        "slug": "elif-karacam",
+        "name": "Elif Karaçam"
+      }
+    ],
+    "price": 475.92,
+    "listPrice": 559.9,
+    "discountRate": 15,
+    "stock": 15,
+    "images": [
+      "/images/products/zamanin-dili-1.svg",
+      "/images/products/zamanin-dili-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 3618,
+    "publishedAt": "2023-10-18",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056757839",
+      "pageCount": 349,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-090",
+    "slug": "beynin-kisa-tarihi",
+    "title": "Beynin Kısa Tarihi",
+    "type": "book",
+    "category": {
+      "id": "cat-26",
+      "slug": "populer-bilim",
+      "name": "Popüler Bilim"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "populer-bilim"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-5",
+        "slug": "ayse-yucesoy",
+        "name": "Ayşe Yücesoy"
+      }
+    ],
+    "price": 296.91,
+    "listPrice": 329.9,
+    "discountRate": 10,
+    "stock": 236,
+    "images": [
+      "/images/products/beynin-kisa-tarihi-1.svg",
+      "/images/products/beynin-kisa-tarihi-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 2022,
+    "publishedAt": "2026-12-18",
+    "tags": [
+      "yeni"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055100902",
+      "pageCount": 425,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-091",
+    "slug": "zamanin-sirlari",
+    "title": "Zamanın Sırları",
+    "type": "book",
+    "category": {
+      "id": "cat-26",
+      "slug": "populer-bilim",
+      "name": "Popüler Bilim"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "populer-bilim"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-13",
+        "slug": "derya-gokdere",
+        "name": "Derya Gökdere"
+      }
+    ],
+    "price": 407.92,
+    "listPrice": 479.9,
+    "discountRate": 15,
+    "stock": 101,
+    "images": [
+      "/images/products/zamanin-sirlari-1.svg",
+      "/images/products/zamanin-sirlari-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.4,
+    "reviewCount": 5,
+    "salesCount": 617,
+    "publishedAt": "2025-07-26",
+    "tags": [],
+    "variants": [
+      {
+        "id": "zamanin-sirlari-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 101
+      },
+      {
+        "id": "zamanin-sirlari-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 31
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786059767316",
+      "pageCount": 411,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-092",
+    "slug": "genlerin-sirlari",
+    "title": "Genlerin Sırları",
+    "type": "book",
+    "category": {
+      "id": "cat-26",
+      "slug": "populer-bilim",
+      "name": "Popüler Bilim"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "populer-bilim"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-15",
+        "slug": "melis-cetinkaya",
+        "name": "Melis Çetinkaya"
+      }
+    ],
+    "price": 220.91,
+    "listPrice": 259.9,
+    "discountRate": 15,
+    "stock": 244,
+    "images": [
+      "/images/products/genlerin-sirlari-1.svg",
+      "/images/products/genlerin-sirlari-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 3.5,
+    "reviewCount": 4,
+    "salesCount": 2222,
+    "publishedAt": "2026-04-02",
+    "tags": [],
+    "variants": [
+      {
+        "id": "genlerin-sirlari-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 244
+      },
+      {
+        "id": "genlerin-sirlari-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 18
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786056582981",
+      "pageCount": 315,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-093",
+    "slug": "felsefeye-kisa-bir-bakis",
+    "title": "Felsefeye Kısa Bir Bakış",
+    "type": "book",
+    "category": {
+      "id": "cat-27",
+      "slug": "felsefe",
+      "name": "Felsefe"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "felsefe"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-23",
+        "slug": "gizem-altinbas",
+        "name": "Gizem Altınbaş"
+      },
+      {
+        "id": "aut-7",
+        "slug": "zeynep-sonmezler",
+        "name": "Zeynep Sönmezler"
+      }
+    ],
+    "price": 76.93,
+    "listPrice": 109.9,
+    "discountRate": 30,
+    "stock": 202,
+    "images": [
+      "/images/products/felsefeye-kisa-bir-bakis-1.svg",
+      "/images/products/felsefeye-kisa-bir-bakis-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1821,
+    "publishedAt": "2022-10-18",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050202304",
+      "pageCount": 507,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 6
+    }
+  },
+  {
+    "id": "p-094",
+    "slug": "felsefeye-ilk-adim",
+    "title": "Felsefeye İlk Adım",
+    "type": "book",
+    "category": {
+      "id": "cat-27",
+      "slug": "felsefe",
+      "name": "Felsefe"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "felsefe"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-12",
+        "slug": "okan-ertunc",
+        "name": "Okan Ertunç"
+      }
+    ],
+    "price": 279.92,
+    "listPrice": 349.9,
+    "discountRate": 20,
+    "stock": 61,
+    "images": [
+      "/images/products/felsefeye-ilk-adim-1.svg",
+      "/images/products/felsefeye-ilk-adim-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1065,
+    "publishedAt": "2024-10-24",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057543608",
+      "pageCount": 113,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 7
+    }
+  },
+  {
+    "id": "p-095",
+    "slug": "varliga-ilk-adim",
+    "title": "Varlığa İlk Adım",
+    "type": "book",
+    "category": {
+      "id": "cat-27",
+      "slug": "felsefe",
+      "name": "Felsefe"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "felsefe"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-18",
+        "slug": "arda-tekinalp",
+        "name": "Arda Tekinalp"
+      }
+    ],
+    "price": 187.43,
+    "listPrice": 249.9,
+    "discountRate": 25,
+    "stock": 72,
+    "images": [
+      "/images/products/varliga-ilk-adim-1.svg",
+      "/images/products/varliga-ilk-adim-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 4.5,
+    "reviewCount": 4,
+    "salesCount": 803,
+    "publishedAt": "2021-09-08",
+    "tags": [],
+    "variants": [
+      {
+        "id": "varliga-ilk-adim-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 72
+      },
+      {
+        "id": "varliga-ilk-adim-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 1
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786054887019",
+      "pageCount": 239,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-096",
+    "slug": "varliga-kisa-bir-bakis",
+    "title": "Varlığa Kısa Bir Bakış",
+    "type": "book",
+    "category": {
+      "id": "cat-27",
+      "slug": "felsefe",
+      "name": "Felsefe"
+    },
+    "categoryPath": [
+      "bilim-ve-felsefe",
+      "felsefe"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-24",
+        "slug": "sinan-bilgesu",
+        "name": "Sinan Bilgesu"
+      }
+    ],
+    "price": 280.41,
+    "listPrice": 329.9,
+    "discountRate": 15,
+    "stock": 110,
+    "images": [
+      "/images/products/varliga-kisa-bir-bakis-1.svg",
+      "/images/products/varliga-kisa-bir-bakis-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 2174,
+    "publishedAt": "2024-07-21",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059042420",
+      "pageCount": 217,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 12
+    }
+  },
+  {
+    "id": "p-097",
+    "slug": "rotasiz-kitalar",
+    "title": "Rotasız Kıtalar",
+    "type": "book",
+    "category": {
+      "id": "cat-29",
+      "slug": "gezi-yazilari",
+      "name": "Gezi Yazıları"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "gezi-yazilari"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-4",
+        "slug": "kerem-erdemir",
+        "name": "Kerem Erdemir"
+      }
+    ],
+    "price": 246.94,
+    "listPrice": 379.9,
+    "discountRate": 35,
+    "stock": 128,
+    "images": [
+      "/images/products/rotasiz-kitalar-1.svg",
+      "/images/products/rotasiz-kitalar-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 2,
+    "reviewCount": 1,
+    "salesCount": 750,
+    "publishedAt": "2025-10-14",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050740288",
+      "pageCount": 313,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "16 x 24 cm",
+      "edition": 11
+    }
+  },
+  {
+    "id": "p-098",
+    "slug": "bavulumda-notlar",
+    "title": "Bavulumda Notlar",
+    "type": "book",
+    "category": {
+      "id": "cat-29",
+      "slug": "gezi-yazilari",
+      "name": "Gezi Yazıları"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "gezi-yazilari"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-8",
+        "slug": "emre-kayalar",
+        "name": "Emre Kayalar"
+      }
+    ],
+    "price": 168.94,
+    "listPrice": 259.9,
+    "discountRate": 35,
+    "stock": 90,
+    "images": [
+      "/images/products/bavulumda-notlar-1.svg",
+      "/images/products/bavulumda-notlar-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 4297,
+    "publishedAt": "2025-03-22",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786052683019",
+      "pageCount": 403,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-099",
+    "slug": "bavulumda-bir-yil",
+    "title": "Bavulumda Bir Yıl",
+    "type": "book",
+    "category": {
+      "id": "cat-29",
+      "slug": "gezi-yazilari",
+      "name": "Gezi Yazıları"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "gezi-yazilari"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-10",
+        "slug": "burak-aksoylu",
+        "name": "Burak Aksoylu"
+      }
+    ],
+    "price": 127.92,
+    "listPrice": 159.9,
+    "discountRate": 20,
+    "stock": 119,
+    "images": [
+      "/images/products/bavulumda-bir-yil-1.svg",
+      "/images/products/bavulumda-bir-yil-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4386,
+    "publishedAt": "2023-08-22",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "id": "bavulumda-bir-yil-karton",
+        "kind": "binding",
+        "label": "Karton Kapak",
+        "priceDelta": 0,
+        "stock": 119
+      },
+      {
+        "id": "bavulumda-bir-yil-ciltli",
+        "kind": "binding",
+        "label": "Ciltli",
+        "priceDelta": 60,
+        "stock": 21
+      }
+    ],
+    "bookDetails": {
+      "isbn": "9786056412257",
+      "pageCount": 465,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-100",
+    "slug": "hafta-sonu-ege-kiyilari",
+    "title": "Hafta Sonu Ege Kıyıları",
+    "type": "book",
+    "category": {
+      "id": "cat-30",
+      "slug": "sehir-rehberleri",
+      "name": "Şehir Rehberleri"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "sehir-rehberleri"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-20",
+        "slug": "cem-varlikli",
+        "name": "Cem Varlıklı"
+      }
+    ],
+    "price": 383.92,
+    "listPrice": 479.9,
+    "discountRate": 20,
+    "stock": 8,
+    "images": [
+      "/images/products/hafta-sonu-ege-kiyilari-1.svg",
+      "/images/products/hafta-sonu-ege-kiyilari-2.svg"
+    ],
+    "description": "Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1034,
+    "publishedAt": "2024-08-31",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786059904650",
+      "pageCount": 272,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 9
+    }
+  },
+  {
+    "id": "p-101",
+    "slug": "hafta-sonu-kapadokya",
+    "title": "Hafta Sonu Kapadokya",
+    "type": "book",
+    "category": {
+      "id": "cat-30",
+      "slug": "sehir-rehberleri",
+      "name": "Şehir Rehberleri"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "sehir-rehberleri"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-11",
+        "slug": "ece-bayramoglu",
+        "name": "Ece Bayramoğlu"
+      }
+    ],
+    "price": 112.43,
+    "listPrice": 149.9,
+    "discountRate": 25,
+    "stock": 29,
+    "images": [
+      "/images/products/hafta-sonu-kapadokya-1.svg",
+      "/images/products/hafta-sonu-kapadokya-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1881,
+    "publishedAt": "2026-02-13",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786053913290",
+      "pageCount": 577,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 14
+    }
+  },
+  {
+    "id": "p-102",
+    "slug": "cep-kapadokya",
+    "title": "Cep Kapadokya",
+    "type": "book",
+    "category": {
+      "id": "cat-30",
+      "slug": "sehir-rehberleri",
+      "name": "Şehir Rehberleri"
+    },
+    "categoryPath": [
+      "gezi-ve-rehber",
+      "sehir-rehberleri"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-21",
+        "slug": "leyla-yazicioglu",
+        "name": "Leyla Yazıcıoğlu"
+      }
+    ],
+    "price": 409.9,
+    "listPrice": 409.9,
+    "discountRate": 0,
+    "stock": 111,
+    "images": [
+      "/images/products/cep-kapadokya-1.svg",
+      "/images/products/cep-kapadokya-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Yazarın yıllar süren çalışmasının ürünü olan bu kitap, konusuna yeni bir bakış açısı getiriyor.",
+    "rating": 3.6,
+    "reviewCount": 5,
+    "salesCount": 3820,
+    "publishedAt": "2024-10-16",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786057580573",
+      "pageCount": 319,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 15
+    }
+  },
+  {
+    "id": "p-103",
+    "slug": "yildiz-muhafizi",
+    "title": "Yıldız Muhafızı",
+    "type": "book",
+    "category": {
+      "id": "cat-32",
+      "slug": "grafik-roman",
+      "name": "Grafik Roman"
+    },
+    "categoryPath": [
+      "cizgi-roman",
+      "grafik-roman"
+    ],
+    "publisher": {
+      "id": "pub-4",
+      "slug": "pergel-yayincilik",
+      "name": "Pergel Yayıncılık"
+    },
+    "authors": [
+      {
+        "id": "aut-16",
+        "slug": "kaan-ozbilgin",
+        "name": "Kaan Özbilgin"
+      }
+    ],
+    "price": 375.92,
+    "listPrice": 469.9,
+    "discountRate": 20,
+    "stock": 166,
+    "images": [
+      "/images/products/yildiz-muhafizi-1.svg",
+      "/images/products/yildiz-muhafizi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 5,
+    "reviewCount": 1,
+    "salesCount": 3824,
+    "publishedAt": "2026-04-06",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786056294228",
+      "pageCount": 488,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-104",
+    "slug": "golge-avcilari",
+    "title": "Gölge Avcıları",
+    "type": "book",
+    "category": {
+      "id": "cat-32",
+      "slug": "grafik-roman",
+      "name": "Grafik Roman"
+    },
+    "categoryPath": [
+      "cizgi-roman",
+      "grafik-roman"
+    ],
+    "publisher": {
+      "id": "pub-3",
+      "slug": "cinaralti-kitap",
+      "name": "Çınaraltı Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-19",
+        "slug": "ipek-ulusoy",
+        "name": "İpek Ulusoy"
+      }
+    ],
+    "price": 407.92,
+    "listPrice": 479.9,
+    "discountRate": 15,
+    "stock": 58,
+    "images": [
+      "/images/products/golge-avcilari-1.svg",
+      "/images/products/golge-avcilari-2.svg"
+    ],
+    "description": "Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap. Sade dili ve özenli kurgusuyla her yaştan okura hitap eden bir kitap.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 2685,
+    "publishedAt": "2022-07-28",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786055410285",
+      "pageCount": 420,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "2. Hamur",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 10
+    }
+  },
+  {
+    "id": "p-105",
+    "slug": "yildiz-avcilari",
+    "title": "Yıldız Avcıları",
+    "type": "book",
+    "category": {
+      "id": "cat-32",
+      "slug": "grafik-roman",
+      "name": "Grafik Roman"
+    },
+    "categoryPath": [
+      "cizgi-roman",
+      "grafik-roman"
+    ],
+    "publisher": {
+      "id": "pub-6",
+      "slug": "sarmasik-yayinlari",
+      "name": "Sarmaşık Yayınları"
+    },
+    "authors": [
+      {
+        "id": "aut-3",
+        "slug": "selin-tunali",
+        "name": "Selin Tunalı"
+      }
+    ],
+    "price": 391.92,
+    "listPrice": 489.9,
+    "discountRate": 20,
+    "stock": 39,
+    "images": [
+      "/images/products/yildiz-avcilari-1.svg",
+      "/images/products/yildiz-avcilari-2.svg"
+    ],
+    "description": "Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser. Akıcı anlatımı ve güçlü karakterleriyle okuru ilk sayfadan yakalayan bir eser.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 4843,
+    "publishedAt": "2022-01-13",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786051371009",
+      "pageCount": 92,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "Şamua",
+      "dimensions": "13,5 x 21 cm",
+      "edition": 4
+    }
+  },
+  {
+    "id": "p-106",
+    "slug": "gece-muhafizi",
+    "title": "Gece Muhafızı",
+    "type": "book",
+    "category": {
+      "id": "cat-32",
+      "slug": "grafik-roman",
+      "name": "Grafik Roman"
+    },
+    "categoryPath": [
+      "cizgi-roman",
+      "grafik-roman"
+    ],
+    "publisher": {
+      "id": "pub-8",
+      "slug": "rota-kitap",
+      "name": "Rota Kitap"
+    },
+    "authors": [
+      {
+        "id": "aut-9",
+        "slug": "nazli-demirtas",
+        "name": "Nazlı Demirtaş"
+      },
+      {
+        "id": "aut-22",
+        "slug": "onur-zorlutuna",
+        "name": "Onur Zorlutuna"
+      }
+    ],
+    "price": 399.92,
+    "listPrice": 499.9,
+    "discountRate": 20,
+    "stock": 153,
+    "images": [
+      "/images/products/gece-muhafizi-1.svg",
+      "/images/products/gece-muhafizi-2.svg"
+    ],
+    "description": "Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma. Hem keyifli bir okuma hem de üzerine düşündüren sorular sunan bir çalışma.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 3260,
+    "publishedAt": "2025-05-27",
+    "tags": [],
+    "variants": [],
+    "bookDetails": {
+      "isbn": "9786050223378",
+      "pageCount": 67,
+      "language": "Türkçe",
+      "coverType": "Karton Kapak",
+      "paperType": "1. Hamur",
+      "dimensions": "19,5 x 27,5 cm",
+      "edition": 1
+    }
+  },
+  {
+    "id": "p-107",
+    "slug": "noktali-defter-a5",
+    "title": "Noktalı Defter A5",
+    "type": "stationery",
+    "category": {
+      "id": "cat-34",
+      "slug": "defter-ve-ajanda",
+      "name": "Defter ve Ajanda"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "defter-ve-ajanda"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 209.93,
+    "listPrice": 299.9,
+    "discountRate": 30,
+    "stock": 53,
+    "images": [
+      "/images/products/noktali-defter-a5-1.svg",
+      "/images/products/noktali-defter-a5-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 4,
+    "reviewCount": 2,
+    "salesCount": 2658,
+    "publishedAt": "2026-10-30",
+    "tags": [
+      "yeni",
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "noktali-defter-a5-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 77,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "noktali-defter-a5-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 80,
+        "swatch": "#2a9d8f"
+      },
+      {
+        "id": "noktali-defter-a5-pembe",
+        "kind": "color",
+        "label": "Pembe",
+        "priceDelta": 0,
+        "stock": 40,
+        "swatch": "#e5989b"
+      }
+    ]
+  },
+  {
+    "id": "p-108",
+    "slug": "spiralli-defter-a5",
+    "title": "Spiralli Defter A5",
+    "type": "stationery",
+    "category": {
+      "id": "cat-34",
+      "slug": "defter-ve-ajanda",
+      "name": "Defter ve Ajanda"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "defter-ve-ajanda"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 55.93,
+    "listPrice": 79.9,
+    "discountRate": 30,
+    "stock": 69,
+    "images": [
+      "/images/products/spiralli-defter-a5-1.svg",
+      "/images/products/spiralli-defter-a5-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 4.4,
+    "reviewCount": 5,
+    "salesCount": 2648,
+    "publishedAt": "2020-06-18",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "spiralli-defter-a5-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 16,
+        "swatch": "#d62828"
+      },
+      {
+        "id": "spiralli-defter-a5-pembe",
+        "kind": "color",
+        "label": "Pembe",
+        "priceDelta": 0,
+        "stock": 42,
+        "swatch": "#e5989b"
+      },
+      {
+        "id": "spiralli-defter-a5-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 38,
+        "swatch": "#2a9d8f"
+      }
+    ]
+  },
+  {
+    "id": "p-109",
+    "slug": "noktali-defter-a4",
+    "title": "Noktalı Defter A4",
+    "type": "stationery",
+    "category": {
+      "id": "cat-34",
+      "slug": "defter-ve-ajanda",
+      "name": "Defter ve Ajanda"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "defter-ve-ajanda"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 287.92,
+    "listPrice": 359.9,
+    "discountRate": 20,
+    "stock": 0,
+    "images": [
+      "/images/products/noktali-defter-a4-1.svg",
+      "/images/products/noktali-defter-a4-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir.",
+    "rating": 4.8,
+    "reviewCount": 6,
+    "salesCount": 1055,
+    "publishedAt": "2026-06-06",
+    "tags": [],
+    "variants": [
+      {
+        "id": "noktali-defter-a4-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 27,
+        "swatch": "#2a9d8f"
+      },
+      {
+        "id": "noktali-defter-a4-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 79,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "noktali-defter-a4-pembe",
+        "kind": "color",
+        "label": "Pembe",
+        "priceDelta": 0,
+        "stock": 64,
+        "swatch": "#e5989b"
+      },
+      {
+        "id": "noktali-defter-a4-siyah",
+        "kind": "color",
+        "label": "Siyah",
+        "priceDelta": 0,
+        "stock": 33,
+        "swatch": "#222222"
+      }
+    ]
+  },
+  {
+    "id": "p-110",
+    "slug": "sert-kapak-ajanda-2027",
+    "title": "Sert Kapak Ajanda 2027",
+    "type": "stationery",
+    "category": {
+      "id": "cat-34",
+      "slug": "defter-ve-ajanda",
+      "name": "Defter ve Ajanda"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "defter-ve-ajanda"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 151.92,
+    "listPrice": 189.9,
+    "discountRate": 20,
+    "stock": 48,
+    "images": [
+      "/images/products/sert-kapak-ajanda-2027-1.svg",
+      "/images/products/sert-kapak-ajanda-2027-2.svg"
+    ],
+    "description": "Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 2039,
+    "publishedAt": "2020-09-10",
+    "tags": [],
+    "variants": [
+      {
+        "id": "sert-kapak-ajanda-2027-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 13,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "sert-kapak-ajanda-2027-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 73,
+        "swatch": "#2a9d8f"
+      }
+    ]
+  },
+  {
+    "id": "p-111",
+    "slug": "noktali-haftalik-planlayici",
+    "title": "Noktalı Haftalık Planlayıcı",
+    "type": "stationery",
+    "category": {
+      "id": "cat-34",
+      "slug": "defter-ve-ajanda",
+      "name": "Defter ve Ajanda"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "defter-ve-ajanda"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 279.9,
+    "listPrice": 279.9,
+    "discountRate": 0,
+    "stock": 78,
+    "images": [
+      "/images/products/noktali-haftalik-planlayici-1.svg",
+      "/images/products/noktali-haftalik-planlayici-2.svg"
+    ],
+    "description": "Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir. Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "salesCount": 998,
+    "publishedAt": "2024-03-16",
+    "tags": [],
+    "variants": [
+      {
+        "id": "noktali-haftalik-planlayici-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 23,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "noktali-haftalik-planlayici-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 68,
+        "swatch": "#2a9d8f"
+      },
+      {
+        "id": "noktali-haftalik-planlayici-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 70,
+        "swatch": "#d62828"
+      },
+      {
+        "id": "noktali-haftalik-planlayici-siyah",
+        "kind": "color",
+        "label": "Siyah",
+        "priceDelta": 0,
+        "stock": 59,
+        "swatch": "#222222"
+      }
+    ]
+  },
+  {
+    "id": "p-112",
+    "slug": "keceli-kalem-6-li",
+    "title": "Keçeli Kalem 6'lı",
+    "type": "stationery",
+    "category": {
+      "id": "cat-35",
+      "slug": "kalem",
+      "name": "Kalem"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "kalem"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 247.92,
+    "listPrice": 309.9,
+    "discountRate": 20,
+    "stock": 35,
+    "images": [
+      "/images/products/keceli-kalem-6-li-1.svg",
+      "/images/products/keceli-kalem-6-li-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 19,
+    "publishedAt": "2022-06-16",
+    "tags": [],
+    "variants": [
+      {
+        "id": "keceli-kalem-6-li-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 26,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "keceli-kalem-6-li-siyah",
+        "kind": "color",
+        "label": "Siyah",
+        "priceDelta": 0,
+        "stock": 24,
+        "swatch": "#222222"
+      },
+      {
+        "id": "keceli-kalem-6-li-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 4,
+        "swatch": "#d62828"
+      }
+    ]
+  },
+  {
+    "id": "p-113",
+    "slug": "jel-kalem-6-li",
+    "title": "Jel Kalem 6'lı",
+    "type": "stationery",
+    "category": {
+      "id": "cat-35",
+      "slug": "kalem",
+      "name": "Kalem"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "kalem"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 207.92,
+    "listPrice": 259.9,
+    "discountRate": 20,
+    "stock": 64,
+    "images": [
+      "/images/products/jel-kalem-6-li-1.svg",
+      "/images/products/jel-kalem-6-li-2.svg"
+    ],
+    "description": "Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 1499,
+    "publishedAt": "2021-12-09",
+    "tags": [],
+    "variants": [
+      {
+        "id": "jel-kalem-6-li-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 68,
+        "swatch": "#2a9d8f"
+      },
+      {
+        "id": "jel-kalem-6-li-pembe",
+        "kind": "color",
+        "label": "Pembe",
+        "priceDelta": 0,
+        "stock": 14,
+        "swatch": "#e5989b"
+      },
+      {
+        "id": "jel-kalem-6-li-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 22,
+        "swatch": "#d62828"
+      }
+    ]
+  },
+  {
+    "id": "p-114",
+    "slug": "kursun-kalem-6-li",
+    "title": "Kurşun Kalem 6'lı",
+    "type": "stationery",
+    "category": {
+      "id": "cat-35",
+      "slug": "kalem",
+      "name": "Kalem"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "kalem"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 223.93,
+    "listPrice": 319.9,
+    "discountRate": 30,
+    "stock": 171,
+    "images": [
+      "/images/products/kursun-kalem-6-li-1.svg",
+      "/images/products/kursun-kalem-6-li-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü.",
+    "rating": 5,
+    "reviewCount": 2,
+    "salesCount": 3432,
+    "publishedAt": "2026-12-16",
+    "tags": [
+      "yeni",
+      "super-indirim"
+    ],
+    "variants": [
+      {
+        "id": "kursun-kalem-6-li-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 7,
+        "swatch": "#d62828"
+      },
+      {
+        "id": "kursun-kalem-6-li-pembe",
+        "kind": "color",
+        "label": "Pembe",
+        "priceDelta": 0,
+        "stock": 17,
+        "swatch": "#e5989b"
+      },
+      {
+        "id": "kursun-kalem-6-li-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 79,
+        "swatch": "#1d3557"
+      },
+      {
+        "id": "kursun-kalem-6-li-yesil",
+        "kind": "color",
+        "label": "Yeşil",
+        "priceDelta": 0,
+        "stock": 65,
+        "swatch": "#2a9d8f"
+      }
+    ]
+  },
+  {
+    "id": "p-115",
+    "slug": "jel-kalem-seti",
+    "title": "Jel Kalem Seti",
+    "type": "stationery",
+    "category": {
+      "id": "cat-35",
+      "slug": "kalem",
+      "name": "Kalem"
+    },
+    "categoryPath": [
+      "kirtasiye",
+      "kalem"
+    ],
+    "publisher": {
+      "id": "pub-9",
+      "slug": "defterhane",
+      "name": "Defterhane"
+    },
+    "authors": [],
+    "price": 119.92,
+    "listPrice": 149.9,
+    "discountRate": 20,
+    "stock": 55,
+    "images": [
+      "/images/products/jel-kalem-seti-1.svg",
+      "/images/products/jel-kalem-seti-2.svg"
+    ],
+    "description": "Günlük kullanım için tasarlanmış dayanıklı ve şık bir kırtasiye ürünü. Okul, ofis ve ev için kullanışlı; kaliteli malzemeden üretilmiştir.",
+    "rating": 4.2,
+    "reviewCount": 5,
+    "salesCount": 4149,
+    "publishedAt": "2023-05-16",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": [
+      {
+        "id": "jel-kalem-seti-kirmizi",
+        "kind": "color",
+        "label": "Kırmızı",
+        "priceDelta": 0,
+        "stock": 37,
+        "swatch": "#d62828"
+      },
+      {
+        "id": "jel-kalem-seti-lacivert",
+        "kind": "color",
+        "label": "Lacivert",
+        "priceDelta": 0,
+        "stock": 33,
+        "swatch": "#1d3557"
+      }
+    ]
+  },
+  {
+    "id": "p-116",
+    "slug": "dunya-haritasi-yapboz-100-parca",
+    "title": "Dünya Haritası Yapboz 100 Parça",
+    "type": "hobby",
+    "category": {
+      "id": "cat-37",
+      "slug": "yapboz",
+      "name": "Yapboz"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "yapboz"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 441.92,
+    "listPrice": 519.9,
+    "discountRate": 15,
+    "stock": 0,
+    "images": [
+      "/images/products/dunya-haritasi-yapboz-100-parca-1.svg",
+      "/images/products/dunya-haritasi-yapboz-100-parca-2.svg"
+    ],
+    "description": "Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü. Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün.",
+    "rating": 4.8,
+    "reviewCount": 4,
+    "salesCount": 4729,
+    "publishedAt": "2021-11-18",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": []
+  },
+  {
+    "id": "p-117",
+    "slug": "orman-yapboz-500-parca",
+    "title": "Orman Yapboz 500 Parça",
+    "type": "hobby",
+    "category": {
+      "id": "cat-37",
+      "slug": "yapboz",
+      "name": "Yapboz"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "yapboz"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 510.93,
+    "listPrice": 729.9,
+    "discountRate": 30,
+    "stock": 243,
+    "images": [
+      "/images/products/orman-yapboz-500-parca-1.svg",
+      "/images/products/orman-yapboz-500-parca-2.svg"
+    ],
+    "description": "Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü. Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü.",
+    "rating": 4.7,
+    "reviewCount": 3,
+    "salesCount": 664,
+    "publishedAt": "2021-04-06",
+    "tags": [
+      "super-indirim"
+    ],
+    "variants": []
+  },
+  {
+    "id": "p-118",
+    "slug": "gun-batimi-yapboz-500-parca",
+    "title": "Gün Batımı Yapboz 500 Parça",
+    "type": "hobby",
+    "category": {
+      "id": "cat-37",
+      "slug": "yapboz",
+      "name": "Yapboz"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "yapboz"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 263.92,
+    "listPrice": 329.9,
+    "discountRate": 20,
+    "stock": 130,
+    "images": [
+      "/images/products/gun-batimi-yapboz-500-parca-1.svg",
+      "/images/products/gun-batimi-yapboz-500-parca-2.svg"
+    ],
+    "description": "Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü. Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün.",
+    "rating": 0,
+    "reviewCount": 0,
+    "salesCount": 4830,
+    "publishedAt": "2025-11-25",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": []
+  },
+  {
+    "id": "p-119",
+    "slug": "dunya-haritasi-yapboz-1000-parca",
+    "title": "Dünya Haritası Yapboz 1000 Parça",
+    "type": "hobby",
+    "category": {
+      "id": "cat-37",
+      "slug": "yapboz",
+      "name": "Yapboz"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "yapboz"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 271.92,
+    "listPrice": 339.9,
+    "discountRate": 20,
+    "stock": 184,
+    "images": [
+      "/images/products/dunya-haritasi-yapboz-1000-parca-1.svg",
+      "/images/products/dunya-haritasi-yapboz-1000-parca-2.svg"
+    ],
+    "description": "Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü. Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü.",
+    "rating": 4,
+    "reviewCount": 1,
+    "salesCount": 1192,
+    "publishedAt": "2021-08-30",
+    "tags": [],
+    "variants": []
+  },
+  {
+    "id": "p-120",
+    "slug": "ahsap-labirent-oyunu",
+    "title": "Ahşap Labirent Oyunu",
+    "type": "hobby",
+    "category": {
+      "id": "cat-38",
+      "slug": "akil-oyunlari",
+      "name": "Akıl Oyunları"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "akil-oyunlari"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 512.91,
+    "listPrice": 569.9,
+    "discountRate": 10,
+    "stock": 212,
+    "images": [
+      "/images/products/ahsap-labirent-oyunu-1.svg",
+      "/images/products/ahsap-labirent-oyunu-2.svg"
+    ],
+    "description": "Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün. Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü.",
+    "rating": 3.5,
+    "reviewCount": 2,
+    "salesCount": 2598,
+    "publishedAt": "2022-07-11",
+    "tags": [],
+    "variants": []
+  },
+  {
+    "id": "p-121",
+    "slug": "manyetik-zeka-kupu",
+    "title": "Manyetik Zekâ Küpü",
+    "type": "hobby",
+    "category": {
+      "id": "cat-38",
+      "slug": "akil-oyunlari",
+      "name": "Akıl Oyunları"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "akil-oyunlari"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 386.91,
+    "listPrice": 429.9,
+    "discountRate": 10,
+    "stock": 33,
+    "images": [
+      "/images/products/manyetik-zeka-kupu-1.svg",
+      "/images/products/manyetik-zeka-kupu-2.svg"
+    ],
+    "description": "Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün. Boş zamanları keyifli ve öğretici hale getiren bir hobi ürünü.",
+    "rating": 4.4,
+    "reviewCount": 5,
+    "salesCount": 4647,
+    "publishedAt": "2020-10-03",
+    "tags": [
+      "cok-satan"
+    ],
+    "variants": []
+  },
+  {
+    "id": "p-122",
+    "slug": "cep-boy-zeka-kupu",
+    "title": "Cep Boy Zekâ Küpü",
+    "type": "hobby",
+    "category": {
+      "id": "cat-38",
+      "slug": "akil-oyunlari",
+      "name": "Akıl Oyunları"
+    },
+    "categoryPath": [
+      "hobi-ve-oyuncak",
+      "akil-oyunlari"
+    ],
+    "publisher": {
+      "id": "pub-10",
+      "slug": "oyun-atolyesi",
+      "name": "Oyun Atölyesi"
+    },
+    "authors": [],
+    "price": 405.93,
+    "listPrice": 579.9,
+    "discountRate": 30,
+    "stock": 54,
+    "images": [
+      "/images/products/cep-boy-zeka-kupu-1.svg",
+      "/images/products/cep-boy-zeka-kupu-2.svg"
+    ],
+    "description": "Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün. Aileyle birlikte oynanabilecek, dikkat ve sabır geliştiren bir ürün.",
+    "rating": 4,
+    "reviewCount": 4,
+    "salesCount": 3866,
+    "publishedAt": "2025-06-16",
+    "tags": [
+      "cok-satan",
+      "super-indirim"
+    ],
+    "variants": []
+  }
+]
