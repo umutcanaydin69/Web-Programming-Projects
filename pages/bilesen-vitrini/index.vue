@@ -2,8 +2,8 @@
 import type { SelectOption } from '~/types'
 import { ICONS, type IconName } from '~/utils/icons'
 
-// Geliştirme ve sunum için bileşen kataloğu: tüm atomları durum ve varyantlarıyla gösterir.
-useSeoMeta({ title: 'Bileşen Vitrini', robots: 'noindex, nofollow' })
+// Bileşen vitrini · Atomlar: tüm atomları durum ve varyantlarıyla gösterir.
+useSeoMeta({ title: 'Bileşen Vitrini · Atomlar', robots: 'noindex, nofollow' })
 
 const iconNames = Object.keys(ICONS) as IconName[]
 
@@ -36,8 +36,7 @@ function fakeSubmit(): void {
 
 <template>
   <div class="showcase">
-    <AppHeading :level="1" variant="section">Bileşen Vitrini · Atomlar</AppHeading>
-    <p class="showcase__intro">Adım 4: 18 atom bileşeni. Her atom yalnızca prop/emit/v-model ile çalışır; store veya API kullanmaz.</p>
+    <p class="showcase__intro">18 atom bileşeni. Her atom yalnızca prop/emit/v-model ile çalışır; store veya API kullanmaz.</p>
 
     <section class="showcase__section">
       <AppHeading :level="2" size="md">AppButton</AppHeading>
@@ -191,7 +190,7 @@ function fakeSubmit(): void {
 
 <style scoped lang="scss">
 .showcase {
-  padding: var(--space-8) 0 var(--space-10);
+  padding-bottom: var(--space-10);
 
   &__intro {
     margin-bottom: var(--space-6);
