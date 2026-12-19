@@ -54,6 +54,15 @@ const checks: Check[] = [
   { path: '/publishers', status: 200, verify: (b) => (arr(b).length >= 8 ? undefined : 'yayınevi sayısı 8\'den az') },
   { path: '/publishers?sort=popular', status: 200 },
   { path: '/authors?letter=E', status: 200 },
+  {
+    path: '/publishers/defterhane/products?sort=price-asc',
+    status: 200,
+    verify: (b) => {
+      const pubs = field(field(b, 'facets'), 'publishers')
+      return Array.isArray(pubs) && pubs.length === 1 ? undefined : 'yayınevi facet\'i yalnızca bu yayınevini içermeli'
+    },
+  },
+  { path: '/publishers/olmayan/products', status: 404 },
   { path: '/campaigns', status: 200 },
   { path: '/campaigns?status=all', status: 200 },
   { path: '/campaigns?status=hepsi', status: 400 },
@@ -83,6 +92,7 @@ checks.push(
   { path: `/campaigns/${campaignSlug}/products?sort=discount`, status: 200 },
   { path: `/publishers/${publisherSlug}`, status: 200 },
   { path: `/authors/${authorSlug}`, status: 200 },
+  { path: `/authors/${authorSlug}/products`, status: 200 },
 )
 
 for (const c of checks) {
