@@ -24,3 +24,12 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - `@pinia/nuxt@1.x` Pinia 4 + Nuxt Kit 4 istiyor; uyumluluk riski nedeniyle `@pinia/nuxt@0.11.3` + `pinia@3` seçildi.
   - TypeScript 7 (Go tabanlı yeni derleyici) yerine `vue-tsc` uyumlu `typescript@5.9` seçildi.
 - **Düzeltme:** _(varsa buraya)_
+
+## #3: Hedef sitenin tasarım envanteri (Adım 2)
+- **Tarih:** 19.12.2026
+- **Amaç:** bkmkitap.com'un renk, font, boşluk ve bileşen davranışlarını çıkarmak
+- **İstem (özet):** "Ekran görüntüsü atmayacağım, sen tarayıcıda bak."
+- **Çıktı:** Ajan ana sayfa, kategori, ürün detay, mini sepet, giriş, 404, kampanyalar ve mobil görünümü tarayıcıda inceledi; değerleri hesaplanmış CSS'ten ölçtü → `_tokens.scss`, `TASARIM_NOTLARI.md`. Çerez bildirimi "Reddet" ile kapatıldı; siteye otomatik istek/scraping yapılmadı, logo ve görseller kopyalanmadı.
+- **Değerlendirme:** Ana renk `#e30613`, font Poppins, kart radius 30px gibi değerler doğrudan ölçüldü. İnceleme sayfa envanterine 5 yeni sayfa ekletti (çok satanlar, yayınevleri, yazarlar, kategoriler, mağazalarımız).
+- **Yakalanan hata:** Ajan ilk denemede tokens dosyasını `vite.additionalData` ile her bileşene enjekte etti; bu, `:root` CSS bloğunun **her bileşende tekrar basılmasına** yol açacaktı. Ajan fark edip mixin'leri çıktı üretmeyen ayrı `_mixins.scss` dosyasına taşıdı.
+- **Not:** Sitenin ölçülen font boyutları (ör. 8,9px kart başlığı) tarayıcı ölçeklemesinden etkilenmişti; okunabilir değerlere (13px taban) yuvarlandı.

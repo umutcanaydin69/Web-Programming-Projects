@@ -71,6 +71,13 @@ Hedef: ≥15 sayfa → plan **~32 sayfa**. Dağılım: SSR ≥6, SSG ≥4, CSR �
 | 30 | `/kullanim-kosullari` | `pages/kullanim-kosullari.vue` | default | SSG | |
 | 31 | 404 | `pages/[...slug].vue` | default | SSR | Catch-all |
 | 32 | Genel hata | `error.vue` (kök) | – | – | Nuxt hata sayfası |
+| 33 | `/cok-satanlar` | `pages/cok-satanlar.vue` | default | SSR | Site incelemesinden eklendi |
+| 34 | `/kategoriler` | `pages/kategoriler.vue` | default | SSR | "Tüm Kategoriler" |
+| 35 | `/yayinevleri` | `pages/yayinevleri.vue` | default | SSR | "Yayınevi Listesi" |
+| 36 | `/yazarlar` | `pages/yazarlar.vue` | default | SSR | "Yazar Listesi" |
+| 37 | `/magazalarimiz` | `pages/magazalarimiz.vue` | default | SSG | Footer bağlantısı |
+
+> Görsel ayrıntılar ve ek bileşenler: [TASARIM_NOTLARI.md](TASARIM_NOTLARI.md)
 
 **Layout'lar (≥4):** `default` (header+footer), `auth` (sade), `checkout` (adım göstergeli), `account` (yan menülü), `+ blank` (gerekirse).
 
