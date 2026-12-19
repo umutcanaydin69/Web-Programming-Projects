@@ -61,3 +61,4 @@ Herkese açık her sayfada `useSeoMeta` zorunlu.
 2. Her parça sonrası `npm run typecheck` + tarayıcıda kontrol.
 3. Küçük, anlamlı commit'ler (`feat:`, `fix:`, `chore:`, `docs:`, `style:`, `refactor:`).
 4. Önemli her ajan etkileşimi `AI-LOG.md`'ye kaydedilir.
+5. Dosyalar UTF-8 (BOM'suz) ve LF'dir. Windows PowerShell 5.1'de `Get-Content`/`Set-Content` ile dosya **düzenlenmez**: UTF-8'i ANSI sanıp Türkçe karakterleri bozar ve BOM ekler. Düzenleme editör araçlarıyla yapılır.

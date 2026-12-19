@@ -66,3 +66,24 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Logo hedef sitenin logosu değil; projeye özgü "kitapklon" kelime markası çizildi.
 - **Yakalanan hata:** Tarayıcı testinde bozuk görselin yedek görsele (`placeholder.svg`) geçmediği görüldü. Sebep: SSR ile gelen `<img>` Vue hidrasyonundan önce hata verirse `@error` dinleyicisi kaçırılıyor. `onMounted`'da `complete && naturalWidth === 0` kontrolü eklendi ve tarayıcıda doğrulandı.
 - **Doğrulama:** typecheck temiz; vitrin sayfasında puan verme, şifre göster/gizle, etiket kaldırma, checkbox ve yükleniyor durumu tarayıcıda denendi; 375px mobil genişlikte yatay taşma yok; hidrasyon uyarısı yok.
+
+## #6: Molekül bileşenleri (Adım 5)
+- **Tarih:** 19.12.2026
+- **Amaç:** Atomları birleştiren, yalnızca prop/emit/v-model ile konuşan moleküller
+- **İstem (özet):** "Push et ve Adım 5'e geç"
+- **Çıktı:**
+  - 20 molekül: `FormField, SearchBar, QuantitySelector, TabSwitcher, ProductPrice, DiscountBox, CartLineItem, SpecTable, RatingSummary, ReviewItem, Breadcrumb, PaginationNav, SortSelect, FilterGroup, PriceRangeFilter, CategoryTile, AddressCard, ToastItem, StepIndicator, EmptyState`
+  - Bileşen vitrini **iç içe rotaya** bölündü: `/bilesen-vitrini` (atomlar) ve `/bilesen-vitrini/molekuller`
+  - API: yayınevi/yazar filtresi virgülle çoklu seçim kabul ediyor (`?publisher=a,b`); duman testine 35. kontrol eklendi
+- **Kararlar:**
+  - Sepet satırı `CartItem` tipiyle karışmasın diye `CartLineItem` adını aldı.
+  - `SearchBar` veriyi kendisi çekmiyor; öneriler prop olarak geliyor (debounce/API organism katmanında). Klavye ile gezinme (↑ ↓ Enter Esc) ve `combobox` ARIA deseni var.
+  - `PaginationNav` iki modlu: `linkFor` verilirse gerçek bağlantı (SSR/SEO dostu `?page=3`), verilmezse düğme + `v-model:page`.
+  - `PriceRangeFilter` her tuşta değil, "Uygula"da değer yayıyor (gereksiz API isteği olmasın) ve en az > en çok hatasını kendi gösteriyor.
+- **Tarayıcıda yakalanan hatalar:**
+  - `FormField`: hata görünürken `aria-describedby` hâlâ gizlenmiş ipucu metnine işaret ediyordu → yalnızca görünen metne bağlandı.
+  - `PriceRangeFilter`: 260px kenar çubuğunda ikinci alan taşıyordu → alanlara `flex: 1; min-width: 0`.
+  - `SearchBar` arama düğmesini masaüstünde gizleyen kural, AppButton'ın kendi `display` kuralına yeniliyordu → seçici güçlendirildi, 1024/1280px'te doğrulandı.
+  - `TabSwitcher`'da `useId()` bir `computed` içinde çağrılmıştı (setup dışı) → setup seviyesine alındı.
+- **Ajan hatası (önemli):** Ajan bir dosyayı PowerShell `Get-Content`/`Set-Content` ile düzenledi; Windows PowerShell 5.1 BOM'suz UTF-8'i ANSI sanıp Türkçe karakterleri bozdu ("Bileşen" → "BileÅŸen"). Tarayıcı kontrolünde fark edildi, dosya git'ten geri alınıp değişiklikler editörle yeniden yapıldı; tüm proje bozuk karakter için tarandı. Kural `AGENTS.md`'ye eklendi.
+- **Doğrulama:** typecheck temiz, `npm run api:test` 35/35; tüm molekül etkileşimleri tarayıcıda denendi; 375px ve 1280px'te yatay taşma yok; hidrasyon uyarısı yok.
