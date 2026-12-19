@@ -98,3 +98,6 @@ export interface Review {
   comment: string
   createdAt: string
 }
+
+/** Ödeme akışının adımları (`/odeme/adres` → `/odeme/kargo` → `/odeme/odeme`) */
+export type CheckoutStep = 'adres' | 'kargo' | 'odeme'

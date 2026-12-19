@@ -18,3 +18,8 @@ export function formatDate(iso: string): string {
 export function formatCount(value: number, max = 99): string {
   return value > max ? `${max}+` : String(value)
 }
+
+/** Kuruş hassasiyetine yuvarlar (kayan nokta hatalarını önler: 0.1 + 0.2) */
+export function roundPrice(value: number): number {
+  return Math.round(value * 100) / 100
+}
