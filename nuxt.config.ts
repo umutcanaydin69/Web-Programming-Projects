@@ -31,6 +31,14 @@ export default defineNuxtConfig({
     },
   },
 
+  nitro: {
+    prerender: {
+      // `nuxt generate` bağlantıları gezerken ?harf=, ?page=, ?sort= adreslerini atlar: statik çıktıda sorgunun
+      // ayrı dosyası olmaz, aynı dosyaya eşzamanlı yazma da Windows'ta EPERM hatası verir. Bu adresler tarayıcıda çalışır.
+      ignore: [(route: string) => route.includes('?')],
+    },
+  },
+
   typescript: {
     strict: true,
     typeCheck: false, // `npm run typecheck` ile ayrıca kontrol edilir
