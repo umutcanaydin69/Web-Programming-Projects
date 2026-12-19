@@ -214,7 +214,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 | **15** | Hesabım alanı (profil, siparişler, adresler, favoriler, yorumlar) + yorum yazma | ✅ | Güncel `firestore.rules`'u konsola yapıştır |
 | **16** | Modallar: giriş, hızlı önizleme, adres; toast; mobil menü | ✅ | |
 | **17** | Cila: responsive, skeleton/hata/boş durumlar, hidrasyon & konsol temizliği, `nuxt build` + `nuxt generate` | Kontrol listesi yeşil | |
-| **18** | Bonus: Vitest testleri, Lighthouse ≥80, erişilebilirlik, karanlık tema | +puan | |
+| **18** | Bonus: Vitest testleri, Lighthouse ≥80, erişilebilirlik, karanlık tema | +puan · **yapılmayacak** (20.12.2026 kararı) | |
 | **19** | README, RAPOR.md, son AI-LOG kayıtları, temiz kurulum testi (`npm install` sıfırdan) | ✅ README, rapor, kurulum testi (Adım 18'den önce yapıldı) | |
 | **20** | Video çekimi + savunma provası | Video | Kayıt |
 

@@ -10,8 +10,9 @@ Metni ezberleme, kendi cümlelerinle söyle. `[…]` yerlerini sen doldur.
 - [ ] Test hesabıyla bir kez giriş yap, **sepeti ve favorileri boşalt**, kayıtlı adresin durduğunu gör, sonra **çıkış yap**
 - [ ] Çekilecek sayfaları bir kez gez (geliştirme sunucusu ilk açılışta yavaştır)
 - [ ] Tarayıcı: yeni profil veya gizli pencere, %100 yakınlaştırma, yer imleri gizli, şifre kaydetme önerisi kapalı
-- [ ] Sekmeler sırayla: 1) bkmkitap.com 2) `localhost:3000` 3) `view-source:http://localhost:3000/urun/ruzgarli-kopru` 4) `view-source:http://localhost:3000/sepet`
+- [ ] Sekmeler sırayla: 1) bkmkitap.com 2) `localhost:3000` 3) `view-source:http://localhost:3000/urun/kucuk-tavsan` 4) `view-source:http://localhost:3000/sepet`
 - [ ] VS Code'da açık dosyalar: `components/molecules/SearchBar.vue`, `components/organisms/ProductCard.vue`, `nuxt.config.ts`, `middleware/auth.ts`, `firestore.rules`, `AI-LOG.md`
+- [ ] Altta çıkan siyah Nuxt DevTools düğmesi görünmesin: `nuxt.config.ts`'te `devtools: { enabled: false }` yap, çekimden sonra geri al
 - [ ] **`.env` kapalı**, Firebase konsolu ekranda değil; şifre yazarken göz simgesine basma
 - [ ] Bildirimler kapalı, kayıt 1080p, 10 saniyelik ses denemesi yapıldı
 
@@ -23,7 +24,7 @@ Metni ezberleme, kendi cümlelerinle söyle. `[…]` yerlerini sen doldur.
 > Merhaba, ben [ad soyad]. Web Programlama dönem projem, bkmkitap.com'un eğitim amaçlı ön yüz klonu. Bu siteyi [kendi nedenin] için seçtim. Projede Nuxt 3, TypeScript, Pinia, kendi Express API'm ve Firebase var.
 
 ### 2. Yan yana karşılaştırma · 0:20–1:05
-**Ekran:** İki pencere yan yana. Ana sayfa → bir kategori sayfası → bir ürün sayfası. Sonra klonu mobil genişliğe daralt.
+**Ekran:** İki pencere yan yana. Ana sayfa → kategori (klonda `/kategori/masal`) → indirimli bir ürün (klonda `/urun/kucuk-tavsan`). Sonra klonu mobil genişliğe daralt.
 
 > Solda gerçek site, sağda benim projem. Üst menü, arama, ürün kartları ve renkler hedef siteye göre yapıldı. Kategori sayfasında filtreler solda, ürün sayfasında indirim kutusu ve sepete ekleme aynı düzende. Logo, kapak görselleri ve metinler kopyalanmadı; ürünler kurmaca, görseller üretilmiş. Ekran daralınca menü çekmeceye, filtreler panele dönüşüyor ve altta sekme çubuğu çıkıyor.
 
@@ -32,17 +33,17 @@ Metni ezberleme, kendi cümlelerinle söyle. `[…]` yerlerini sen doldur.
 
 | Yap | Söyle |
 |---|---|
-| Aramaya `kopru` yaz, öneriden **Rüzgârlı Köprü**'yü seç | Arama Türkçe karakter istemiyor. Öneriler, yazmayı bırakınca API'den geliyor. |
-| **Ciltli**'yi seç, sayfayı yorumlara kaydırıp geri dön | Varyant seçince fiyat değişiyor. Altta yorumlar ve benzer ürünler var. |
+| Aramaya `tavsan` yaz, öneriden **Küçük Tavşan**'ı seç | Arama Türkçe karakter istemiyor. Öneriler, yazmayı bırakınca API'den geliyor. |
+| **Ciltli**'yi seç, sayfayı yorumlara kaydırıp geri dön | Varyant seçince fiyat 60 TL artıyor. Altta yorumlar ve benzer ürünler var. |
 | **Sepete Ekle** | Mini sepet açılıyor. Misafirin sepeti tarayıcıda saklanıyor. |
 | Sepete git → **Ödemeye Geç** | Giriş yapmadım; sayfadan atılmıyorum, giriş penceresi açılıyor. |
 | Test hesabıyla giriş yap | Girişte misafir sepeti hesaptaki sepetle birleşiyor. |
-| Kayıtlı adres → **Kargoya Geç** → Standart → **Ödemeye Geç** | Üç adımlı ödeme. Bir adım tamamlanmadan sonrakine geçilemiyor. |
-| **Havale / EFT** → **Siparişi Onayla** | Ödeme simüle. Kart seçilseydi numarası hiçbir yere kaydedilmezdi. |
-| Onay sayfası → Hesabım → **Siparişlerim** | Sipariş Firestore'a yazıldı ve hesabımda görünüyor. |
+| Kayıtlı adres → **Kargoya Geç** → Standart (300 TL üstü ücretsiz) → **Ödemeye Geç** | Üç adımlı ödeme. Bir adım tamamlanmadan sonrakine geçilemiyor. |
+| **Havale / EFT** → **kullanım koşulları kutusunu işaretle** → **Siparişi Onayla** | Ödeme simüle. Kartla ödeseydim numaranın yalnızca son dört hanesi saklanırdı. |
+| Onay sayfası → alttaki **Siparişlerim** düğmesi | Sipariş Firestore'a yazıldı ve hesabımda görünüyor. |
 
 ### 4. Diğer pencereler · 2:50–3:15
-**Ekran:** Ürün kartında hızlı önizleme → favori kalbi → `localhost:3000/olmayan-sayfa`
+**Ekran:** `/kategori/masal`: fareyi karta getir, göz simgesiyle hızlı önizleme → Esc → favori kalbi → `localhost:3000/olmayan-sayfa`
 
 > Ürünü sayfasına gitmeden önizleyebiliyorum ve favoriye ekleyebiliyorum. Olmayan adreste 404 sayfası çıkıyor.
 

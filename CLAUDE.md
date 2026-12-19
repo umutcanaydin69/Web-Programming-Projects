@@ -44,7 +44,7 @@ Modallar hazır: `ModalDialog` (molekül) + `useDialog` (odak, Esc, kaydırma ki
 Cila tamam: API hatasında her liste sayfası `EmptyState` + "Tekrar Dene" gösterir; kart iskeleti `ProductCardSkeleton`, geçişte `NuxtLoadingIndicator`. `nuxt generate` sorgulu (`?`) adresleri atlar (`nitro.prerender.ignore`, Windows `EPERM`). Build çıktısı taşınmaz: Nitro bağlantıları mutlak yolludur.
 
 ## Sıradaki adım
-**Adım 18: Bonus** (Vitest, Lighthouse ≥80, erişilebilirlik, karanlık tema). Lighthouse için aday: Firestore parçasının (577 KB) `prefetch`'ini kapatmak.
+**Adım 20: Video.** Çekim planı ve konuşma metni: `VIDEO_PLANI.md`; akış emülatörde prova edildi, çekimi kullanıcı yapar.
+Adım 18 (bonus) yapılmayacak, kullanıcı kararı (20.12.2026).
 Adım 19 (README, `RAPOR.md`, temiz kurulum testi) 18'den önce yapıldı; sayılar veya eksikler değişirse README tablolarını güncelle.
 SEO: sayfa `title, description, ogTitle, ogDescription` verir; ortak `og:*` etiketleri `app.vue`'da. Gerçek Firebase projesinde seed, sipariş ve yorum yazma/düzenleme kullanıcı tarafından denendi (20.12.2026).
-Sonra: 20 video (çekim planı ve konuşma metni: `VIDEO_PLANI.md`; çekimi kullanıcı yapar).

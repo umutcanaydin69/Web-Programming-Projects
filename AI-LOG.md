@@ -348,3 +348,11 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Önceden kalan, düzeltilen sorun:** Terimsiz `/arama` sayfasının açıklaması `"" için …` diye başlıyordu.
 - **Doğrulama:** typecheck ve ayrı kopyada `nuxt build` başarılı. 19 adresin sunucu HTML'inde 6 etiket de var. Emülatörde betik iki kez çalıştırıldı, boş ayarda anlaşılır hata verdi; tarayıcıda test kullanıcısıyla giriş, sipariş listesi ve detayı, adres görüldü. Hidrasyon uyarısı yok. Gerçek Firebase projesinde çalıştırılmadı.
 - **Sonradan (20.12.2026):** Öğrenci betiği gerçek Firebase projesinde çalıştırdı; örnek siparişi, ödeme adımlarıyla yeni sipariş vermeyi ve yorum yazıp düzenlemeyi sitede kendisi denedi, sorun çıkmadı.
+
+## #22: Video metni ve akış provası (Adım 20)
+- **Tarih:** 20.12.2026
+- **Amaç:** Demo videosunun çekim planını hazırlamak ve ana akışı çekimden önce denemek
+- **İstem (özet):** "Videoya geç", "bonus yapmayacağım videodan devam"
+- **Çıktı:** `VIDEO_PLANI.md`: 5 dakikalık çekim sırası, konuşma metni, savunma soruları.
+- **Yapay zekanın hataları (provada yakalanan):** Metinde ödeme adımındaki kullanım koşulları kutusu yoktu, sipariş bu yüzden onaylanmadı. Seçilen örnek üründe indirim olmadığı için anlatılan indirim kutusu görünmüyordu → indirimli ve varyantlı "Küçük Tavşan" seçildi.
+- **Doğrulama:** Yerel emülatörde arama → ürün → sepet → giriş penceresi → adres → kargo → havale → onay → Siparişlerim, hızlı önizleme, favori ve 404 tarayıcıda denendi. Akış ilk seçilen ürünle tamamlandı; yeni ürünün sayfası, önizlemesi ve favoriye eklenmesi ayrıca görüldü.
