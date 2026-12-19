@@ -34,6 +34,14 @@ const checks: Check[] = [
   { path: '/products?sort=price-desc&page=2&limit=5', status: 200, verify: (b) => (meta(b).page === 2 && arr(b).length === 5 && isSorted(prices(b), 'desc') ? undefined : 'sayfalama/sıralama hatalı') },
   { path: '/products?minPrice=100&maxPrice=200', status: 200, verify: (b) => (prices(b).every((p) => p >= 100 && p <= 200) ? undefined : 'fiyat aralığı dışı ürün var') },
   { path: '/products?inStock=true&limit=60', status: 200, verify: (b) => (arr(b).every((p) => Number(field(p, 'stock')) > 0) ? undefined : 'stokta olmayan ürün döndü') },
+  {
+    path: '/products?publisher=ada-cocuk-yayinlari,defterhane&limit=60',
+    status: 200,
+    verify: (b) => {
+      const slugs = new Set(arr(b).map((p) => String(field(field(p, 'publisher'), 'slug'))))
+      return slugs.size === 2 && slugs.has('ada-cocuk-yayinlari') && slugs.has('defterhane') ? undefined : 'çoklu yayınevi filtresi hatalı'
+    },
+  },
   { path: '/products?q=kpss', status: 200, verify: (b) => (arr(b).length > 0 ? undefined : 'arama sonuç vermedi') },
   { path: '/products?sort=yanlis', status: 400, verify: (b) => (errorCode(b) === 'BAD_REQUEST' ? undefined : 'hata gövdesi hatalı') },
   { path: '/products?minPrice=500&maxPrice=100', status: 400 },

@@ -146,7 +146,9 @@ export type ProductSort =
 /** `GET /api/products` sorgu parametreleri */
 export interface ProductFilters {
   category?: string
+  /** Virgülle birden fazla yayınevi: "a-yayinlari,b-kitap" */
   publisher?: string
+  /** Virgülle birden fazla yazar */
   author?: string
   type?: ProductType
   minPrice?: number

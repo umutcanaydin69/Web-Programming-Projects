@@ -66,12 +66,18 @@ function applyContextFilters(list: readonly Product[], f: ProductFilters): Produ
   )
 }
 
-/** Kullanıcının kenar çubuğundan seçtiği daraltma filtreleri */
+/** "a,b" → ['a', 'b']; filtre kenar çubuğundaki çoklu seçim için */
+const splitList = (value: string | undefined): string[] =>
+  value ? value.split(',').map((s) => s.trim()).filter(Boolean) : []
+
+/** Kullanıcının kenar çubuğundan seçtiği daraltma filtreleri (yayınevi/yazar virgülle çoklu seçilebilir) */
 function applyRefineFilters(list: readonly Product[], f: ProductFilters): Product[] {
+  const publishers = splitList(f.publisher)
+  const authors = splitList(f.author)
   return list.filter(
     (p) =>
-      (!f.publisher || p.publisher.slug === f.publisher) &&
-      (!f.author || p.authors.some((a) => a.slug === f.author)) &&
+      (publishers.length === 0 || publishers.includes(p.publisher.slug)) &&
+      (authors.length === 0 || p.authors.some((a) => authors.includes(a.slug))) &&
       (f.minPrice === undefined || p.price >= f.minPrice) &&
       (f.maxPrice === undefined || p.price <= f.maxPrice) &&
       (!f.inStock || p.stock > 0),
