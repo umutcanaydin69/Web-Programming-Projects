@@ -13,6 +13,8 @@ export default defineNuxtPlugin((nuxtApp) => {
     useCatalogStore().restore()
   }
 
-  if (nuxtApp.payload.serverRendered) nuxtApp.hook('app:mounted', restoreAll)
+  // 'app:mounted' yetmez: sayfalar async (Suspense) olduğu için hidrasyon ondan sonra biter.
+  // 'app:suspense:resolve' tüm sayfa hidrasyonu tamamlandığında bir kez çalışır.
+  if (nuxtApp.isHydrating && nuxtApp.payload.serverRendered) nuxtApp.hooks.hookOnce('app:suspense:resolve', restoreAll)
   else restoreAll()
 })
