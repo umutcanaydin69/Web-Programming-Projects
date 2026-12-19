@@ -8,6 +8,8 @@ watch(() => route.fullPath, () => ui.closeOverlays())
 </script>
 
 <template>
+  <!-- Sayfa verisi beklenirken üstte ince ilerleme çubuğu -->
+  <NuxtLoadingIndicator color="var(--color-primary)" error-color="var(--color-primary-dark)" />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>

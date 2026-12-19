@@ -24,11 +24,7 @@ withDefaults(defineProps<Props>(), {
 <template>
   <div class="product-grid" :aria-busy="loading">
     <ul v-if="loading" class="product-grid__list" aria-label="Ürünler yükleniyor">
-      <li v-for="i in skeletonCount" :key="i" class="product-grid__skeleton">
-        <AppSkeleton width="72%" height="auto" radius="var(--radius-sm)" style="aspect-ratio: 2 / 3" />
-        <AppSkeleton variant="text" :lines="2" />
-        <AppSkeleton height="var(--button-height)" />
-      </li>
+      <li v-for="i in skeletonCount" :key="i"><ProductCardSkeleton /></li>
     </ul>
     <ul v-else-if="products.length" class="product-grid__list">
       <li v-for="(p, index) in products" :key="p.id">
@@ -59,16 +55,6 @@ withDefaults(defineProps<Props>(), {
     @include desktop {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
-  }
-
-  &__skeleton {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-3);
-    padding: var(--space-4);
-    border-radius: var(--radius-card);
-    box-shadow: var(--shadow-card);
   }
 }
 </style>

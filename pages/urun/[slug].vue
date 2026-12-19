@@ -22,11 +22,14 @@ if (error.value || !data.value) {
 
 const product = computed(() => data.value?.data)
 
-const { data: similar } = useApi<ApiResponse<Product[]>>(() => `/products/${slug.value}/similar`, {
+const { data: similar, status: similarStatus } = useApi<ApiResponse<Product[]>>(() => `/products/${slug.value}/similar`, {
   query: { limit: 10 },
   server: false,
   lazy: true,
 })
+
+// İstek tarayıcıda başlar: o ana kadar ('idle') ve yüklenirken iskelet durur, altındaki içerik zıplamaz
+const similarLoading = computed(() => similarStatus.value === 'idle' || similarStatus.value === 'pending')
 
 const crumbs = computed(() => {
   const p = product.value
@@ -154,9 +157,9 @@ useHead({
 
     <ProductReviews ref="reviewSection" :product="product" />
 
-    <section v-if="similar?.data.length" class="product-page__similar">
+    <section v-if="similarLoading || similar?.data.length" class="product-page__similar">
       <AppHeading :level="2" variant="section">Benzer Ürünler</AppHeading>
-      <ProductCarousel :products="similar.data" label="Benzer ürünler" />
+      <ProductCarousel :products="similar?.data ?? []" :loading="similarLoading" label="Benzer ürünler" />
     </section>
 
     <StickyAddToCartBar v-if="stickyProduct" :product="stickyProduct" :visible="stickyVisible" @add="buyBox?.add()" />
