@@ -35,5 +35,5 @@ export function useSearchSuggestions(query: Ref<string>, delay = 300) {
     }
   })
 
-  return { suggestions: readonly(suggestions), searching: readonly(searching) }
+  return { suggestions: computed(() => suggestions.value), searching: computed(() => searching.value) }
 }
