@@ -48,7 +48,8 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
   }
 
   @include tablet {
-    bottom: var(--space-6);
+    // Ürün detaydaki sabit "Sepete Ekle" çubuğunun üstünde kalsın
+    bottom: 88px;
     right: var(--space-6);
   }
 }

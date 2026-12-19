@@ -81,7 +81,8 @@ onBeforeUnmount(() => timers.forEach(clearTimeout))
 
   @include tablet {
     left: auto;
-    top: var(--space-4);
+    // Yapışkan header'ın altında görünsün
+    top: 96px;
     bottom: auto;
     right: var(--space-4);
     width: 360px;
