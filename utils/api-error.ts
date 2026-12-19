@@ -18,5 +18,5 @@ export function getApiErrorMessage(error: unknown, fallback = 'Bir hata oluştu,
 /** Giriş sonrası yönlendirme adresi yalnızca site içi bir yol olabilir (açık yönlendirme engeli) */
 export function safeRedirect(value: unknown, fallback = '/'): string {
   if (typeof value !== 'string') return fallback
-  return value.startsWith('/') && !value.startsWith('//') ? value : fallback
+  return /^\/(?![/\\])/.test(value) ? value : fallback
 }

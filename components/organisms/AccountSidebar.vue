@@ -3,10 +3,16 @@ import type { IconName } from '~/utils/icons'
 
 /** "Hesabım" alanının sol menüsü. Mobilde yatay kaydırılan sekmelere dönüşür. */
 const auth = useAuthStore()
+const { logout } = useAuth()
 const toast = useToast()
 
 async function onLogout(): Promise<void> {
-  await auth.logout()
+  try {
+    await logout()
+  } catch (error) {
+    toast.error(getFirebaseErrorMessage(error, 'Çıkış yapılamadı, lütfen tekrar deneyin.'))
+    return
+  }
   toast.info('Hesabınızdan çıkış yapıldı.')
   await navigateTo('/')
 }

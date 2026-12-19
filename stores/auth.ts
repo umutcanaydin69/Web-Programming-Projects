@@ -2,8 +2,8 @@ import { defineStore } from 'pinia'
 import type { User } from '~/types'
 
 /**
- * Oturum durumu. Firebase Auth bağlantısı Adım 12'de `plugins/firebase.client.ts` içinde kurulacak;
- * eklenti kullanıcıyı `setUser` ile yazar ve ilk kontrol bitince `markReady` çağırır.
+ * Oturum durumu. `plugins/firebase.client.ts` kullanıcıyı `setUser` ile yazar ve ilk kontrol bitince
+ * `markReady` çağırır. Giriş, kayıt ve çıkış işlemleri `useAuth` composable'ındadır.
  * Middleware'ler `waitUntilReady` ile bu ilk kontrolü bekler (yenilemede girişli kullanıcı atılmasın diye).
  */
 export const useAuthStore = defineStore('auth', () => {
@@ -38,10 +38,5 @@ export const useAuthStore = defineStore('auth', () => {
     return ready.value ? Promise.resolve() : readyPromise
   }
 
-  /** Adım 12'de Firebase signOut da çağrılacak */
-  async function logout(): Promise<void> {
-    user.value = null
-  }
-
-  return { user, ready, isLoggedIn, displayName, initials, setUser, markReady, waitUntilReady, logout }
+  return { user, ready, isLoggedIn, displayName, initials, setUser, markReady, waitUntilReady }
 })

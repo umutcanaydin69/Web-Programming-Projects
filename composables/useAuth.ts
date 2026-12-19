@@ -1,0 +1,78 @@
+import type { User } from '~/types'
+
+export interface LoginInput {
+  email: string
+  password: string
+  /** false ise oturum tarayıcı sekmesi kapanınca biter */
+  remember: boolean
+}
+
+export interface RegisterInput {
+  displayName: string
+  email: string
+  password: string
+}
+
+/**
+ * Oturum işlemleri (Firebase Auth) ve `users` profil belgesi.
+ * Oturum durumunun kendisi `auth` store'undadır; hatalar çağırana fırlatılır (getFirebaseErrorMessage ile gösterilir).
+ */
+export function useAuth() {
+  const { $firebase } = useNuxtApp()
+  const store = useAuthStore()
+  const checkout = useCheckoutStore()
+  const { getDocument, setDocument } = useFirestore()
+
+  /**
+   * Profil belgesi yoksa oluşturur. Oturum bundan bağımsızdır: yazılamazsa giriş bozulmaz,
+   * bir sonraki girişte yeniden denenir.
+   */
+  async function ensureProfile(user: User): Promise<void> {
+    try {
+      if (!(await getDocument<User>('users', user.uid))) await setDocument<User>('users', user.uid, user)
+    } catch (error) {
+      console.warn('[firebase] Profil kaydedilemedi:', firebaseErrorCode(error) ?? error)
+    }
+  }
+
+  async function login({ email, password, remember }: LoginInput): Promise<void> {
+    const { auth, sdk } = await $firebase.auth()
+    await sdk.setPersistence(auth, remember ? sdk.browserLocalPersistence : sdk.browserSessionPersistence)
+    const { user } = await sdk.signInWithEmailAndPassword(auth, email.trim(), password)
+    // onAuthStateChanged da yazar; yönlendirmeden önce store'un dolu olması garanti edilir
+    const profile = toAppUser(user)
+    store.setUser(profile)
+    void ensureProfile(profile)
+  }
+
+  async function register({ displayName, email, password }: RegisterInput): Promise<void> {
+    const { auth, sdk } = await $firebase.auth()
+    await sdk.setPersistence(auth, sdk.browserLocalPersistence)
+    const name = displayName.trim()
+    const { user } = await sdk.createUserWithEmailAndPassword(auth, email.trim(), password)
+    // Hesap açıldıktan sonra ad yazılamazsa kayıt başarısız sayılmaz (tekrar denemede "hesap zaten var" derdi)
+    await sdk.updateProfile(user, { displayName: name }).catch(() => undefined)
+    const profile: User = { ...toAppUser(user), displayName: name }
+    store.setUser(profile)
+    void ensureProfile(profile)
+  }
+
+  /** Hesap yoksa da hata vermez: hangi adreslerin kayıtlı olduğu öğrenilemesin */
+  async function resetPassword(email: string): Promise<void> {
+    const { auth, sdk } = await $firebase.auth()
+    try {
+      await sdk.sendPasswordResetEmail(auth, email.trim())
+    } catch (error) {
+      if (firebaseErrorCode(error) !== 'auth/user-not-found') throw error
+    }
+  }
+
+  async function logout(): Promise<void> {
+    const { auth, sdk } = await $firebase.auth()
+    await sdk.signOut(auth)
+    store.setUser(null)
+    checkout.reset() // taslaktaki adres sonraki kullanıcıya kalmasın
+  }
+
+  return { login, register, resetPassword, logout }
+}
