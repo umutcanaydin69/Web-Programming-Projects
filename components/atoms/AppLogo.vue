@@ -66,8 +66,8 @@ withDefaults(defineProps<Props>(), { compact: false, showSlogan: true })
     color: var(--color-text-muted);
   }
 
-  // Çok dar telefonlar (320px): header taşmasın
-  @media (max-width: 359px) {
+  // Dar telefonlar: header taşmasın
+  @media (max-width: 374px) {
     &__name {
       font-size: 15px;
     }

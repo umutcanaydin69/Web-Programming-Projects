@@ -29,7 +29,7 @@ const props = withDefaults(defineProps<Props>(), {
 
 const listing = useListingQuery({ defaultSort: props.defaultSort })
 const apiFilters = computed(() => listing.toApiFilters(props.context))
-const { products, meta, facets, pending, error } = useProducts(apiFilters, { path: props.path })
+const { products, meta, facets, pending, error, refresh } = useProducts(apiFilters, { path: props.path })
 
 const sortModel = computed({
   get: () => listing.sort.value,
@@ -87,6 +87,8 @@ watch(listing.page, () => {
         icon="alert"
         title="Ürünler yüklenemedi"
         :description="getApiErrorMessage(error)"
+        action-label="Tekrar Dene"
+        @action="refresh()"
       />
       <ProductGrid v-else :products="products" :loading="pending && !products.length" :class="{ 'listing__grid--busy': pending }">
         <template #empty>
@@ -99,7 +101,7 @@ watch(listing.page, () => {
       </ProductGrid>
 
       <PaginationNav
-        v-if="meta && meta.totalPages > 1"
+        v-if="!error && meta && meta.totalPages > 1"
         :page="listing.page.value"
         :total-pages="meta.totalPages"
         :link-for="listing.pageLink"
@@ -158,13 +160,19 @@ watch(listing.page, () => {
     }
   }
 
+  // Dar ekranda satırı doldurur; sıralama kutusu kalan yere sığacak kadar daralır
   &__tools {
     display: flex;
+    flex: 1 1 260px;
     align-items: center;
+    justify-content: flex-end;
     gap: var(--space-2);
+    min-width: 0;
   }
 
   &__filter-btn {
+    flex-shrink: 0;
+
     @include desktop {
       display: none;
     }

@@ -36,7 +36,8 @@ const value = computed({
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  min-width: 260px;
+  flex: 0 1 260px;
+  min-width: 0;
 
   &__label {
     display: inline-flex;

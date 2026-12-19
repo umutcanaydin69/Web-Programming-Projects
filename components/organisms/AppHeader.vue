@@ -134,6 +134,11 @@ const navCategories = computed(() => categories.value.slice(0, 9))
     padding-top: var(--space-2);
     padding-bottom: var(--space-2);
 
+    // Dar telefonlar: logo ve simgeler yan yana sığsın
+    @media (max-width: 374px) {
+      column-gap: var(--space-1);
+    }
+
     @include desktop {
       grid-template-columns: auto auto 1fr auto;
       grid-template-areas: 'logo cat search actions';
@@ -200,6 +205,10 @@ const navCategories = computed(() => categories.value.slice(0, 9))
     grid-area: actions;
     display: flex;
     gap: var(--space-1);
+
+    @media (max-width: 374px) {
+      gap: 0;
+    }
 
     @include desktop {
       gap: var(--space-3);
