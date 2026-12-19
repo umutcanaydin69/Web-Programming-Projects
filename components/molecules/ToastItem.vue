@@ -6,9 +6,13 @@ interface Props {
   type?: 'success' | 'error' | 'info' | 'warning'
   title?: string
   message: string
+  /** Kalan süre çubuğu (ms); 0 ise gösterilmez */
+  duration?: number
+  /** Fare veya odak bildirimdeyken çubuk durur */
+  paused?: boolean
 }
 
-const props = withDefaults(defineProps<Props>(), { type: 'info', title: undefined })
+const props = withDefaults(defineProps<Props>(), { type: 'info', title: undefined, duration: 0, paused: false })
 
 defineEmits<{ close: [] }>()
 
@@ -33,15 +37,23 @@ const role = computed(() => (props.type === 'error' || props.type === 'warning' 
     <button type="button" class="toast__close" aria-label="Bildirimi kapat" @click="$emit('close')">
       <AppIcon name="close" :size="16" />
     </button>
+    <span
+      v-if="duration > 0"
+      class="toast__progress"
+      aria-hidden="true"
+      :style="{ animationDuration: `${duration}ms`, animationPlayState: paused ? 'paused' : 'running' }"
+    />
   </div>
 </template>
 
 <style scoped lang="scss">
 .toast {
   --toast-color: var(--color-text-dark);
+  position: relative;
   display: flex;
   align-items: flex-start;
   gap: var(--space-3);
+  overflow: hidden;
   width: 100%;
   max-width: 380px;
   padding: var(--space-3) var(--space-4);
@@ -74,6 +86,7 @@ const role = computed(() => (props.type === 'error' || props.type === 'warning' 
   &__body {
     flex: 1;
     min-width: 0;
+    overflow-wrap: anywhere;
     font-size: var(--font-size-sm);
 
     strong {
@@ -93,6 +106,27 @@ const role = computed(() => (props.type === 'error' || props.type === 'warning' 
     &:hover {
       color: var(--color-text-strong);
     }
+  }
+
+  &__progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    background: var(--toast-color);
+    transform-origin: left;
+    animation: toast-progress linear forwards;
+
+    @media (prefers-reduced-motion: reduce) {
+      display: none;
+    }
+  }
+}
+
+@keyframes toast-progress {
+  to {
+    transform: scaleX(0);
   }
 }
 </style>
