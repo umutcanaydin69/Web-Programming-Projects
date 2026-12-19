@@ -253,3 +253,21 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Adım 6'dan kalan: mobilde hesap menüsü içerik sütununu ekrandan geniş yapıyordu. `scrollWidth` ölçümü 0 taşma gösterdi, sorun ekran görüntüsünde fark edildi → `minmax(0, 1fr)`.
 - **Bilinen sınır:** Aynı hesap iki sekmede veya cihazda aynı anda açıksa canlı eşitleme yoktur; son yazan geçerli olur, diğeri yenilenince güncellenir.
 - **Doğrulama:** typecheck ve `api:test` (42/42) temiz; geçici kopyada `nuxt build` başarılı. Yerel emülatörde: misafir sepeti → ödeme → giriş yönlendirmesi, kayıtta listelerin Firestore'a geçmesi, çıkışta temizlik, mevcut hesapla birleştirme (1 ve 3 adet → 3), başka yerden değişen listenin yenilemede alınması, yazılmadan yenilenen değişikliğin korunması, favorilerde API hatası ve "Tekrar Dene". Hidrasyon uyarısı ve konsol hatası yok. Gerçek Firebase projesinde denenmedi.
+
+## #16: Ödeme akışı ve sipariş onayı (Adım 14)
+- **Tarih:** 19.12.2026
+- **Amaç:** Adres → kargo → ödeme → onay akışını tamamlamak, siparişi Firestore'a yazmak
+- **İstem (özet):** "Push et, 14'e geç"
+- **Çıktı:**
+  - `/odeme/adres` (kayıtlı adres seçimi, yeni adres formu), `/odeme/kargo` (3 yöntem, mağaza seçimi), `/odeme/odeme` (kart / havale / kapıda ödeme), `/siparis-onay/:id`.
+  - Organizmalar `CheckoutSummary`, `AddressForm`, `PaymentForm`; moleküller `OptionCard`, `OrderTotals`; composable `useAddresses`, `useOrders`.
+- **Kararlar:**
+  - Kart bilgisi `PaymentForm` dışına çıkmaz; siparişe yalnızca son 4 hane yazılır. Formda gerçek kart girilmemesi istenir, tarayıcının kart doldurması kapalıdır.
+  - Sipariş Firestore işlemiyle (transaction) yazılır: normal yazma bağlantı yokken sıraya alınır ve kullanıcı hata gördükten sonra sipariş arkadan oluşabilirdi.
+  - Sipariş numarası ödeme sayfası açılınca üretilir ve yeniden denemede değişmez; yanıtı kaybolan istek ikinci sipariş açmaz.
+  - Kargo yöntemlerinden "Mağazadan Teslim" mağaza seçimini zorunlu kılar ve kapıda ödemeyi kapatır.
+- **Yapay zekanın hataları (yakalanan):**
+  - `OptionCard` stilini `AppRadio`'ya sınıf vererek yazdım; bu atom sınıfı kökü yerine `<input>`'a geçirdiği için stil uygulanmazdı → `:deep` ile düzeltildi.
+  - İki test kurgum yanlıştı: `disableNetwork` transaction isteklerini durdurmadı (sipariş gerçekten yazıldı), ilk "yanıt kaybı" denemesinde yetki başlığı eksikti (403). İkisi de istek düzeyinde yeniden kuruldu.
+- **Bilinen sınır:** Tutarlar tarayıcıda hesaplanır; güvenlik kuralları fiyatı API ile karşılaştıramaz. Gerçek bir mağazada siparişi sunucu oluşturmalıdır.
+- **Doğrulama:** typecheck ve `api:test` (42/42) temiz; geçici kopyada `nuxt build` başarılı. Yerel emülatörde: adım atlama engeli, boş ve hatalı formlar, ücretsiz kargo, mağaza seçimi, kartlı ve havaleli sipariş, bağlantı kesintisinde hata ve korunan sepet, yanıtı kaybolan istekte tek sipariş, sipariş sonrası boşalan sepet, onay sayfasının yenilenmesi, başka kullanıcının siparişi görememesi. Kart numarası depoda ve siparişte aranıp bulunmadı. 375px'te taşma yok. Gerçek Firebase projesinde denenmedi.
