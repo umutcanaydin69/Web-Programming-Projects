@@ -31,7 +31,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (20.12.2026)
-Adım 1–16 tamam (son push: Adım 16). 18 atom, 36 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
+Adım 1–17 tamam (son push: Adım 16). 18 atom, 37 molekül, 44 organizma, 4 layout, 6 store, 17 composable, 4 middleware, 21 API ucu.
 SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`).
 SSG hazır: 7 bilgi sayfası, ortak iskelet `InfoPage` (`sections` veya slot); `ContactForm` → `POST /api/contact`. Derlemede kategori menüsü için **API açık olmalı**. 404: tanımsız adres `pages/[...slug].vue`, `createError` → `error.vue`; ikisi de `ErrorPanel` kullanır.
 Üyelik hazır: `/giris`, `/uye-ol`, `/sifremi-unuttum`; `firestore.rules` Adım 15'te değişti (yorum kuralları); kullanıcının güncel hâlini konsola yapıştırması gerekiyor.
@@ -41,6 +41,8 @@ Hesabım hazır: `/hesabim` (profil + şifre), `/hesabim/siparislerim` + `/:id` 
 Yorumlar: kullanıcı yorumları Firestore `reviews`'ta, belge kimliği `{uid}_{productId}` (ürün başına tek yorum), ad `publicName` ile kısaltılır; ürün sayfasında `ProductReviews` bunları API'nin örnek yorumlarıyla birleştirir. `?yorum=yaz` formu açar.
 Modallar hazır: `ModalDialog` (molekül) + `useDialog` (odak, Esc, kaydırma kilidi; `SideDrawer` ile ortak). Açma/kapama `ui` store'unda: `openLogin(redirect?)`, `openQuickView(product)`, `openAddressModal()`, `closeOverlays()`. `LoginModal` ve `QuickViewModal` `app.vue`'da, `AddressFormModal` kullanan sayfada. Sitede gezen misafir korumalı bağlantıya basınca `auth` middleware'i sayfada kalıp giriş modalını açar; doğrudan açılan adres `/giris`e gider.
 
+Cila tamam: API hatasında her liste sayfası `EmptyState` + "Tekrar Dene" gösterir; kart iskeleti `ProductCardSkeleton`, geçişte `NuxtLoadingIndicator`. `nuxt generate` sorgulu (`?`) adresleri atlar (`nitro.prerender.ignore`, Windows `EPERM`). Build çıktısı taşınmaz: Nitro bağlantıları mutlak yolludur.
+
 ## Sıradaki adım
-**Adım 17: Cila**: responsive, skeleton/hata/boş durumlar, hidrasyon ve konsol temizliği, `nuxt build` + `nuxt generate`.
-Sonra: 18 bonus · 19 README/rapor · 20 video.
+**Adım 18: Bonus** (Vitest, Lighthouse ≥80, erişilebilirlik, karanlık tema). Lighthouse için aday: Firestore parçasının (577 KB) `prefetch`'ini kapatmak.
+Sonra: 19 README/rapor · 20 video.

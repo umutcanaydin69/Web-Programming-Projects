@@ -312,3 +312,16 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Bildirim fare üzerindeyken kapatılırsa sonraki bildirimler hiç kapanmayabilirdi.
 - **Yapay zekanın hataları (yakalanan):** Menüde aktif alt kategorinin rengi sonraki bir stil kuralınca eziliyordu. Bir tarayıcı testi yeni sayfayı beklemeden eski sayfanın kartlarında düğme aradı; kod değil test düzeltildi.
 - **Doğrulama:** typecheck ve geçici kopyada `nuxt build` başarılı. Yerel emülatörde: odak döngüsü, Esc, dışarı tıklama, önizleme → mini sepet, hatalı ve doğru şifre, sepetten ödemeye giriş modalıyla geçiş, misafirin yorum formuna dönmesi (aynı sayfada ikinci kez de), adres ekleme/düzenleme, oturum düşmesi, 375px görünüm. Hidrasyon uyarısı yok. Gerçek Firebase projesinde ve gerçek ekran okuyucuyla denenmedi.
+
+## #19: Cila: dar ekran, hata/yükleme durumları, build ve generate (Adım 17)
+- **Tarih:** 20.12.2026
+- **Amaç:** Responsive, iskelet/hata/boş durumları ve konsolu denetlemek; `nuxt build` ile `nuxt generate`i hatasız hâle getirmek
+- **İstem (özet):** "Bir sonraki adıma geç"
+- **Bulunan ve düzeltilen sorunlar:**
+  - Listeleme sayfalarında araç çubuğu 372px'in altına inmiyordu, 360px telefonda sayfa yana kayıyordu → sıralama kutusu kalan yere göre daralır. Dar ekranda üst bölümün boşlukları azaltıldı.
+  - Yayınevleri, yazarlar, kategoriler ve kampanyalar sayfalarında API hatası boş liste gibi görünüyordu; yorumlar yüklenemeyince "Henüz yorum yok" yazıyordu → hata iletisi ve "Tekrar Dene". Ürün listelerine de "Tekrar Dene" eklendi.
+  - `nuxt generate` Windows'ta `EPERM` ile duruyordu: bağlantı gezgini `?harf=`, `?page=` adreslerini ayrı sayfa sayıp aynı dosyaya eşzamanlı yazıyordu → sorgulu adresler `nitro.prerender.ignore` ile atlanır.
+- **Eklenenler:** Molekül `ProductCardSkeleton` (ızgara ve kaydırıcıda ortak), "Benzer Ürünler" için iskelet, sayfa geçişlerinde üstte ilerleme çubuğu (`NuxtLoadingIndicator`).
+- **Yapay zekanın hataları (yakalanan):** Üretim sunucusu ilk denemede bütün dinamik sayfalarda 500 verdi. Kod değil kurgu hatasıydı: derleme çıktısını başka klasöre taşımak Nitro'nun mutlak yollu `node_modules` bağlantılarını kırmıştı.
+- **Bilinen sınır:** Firestore SDK'sı tek parça 577 KB'dir; çalıştırılması tembel olsa da tarayıcı her sayfada `prefetch` ile indirir. Statik çıktıda filtre ve sayfalama için API yine gerekir. 320px'te klasik kaydırma çubuğu açıkken üst bölüm 1px taşar (telefonda çubuk yer kaplamaz).
+- **Doğrulama:** typecheck temiz; geçici kopyada `nuxt build` ve `nuxt generate` başarılı (447 rota, 229 HTML). Üretim sunucusunda sayfa kodları, SSR içeriği ve 404; herkese açık sayfalar 320–1440px arasında ölçüldü. Yerel emülatörde kayıt → sepet → adres → kargo → havale → onay → hesap sayfaları. Hata durumları tarayıcıda API istekleri kesilerek denendi. Hidrasyon uyarısı yok. Gerçek telefonda ve gerçek Firebase projesinde denenmedi.

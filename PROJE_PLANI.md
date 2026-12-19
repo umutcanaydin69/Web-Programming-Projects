@@ -101,7 +101,7 @@ Mini sepet çekmecesi · Mobil menü · Mobil filtre paneli · Adres ekle/düzen
 ✅ Adım 8 (+3): `HomeShowcaseTabs, CampaignCarousel, CategoryShowcase` · molekül `CampaignCard` · Adım 9 (+1): `ProductListing` · Adım 10 (+3): `ProductBuyBox, ProductReviews, DirectoryBrowser` · molekül `EntityHeader, DirectoryTile` · Adım 11 (+4): `InfoPage, FaqList, ContactForm, ErrorPanel` · molekül `AccordionItem, StoreCard` · Adım 12 (+3): `LoginForm, RegisterForm, PasswordResetForm` · molekül `AuthTabs, FormAlert` · Adım 13 (+1): `CartSummary` · molekül `FreeShippingBar` · Adım 14 (+3): `CheckoutSummary, AddressForm, PaymentForm` · molekül `OptionCard, OrderTotals`
 Kullanıldıkları adımda: `LoginModal, QuickViewModal, AddressFormModal` (16)
 
-Adım 6'da eklenen moleküller: `SideDrawer, CarouselTrack` (toplam 22)
+Adım 6'da eklenen moleküller: `SideDrawer, CarouselTrack` (toplam 22) · Adım 17: `ProductCardSkeleton`
 
 ---
 
@@ -249,12 +249,12 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 - [ ] ≥5 store, ≥6 composable
 - [ ] ≥3 middleware, ≥4 dinamik/iç içe rota
 - [ ] routeRules: SSR 6 · SSG 4 · CSR 2
-- [ ] `nuxt build` + `nuxt generate` hatasız, hidrasyon hatası yok
+- [x] `nuxt build` + `nuxt generate` hatasız, hidrasyon hatası yok
 - [ ] TS strict, açık `any` yok
 - [ ] Express ≥12 uç, filtre/sıralama/sayfalama
 - [ ] Firebase Auth + ≥4 koleksiyon + güvenlik kuralları
 - [ ] Modal/çekmeceler çalışıyor
-- [ ] Mobil/tablet/masaüstü kontrol edildi
+- [x] Mobil/tablet/masaüstü kontrol edildi
 - [ ] Gizli anahtar repoda yok, `.env.example` var
 - [ ] AGENTS.md + AI-LOG.md (≥10 kayıt)
 - [ ] README + video + kısa rapor (≤2 sayfa)

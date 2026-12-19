@@ -26,7 +26,7 @@ npm run api   # Express API → http://localhost:3001/api
 npm run dev   # Nuxt        → http://localhost:3000
 ```
 
-Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck`
+Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck` (`build` ve `generate` sırasında API açık olmalı)
 
 | Komut | Açıklama |
 |---|---|
