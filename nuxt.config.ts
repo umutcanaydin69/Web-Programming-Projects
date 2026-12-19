@@ -12,7 +12,22 @@ export default defineNuxtConfig({
     { path: '~/components/organisms', pathPrefix: false },
   ],
 
-  css: ['~/assets/css/main.scss'],
+  css: [
+    '@fontsource/poppins/400.css',
+    '@fontsource/poppins/500.css',
+    '@fontsource/poppins/600.css',
+    '@fontsource/poppins/700.css',
+    '~/assets/css/main.scss',
+  ],
+
+  // SCSS mixin'leri (tablet/desktop) her bileşende kullanılabilsin
+  vite: {
+    css: {
+      preprocessorOptions: {
+        scss: { additionalData: '@use "~/assets/css/mixins" as *;\n' },
+      },
+    },
+  },
 
   typescript: {
     strict: true,
@@ -55,6 +70,7 @@ export default defineNuxtConfig({
     '/gizlilik-politikasi': { prerender: true },
     '/iade-degisim': { prerender: true },
     '/kullanim-kosullari': { prerender: true },
+    '/magazalarimiz': { prerender: true },
 
     // CSR: kullanıcıya özel, SEO gerektirmeyen sayfalar
     '/sepet': { ssr: false },
