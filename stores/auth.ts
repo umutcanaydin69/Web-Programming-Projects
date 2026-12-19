@@ -9,6 +9,8 @@ import type { User } from '~/types'
 export const useAuthStore = defineStore('auth', () => {
   const user = ref<User | null>(null)
   const ready = ref(false)
+  /** Oturum servisi yanıt verdi mi? false iken `user === null` "çıkış yapılmış" anlamına gelmez */
+  const verified = ref(false)
 
   const isLoggedIn = computed(() => user.value !== null)
   const displayName = computed(() => user.value?.displayName || user.value?.email.split('@')[0] || 'Misafir')
@@ -29,7 +31,8 @@ export const useAuthStore = defineStore('auth', () => {
     user.value = next
   }
 
-  function markReady(): void {
+  function markReady(isVerified = true): void {
+    verified.value = isVerified
     ready.value = true
     resolveReady?.()
   }
@@ -38,5 +41,5 @@ export const useAuthStore = defineStore('auth', () => {
     return ready.value ? Promise.resolve() : readyPromise
   }
 
-  return { user, ready, isLoggedIn, displayName, initials, setUser, markReady, waitUntilReady }
+  return { user, ready, verified, isLoggedIn, displayName, initials, setUser, markReady, waitUntilReady }
 })

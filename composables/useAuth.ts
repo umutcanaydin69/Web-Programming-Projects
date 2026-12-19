@@ -18,7 +18,7 @@ export interface RegisterInput {
  * Oturum durumunun kendisi `auth` store'undadır; hatalar çağırana fırlatılır (getFirebaseErrorMessage ile gösterilir).
  */
 export function useAuth() {
-  const { $firebase } = useNuxtApp()
+  const { $firebase, $userData } = useNuxtApp()
   const store = useAuthStore()
   const checkout = useCheckoutStore()
   const { getDocument, setDocument } = useFirestore()
@@ -69,8 +69,9 @@ export function useAuth() {
 
   async function logout(): Promise<void> {
     const { auth, sdk } = await $firebase.auth()
+    await $userData.flush() // son sepet/favori değişiklikleri oturum kapanmadan yazılsın
     await sdk.signOut(auth)
-    store.setUser(null)
+    store.setUser(null) // yerel sepet ve favoriler bunun üzerine temizlenir (plugins/user-data-sync.client.ts)
     checkout.reset() // taslaktaki adres sonraki kullanıcıya kalmasın
   }
 

@@ -7,17 +7,35 @@ export const FREE_SHIPPING_THRESHOLD = 300
 /** Tek üründen sepete eklenebilecek en fazla adet */
 export const MAX_QUANTITY_PER_ITEM = 10
 
-const isCartItem = (v: unknown): v is CartItem =>
+export const isCartItem = (v: unknown): v is CartItem =>
   isRecord(v) &&
   typeof v.productId === 'string' &&
   typeof v.slug === 'string' &&
   typeof v.title === 'string' &&
   typeof v.price === 'number' &&
+  typeof v.listPrice === 'number' &&
   typeof v.quantity === 'number' &&
   typeof v.stock === 'number'
 
 /** Aynı ürünün farklı varyantları (ciltli / karton kapak) ayrı satırdır */
 export const cartLineKey = (productId: string, variantId?: string): string => `${productId}:${variantId ?? ''}`
+
+/**
+ * Misafir sepetini hesaptaki sepetle birleştirir. Aynı satır ikisinde de varsa adetler toplanmaz, büyük olan alınır:
+ * yarıda kalıp tekrarlanan bir birleştirme adetleri katlamasın.
+ */
+export function mergeCartItems(local: CartItem[], remote: CartItem[]): CartItem[] {
+  const merged = new Map(remote.map((i) => [cartLineKey(i.productId, i.variantId), i]))
+  const added: CartItem[] = []
+  for (const item of local) {
+    const key = cartLineKey(item.productId, item.variantId)
+    const saved = merged.get(key)
+    // Yerel satır daha yeni eklendiği için fiyat ve stok bilgisi ondan alınır
+    if (saved) merged.set(key, { ...item, quantity: Math.max(item.quantity, saved.quantity) })
+    else added.push(item)
+  }
+  return [...added, ...merged.values()]
+}
 
 export interface AddToCartResult {
   /** Gerçekte eklenen adet (stok/üst sınır nedeniyle istenenden az olabilir) */
@@ -26,7 +44,8 @@ export interface AddToCartResult {
 }
 
 /**
- * Sepet. Misafirde localStorage'da saklanır; Adım 12'de girişli kullanıcı için Firestore'a eşitlenecek.
+ * Sepet. localStorage'da saklanır; girişli kullanıcıda ayrıca Firestore `carts` belgesine eşitlenir
+ * (plugins/user-data-sync.client.ts).
  * Fiyat hesapları (ara toplam, kazanç, ücretsiz kargoya kalan) burada tek yerden yapılır.
  */
 export const useCartStore = defineStore('cart', () => {

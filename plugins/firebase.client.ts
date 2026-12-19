@@ -69,7 +69,7 @@ export default defineNuxtPlugin(() => {
     })
     .catch((error: unknown) => {
       console.warn('[firebase] Oturum servisi başlatılamadı:', getFirebaseErrorMessage(error))
-      store.markReady()
+      store.markReady(false)
     })
 
   return { provide: { firebase: services } }

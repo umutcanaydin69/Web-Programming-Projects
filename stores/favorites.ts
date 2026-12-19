@@ -3,10 +3,16 @@ import type { Favorite, Product } from '~/types'
 
 const STORAGE_KEY = 'kitapklon:favorites'
 
-const isFavorite = (v: unknown): v is Favorite =>
-  isRecord(v) && typeof v.productId === 'string' && typeof v.slug === 'string' && typeof v.title === 'string'
+export const isFavorite = (v: unknown): v is Favorite =>
+  isRecord(v) && typeof v.productId === 'string' && typeof v.slug === 'string' && typeof v.title === 'string' && typeof v.addedAt === 'string'
 
-/** Favori ürünler. Misafirde localStorage; Adım 12'de Firestore `favorites` koleksiyonuna eşitlenecek. */
+/** Misafir favorilerini hesaptakilerle birleştirir; en son eklenen üstte kalır. */
+export function mergeFavorites(local: Favorite[], remote: Favorite[]): Favorite[] {
+  const saved = new Set(remote.map((f) => f.productId))
+  return [...local.filter((f) => !saved.has(f.productId)), ...remote].sort((a, b) => b.addedAt.localeCompare(a.addedAt))
+}
+
+/** Favori ürünler. localStorage'da saklanır; girişli kullanıcıda Firestore `favorites` belgesine eşitlenir. */
 export const useFavoritesStore = defineStore('favorites', () => {
   const items = ref<Favorite[]>([])
   const restored = ref(false)
