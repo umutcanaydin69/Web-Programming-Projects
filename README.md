@@ -1,0 +1,46 @@
+# BKM Kitap Ön Yüz Klonu
+
+Web Programlama dersi dönem projesi: [bkmkitap.com](https://www.bkmkitap.com) e-ticaret sitesinin **eğitim amaçlı** ön yüz klonu.
+
+> Proje yayımlanmaz ve ticari amaçla kullanılmaz. Logo, ürün görselleri ve metinler kopyalanmamış; yer tutucu görseller ve yapay zekayla üretilmiş örnek veriler kullanılmıştır.
+
+## Hedef site ve seçim gerekçesi
+_(Adım 19'da doldurulacak)_
+
+## Teknoloji yığını
+Nuxt 3 · Vue 3 (Composition API) · TypeScript (strict) · Pinia · SCSS · Express 5 (yerel JSON API) · Firebase Auth + Firestore · Atomic Design
+
+## Kurulum
+
+Gereksinim: Node.js ≥ 20.19
+
+```bash
+npm install
+cp .env.example .env   # Windows: copy .env.example .env  → Firebase değerlerini doldurun
+```
+
+## Çalıştırma (iki terminal)
+
+```bash
+npm run api   # Express API → http://localhost:3001/api
+npm run dev   # Nuxt        → http://localhost:3000
+```
+
+Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck`
+
+## Klasör yapısı
+```
+components/atoms | molecules | organisms   Atomic Design bileşenleri
+layouts/                                   Template katmanı
+pages/                                     Rotalar
+stores/  composables/  middleware/         Pinia, mantık, rota korumaları
+types/   utils/                            Ortak tipler, yardımcılar
+plugins/firebase.client.ts                 Firebase istemci eklentisi
+server-api/                                Express uygulaması + data/*.json
+```
+
+## Sayfa ve render modu tablosu
+_(Sayfalar yapıldıkça doldurulacak; kaynak: `nuxt.config.ts > routeRules`)_
+
+## Bilinen eksikler
+_(Adım 19'da doldurulacak)_
