@@ -5,6 +5,8 @@ import type { InfoSection } from '~/types'
 useSeoMeta({
   title: 'İade ve Değişim | BKM Kitap Klon',
   description: 'Örnek iade ve değişim koşulları, adımları ve iade edilemeyen ürünler.',
+  ogTitle: 'İade ve Değişim',
+  ogDescription: 'Örnek iade ve değişim koşulları, adımları ve iade edilemeyen ürünler.',
 })
 
 const sections: InfoSection[] = [

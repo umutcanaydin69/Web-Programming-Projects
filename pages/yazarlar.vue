@@ -7,7 +7,12 @@ const items = computed(() =>
   (data.value?.data ?? []).map((a) => ({ id: a.id, slug: a.slug, name: a.name, image: a.photo, count: a.productCount })),
 )
 
-useSeoMeta({ title: 'Yazarlar | BKM Kitap Klon', description: 'Tüm yazarlar ve kitapları.' })
+useSeoMeta({
+  title: 'Yazarlar | BKM Kitap Klon',
+  description: 'Tüm yazarlar ve kitapları.',
+  ogTitle: 'Yazarlar',
+  ogDescription: 'Tüm yazarlar ve kitapları.',
+})
 </script>
 
 <template>

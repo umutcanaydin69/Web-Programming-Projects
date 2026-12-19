@@ -5,6 +5,8 @@ import type { IconName } from '~/utils/icons'
 useSeoMeta({
   title: 'İletişim | BKM Kitap Klon',
   description: 'İletişim formu ve örnek müşteri hizmetleri bilgileri.',
+  ogTitle: 'İletişim',
+  ogDescription: 'İletişim formu ve örnek müşteri hizmetleri bilgileri.',
 })
 
 // Kurmaca bilgiler (footer ile aynı)

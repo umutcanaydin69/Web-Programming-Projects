@@ -6,6 +6,8 @@ const { error, refresh } = await useAsyncData('category-tree', () => catalog.ens
 useSeoMeta({
   title: 'Tüm Kategoriler | BKM Kitap Klon',
   description: 'Kitap, kırtasiye ve hobi kategorilerinin tamamı.',
+  ogTitle: 'Tüm Kategoriler',
+  ogDescription: 'Kitap, kırtasiye ve hobi kategorilerinin tamamı.',
 })
 </script>
 

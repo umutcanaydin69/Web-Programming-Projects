@@ -19,6 +19,8 @@ const error = computed(() => current.value.error.value)
 useSeoMeta({
   title: 'Kampanyalar | BKM Kitap Klon',
   description: 'Kitap, kırtasiye ve hobi ürünlerinde güncel kampanyalar ve indirimler.',
+  ogTitle: 'Kampanyalar',
+  ogDescription: 'Kitap, kırtasiye ve hobi ürünlerinde güncel kampanyalar ve indirimler.',
 })
 </script>
 

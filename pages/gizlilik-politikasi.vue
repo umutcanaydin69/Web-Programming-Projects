@@ -5,6 +5,8 @@ import type { InfoSection } from '~/types'
 useSeoMeta({
   title: 'Gizlilik Politikası | BKM Kitap Klon',
   description: 'Hangi verilerin nerede tutulduğu ve nasıl silinebileceği.',
+  ogTitle: 'Gizlilik Politikası',
+  ogDescription: 'Hangi verilerin nerede tutulduğu ve nasıl silinebileceği.',
 })
 
 const sections: InfoSection[] = [

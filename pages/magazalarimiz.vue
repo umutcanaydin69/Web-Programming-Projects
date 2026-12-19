@@ -3,6 +3,8 @@
 useSeoMeta({
   title: 'Mağazalarımız | BKM Kitap Klon',
   description: 'Örnek mağaza adresleri, çalışma saatleri ve hizmetler.',
+  ogTitle: 'Mağazalarımız',
+  ogDescription: 'Örnek mağaza adresleri, çalışma saatleri ve hizmetler.',
 })
 
 const city = ref('')

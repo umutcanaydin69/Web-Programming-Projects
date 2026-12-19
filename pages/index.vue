@@ -29,7 +29,6 @@ useSeoMeta({
   description,
   ogTitle: 'BKM Kitap Klon',
   ogDescription: description,
-  ogType: 'website',
   twitterCard: 'summary_large_image',
 })
 </script>

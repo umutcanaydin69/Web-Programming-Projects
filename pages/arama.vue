@@ -16,9 +16,15 @@ const context = computed<ProductFilters>(() => ({ q: q.value, category: category
 const categoryLink = (slug: string): string =>
   `/arama?q=${encodeURIComponent(q.value)}&category=${encodeURIComponent(slug)}`
 
+const seoTitle = computed(() => (q.value ? `"${q.value}" araması` : 'Arama'))
+const seoDescription = computed(() =>
+  q.value ? `"${q.value}" için kitap, kırtasiye ve hobi ürünleri` : 'Kitap, kırtasiye ve hobi ürünlerinde arama',
+)
 useSeoMeta({
-  title: () => (q.value ? `"${q.value}" araması | BKM Kitap Klon` : 'Arama | BKM Kitap Klon'),
-  description: () => `"${q.value}" için kitap, kırtasiye ve hobi ürünleri`,
+  title: () => `${seoTitle.value} | BKM Kitap Klon`,
+  description: seoDescription,
+  ogTitle: seoTitle,
+  ogDescription: seoDescription,
   // Arama sonuç sayfaları dizine eklenmez, bağlantıları takip edilir
   robots: 'noindex, follow',
 })

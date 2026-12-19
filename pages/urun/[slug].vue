@@ -100,7 +100,6 @@ useSeoMeta({
   description,
   ogTitle: () => product.value?.title ?? '',
   ogDescription: description,
-  ogType: 'website',
   ogImage: () => (product.value?.images[0] ? `${siteUrl.value}${product.value.images[0]}` : undefined),
 })
 

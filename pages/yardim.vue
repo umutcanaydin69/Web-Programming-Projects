@@ -5,6 +5,8 @@ import type { FaqGroup } from '~/types'
 useSeoMeta({
   title: 'Yardım ve SSS | BKM Kitap Klon',
   description: 'Sipariş, kargo, ödeme, iade ve üyelik hakkında sıkça sorulan sorular.',
+  ogTitle: 'Yardım ve SSS',
+  ogDescription: 'Sipariş, kargo, ödeme, iade ve üyelik hakkında sıkça sorulan sorular.',
 })
 
 const groups: FaqGroup[] = [
