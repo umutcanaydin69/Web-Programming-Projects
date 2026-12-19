@@ -40,5 +40,10 @@ export function useCart() {
     if (line) toast.info(`"${line.title}" sepetten çıkarıldı.`)
   }
 
-  return { cart, addToCart, updateQuantity, removeFromCart }
+  function clearCart(): void {
+    cart.clear()
+    toast.info('Sepetiniz boşaltıldı.')
+  }
+
+  return { cart, addToCart, updateQuantity, removeFromCart, clearCart }
 }
