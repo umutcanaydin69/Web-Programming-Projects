@@ -2,15 +2,14 @@
 import type { IconName } from '~/utils/icons'
 
 /** "Hesabım" alanının sol menüsü. Mobilde yatay kaydırılan sekmelere dönüşür. */
-interface Props {
-  /** Adım 12'de auth store'dan okunacak */
-  displayName?: string
-  email?: string
+const auth = useAuthStore()
+const toast = useToast()
+
+async function onLogout(): Promise<void> {
+  await auth.logout()
+  toast.info('Hesabınızdan çıkış yapıldı.')
+  await navigateTo('/')
 }
-
-withDefaults(defineProps<Props>(), { displayName: 'Misafir', email: undefined })
-
-defineEmits<{ logout: [] }>()
 
 const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean }> = [
   { to: '/hesabim', label: 'Profilim', icon: 'user', exact: true },
@@ -24,10 +23,10 @@ const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean 
 <template>
   <aside class="account-sidebar">
     <div class="account-sidebar__user">
-      <span class="account-sidebar__avatar" aria-hidden="true">{{ displayName.charAt(0).toLocaleUpperCase('tr-TR') }}</span>
+      <span class="account-sidebar__avatar" aria-hidden="true">{{ auth.initials || 'M' }}</span>
       <span>
-        <strong class="account-sidebar__name">{{ displayName }}</strong>
-        <span v-if="email" class="account-sidebar__email">{{ email }}</span>
+        <strong class="account-sidebar__name">{{ auth.displayName }}</strong>
+        <span v-if="auth.user" class="account-sidebar__email">{{ auth.user.email }}</span>
       </span>
     </div>
     <nav aria-label="Hesap menüsü">
@@ -44,7 +43,7 @@ const links: Array<{ to: string; label: string; icon: IconName; exact?: boolean 
           </NuxtLink>
         </li>
         <li>
-          <button type="button" class="account-sidebar__link account-sidebar__logout" @click="$emit('logout')">
+          <button type="button" class="account-sidebar__link account-sidebar__logout" @click="onLogout">
             <AppIcon name="logout" :size="18" />
             Çıkış Yap
           </button>

@@ -1,62 +1,23 @@
 <script setup lang="ts">
-import type { ApiResponse, CategoryNode, SearchSuggestions } from '~/types'
-
 /**
  * Site üst bölümü.
  * Masaüstü: logo · kategoriler düğmesi (mega menü) · arama · favoriler/hesap/sepet + BÜYÜK HARF kategori satırı.
  * Mobil: hamburger · logo · hesap/sepet, altında tam genişlik arama.
  * Kaydırınca yapışkan kalır ve alt menü satırı gizlenir.
  */
-interface Props {
-  /** Adım 7'de cart/favorites store'larından okunacak */
-  cartCount?: number
-  favoriteCount?: number
-}
-
-withDefaults(defineProps<Props>(), { cartCount: 0, favoriteCount: 0 })
-
 const ui = useUiStore()
+const cart = useCartStore()
+const favorites = useFavoritesStore()
+const catalog = useCatalogStore()
 const route = useRoute()
-const { apiBase } = useRuntimeConfig().public
 
-// Kategori ağacı hem mega menüde hem mobil menüde kullanılır; aynı anahtar sayesinde tek istek atılır
-const { data: categoryRes } = await useFetch<ApiResponse<CategoryNode[]>>('/categories', {
-  baseURL: apiBase,
-  key: 'category-tree',
-})
-const categories = computed(() => categoryRes.value?.data ?? [])
+// Kategori ağacı catalog store'da tutulur: sunucuda bir kez çekilir, mega menü/mobil menü/breadcrumb ortak kullanır
+await useAsyncData('category-tree', () => catalog.ensureCategories())
+const categories = computed(() => catalog.categories)
 
-// --- Arama önerileri (300 ms gecikmeli istek) ---
+// --- Arama önerileri (useSearchSuggestions: 300 ms gecikme + eski yanıt koruması) ---
 const query = ref(typeof route.query.q === 'string' ? route.query.q : '')
-const suggestions = ref<SearchSuggestions | null>(null)
-const searching = ref(false)
-let timer: ReturnType<typeof setTimeout> | undefined
-let requestNo = 0
-
-watch(query, (q) => {
-  clearTimeout(timer)
-  const term = q.trim()
-  if (term.length < 2) {
-    suggestions.value = null
-    return
-  }
-  timer = setTimeout(async () => {
-    const no = ++requestNo
-    searching.value = true
-    try {
-      const res = await $fetch<ApiResponse<SearchSuggestions>>('/search/suggestions', {
-        baseURL: apiBase,
-        query: { q: term },
-      })
-      // Yavaş gelen eski yanıt yeni aramanın üstüne yazmasın
-      if (no === requestNo) suggestions.value = res.data
-    } catch {
-      if (no === requestNo) suggestions.value = null
-    } finally {
-      if (no === requestNo) searching.value = false
-    }
-  }, 300)
-})
+const { suggestions, searching } = useSearchSuggestions(query)
 
 function onSearch(q: string): void {
   const term = q.trim()
@@ -72,10 +33,7 @@ onMounted(() => {
   onScroll()
   window.addEventListener('scroll', onScroll, { passive: true })
 })
-onBeforeUnmount(() => {
-  window.removeEventListener('scroll', onScroll)
-  clearTimeout(timer)
-})
+onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 
 // Sayfa değişince açık menüler kapansın
 watch(() => route.fullPath, () => ui.closeOverlays())
@@ -126,10 +84,10 @@ const navCategories = computed(() => categories.value.slice(0, 9))
         <NuxtLink to="/hesabim/favorilerim" class="app-header__action app-header__action--desktop" aria-label="Favorilerim">
           <AppIcon name="heart" :size="24" />
           <AppBadge
-            v-if="favoriteCount"
+            v-if="favorites.count"
             class="app-header__badge"
-            :count="favoriteCount"
-            :label="`${favoriteCount} favori ürün`"
+            :count="favorites.count"
+            :label="`${favorites.count} favori ürün`"
           />
         </NuxtLink>
         <NuxtLink to="/hesabim" class="app-header__action" aria-label="Hesabım">
@@ -137,7 +95,7 @@ const navCategories = computed(() => categories.value.slice(0, 9))
         </NuxtLink>
         <button type="button" class="app-header__action" aria-label="Sepetim" @click="ui.openMiniCart()">
           <AppIcon name="cart" :size="24" />
-          <AppBadge v-if="cartCount" class="app-header__badge" :count="cartCount" :label="`Sepette ${cartCount} ürün`" />
+          <AppBadge v-if="cart.count" class="app-header__badge" :count="cart.count" :label="`Sepette ${cart.count} ürün`" />
         </button>
       </nav>
     </div>

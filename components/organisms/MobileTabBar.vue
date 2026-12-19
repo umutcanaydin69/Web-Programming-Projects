@@ -2,12 +2,7 @@
 import type { IconName } from '~/utils/icons'
 
 /** Mobilde ekranın altına sabitlenen sekme çubuğu (masaüstünde gizli). */
-interface Props {
-  /** Adım 7'de cart store'dan okunacak */
-  cartCount?: number
-}
-
-withDefaults(defineProps<Props>(), { cartCount: 0 })
+const cart = useCartStore()
 
 const tabs: Array<{ to: string; label: string; icon: IconName; exact?: boolean }> = [
   { to: '/', label: 'Anasayfa', icon: 'home', exact: true },
@@ -31,11 +26,11 @@ const tabs: Array<{ to: string; label: string; icon: IconName; exact?: boolean }
       <span class="mobile-tab-bar__icon">
         <AppIcon :name="tab.icon" :size="22" />
         <AppBadge
-          v-if="tab.to === '/sepet' && cartCount"
+          v-if="tab.to === '/sepet' && cart.count"
           class="mobile-tab-bar__badge"
           size="sm"
-          :count="cartCount"
-          :label="`Sepette ${cartCount} ürün`"
+          :count="cart.count"
+          :label="`Sepette ${cart.count} ürün`"
         />
       </span>
       {{ tab.label }}

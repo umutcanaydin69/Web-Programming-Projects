@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Hesabım alanı: sitenin header/footer'ı + solda hesap menüsü, sağda içerik.
-// Kullanıcı bilgisi ve çıkış Adım 12'de auth store'a bağlanacak.
+// Kullanıcı adı ve çıkış AccountSidebar içinde auth store'dan okunur.
 </script>
 
 <template>

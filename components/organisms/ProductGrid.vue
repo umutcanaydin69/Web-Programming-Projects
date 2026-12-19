@@ -9,21 +9,16 @@ interface Props {
   products: Product[]
   loading?: boolean
   skeletonCount?: number
-  favoriteIds?: string[]
   /** İlk satırdaki görseller hemen yüklensin */
   eagerCount?: number
 }
 
-const props = withDefaults(defineProps<Props>(), {
+withDefaults(defineProps<Props>(), {
   loading: false,
   skeletonCount: 8,
-  favoriteIds: () => [],
   eagerCount: 4,
 })
 
-defineEmits<{ 'add-to-cart': [product: Product]; 'toggle-favorite': [product: Product] }>()
-
-const favorites = computed(() => new Set(props.favoriteIds))
 </script>
 
 <template>
@@ -39,10 +34,7 @@ const favorites = computed(() => new Set(props.favoriteIds))
       <li v-for="(p, index) in products" :key="p.id">
         <ProductCard
           :product="p"
-          :favorite="favorites.has(p.id)"
           :eager="index < eagerCount"
-          @add-to-cart="$emit('add-to-cart', $event)"
-          @toggle-favorite="$emit('toggle-favorite', $event)"
         />
       </li>
     </ul>

@@ -1,23 +1,10 @@
 <script setup lang="ts">
-import type { CartItem } from '~/types'
-
 /**
  * Sağdan açılan mini sepet. Header'daki sepet düğmesi ve "Sepete ekle" sonrası açılır (ui store).
- * Adım 13'te ürünler cart store'dan okunacak; şimdilik prop ile alır, değişiklikleri olay olarak yayar.
+ * Ürünler ve toplamlar cart store'dan okunur; miktar/silme useCart üzerinden yapılır.
  */
-interface Props {
-  items?: CartItem[]
-}
-
-const props = withDefaults(defineProps<Props>(), { items: () => [] })
-
-const emit = defineEmits<{ 'update-quantity': [productId: string, quantity: number]; remove: [productId: string] }>()
-
 const ui = useUiStore()
-
-const itemCount = computed(() => props.items.reduce((sum, i) => sum + i.quantity, 0))
-const subtotal = computed(() => props.items.reduce((sum, i) => sum + i.price * i.quantity, 0))
-const savings = computed(() => props.items.reduce((sum, i) => sum + Math.max(i.listPrice - i.price, 0) * i.quantity, 0))
+const { cart, updateQuantity, removeFromCart } = useCart()
 </script>
 
 <template>
@@ -25,41 +12,41 @@ const savings = computed(() => props.items.reduce((sum, i) => sum + Math.max(i.l
     <template #title>
       <span class="mini-cart__title">
         <AppIcon name="cart" :size="28" />
-        Sepetim <span v-if="itemCount" class="mini-cart__count">({{ itemCount }} ürün)</span>
+        Sepetim <span v-if="cart.count" class="mini-cart__count">({{ cart.count }} ürün)</span>
       </span>
     </template>
 
     <EmptyState
-      v-if="!items.length"
+      v-if="cart.isEmpty"
       icon="cart"
       title="Sepetiniz boş"
       description="Beğendiğiniz kitapları sepete ekleyerek alışverişe başlayabilirsiniz."
     />
     <ul v-else class="mini-cart__list">
-      <li v-for="item in items" :key="`${item.productId}-${item.variantId ?? ''}`">
+      <li v-for="item in cart.items" :key="`${item.productId}-${item.variantId ?? ''}`">
         <CartLineItem
           :item="item"
           compact
-          @update:quantity="(q) => emit('update-quantity', item.productId, q)"
-          @remove="emit('remove', item.productId)"
+          @update:quantity="(q) => updateQuantity(item.productId, item.variantId, q)"
+          @remove="removeFromCart(item.productId, item.variantId)"
         />
       </li>
     </ul>
 
     <template #footer>
-      <dl v-if="items.length" class="mini-cart__totals">
-        <div v-if="savings > 0" class="mini-cart__row mini-cart__row--saving">
+      <dl v-if="!cart.isEmpty" class="mini-cart__totals">
+        <div v-if="cart.savings > 0" class="mini-cart__row mini-cart__row--saving">
           <dt>Kazancınız</dt>
-          <dd><AppPrice :value="savings" variant="success" size="sm" /></dd>
+          <dd><AppPrice :value="cart.savings" variant="success" size="sm" /></dd>
         </div>
         <div class="mini-cart__row">
           <dt>Ara toplam</dt>
-          <dd><AppPrice :value="subtotal" size="lg" /></dd>
+          <dd><AppPrice :value="cart.subtotal" size="lg" /></dd>
         </div>
       </dl>
       <div class="mini-cart__actions">
         <AppButton to="/sepet" block uppercase size="lg" @click="ui.closeOverlays()">Sepete Git</AppButton>
-        <AppButton v-if="items.length" variant="ghost" block @click="ui.closeOverlays()">Alışverişe Devam Et</AppButton>
+        <AppButton v-if="!cart.isEmpty" variant="ghost" block @click="ui.closeOverlays()">Alışverişe Devam Et</AppButton>
       </div>
     </template>
   </SideDrawer>

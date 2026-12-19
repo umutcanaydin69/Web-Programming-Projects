@@ -4,18 +4,19 @@ import type { Product } from '~/types'
 /**
  * Ürün kartı: kapak · yıldızlar · ad · yayınevi · yazar · eski fiyat + indirim · kırmızı fiyat düğmesi.
  * Fiyat düğmesi aynı zamanda "Sepete ekle" düğmesidir (üzerine gelince yazı değişir).
- * Adım 13'te sepete/favoriye ekleme store'a bağlanacak; şimdilik olay yayar.
+ * Sepete/favoriye ekleme useCart ve useFavorites üzerinden store'a yazılır (bildirim + mini sepet dahil).
  */
 interface Props {
   product: Product
-  favorite?: boolean
   /** Ekranın üstündeki kartlarda görsel hemen yüklensin (LCP) */
   eager?: boolean
 }
 
-const props = withDefaults(defineProps<Props>(), { favorite: false, eager: false })
+const props = withDefaults(defineProps<Props>(), { eager: false })
 
-const emit = defineEmits<{ 'add-to-cart': [product: Product]; 'toggle-favorite': [product: Product] }>()
+const { addToCart } = useCart()
+const { isFavorite, toggleFavorite } = useFavorites()
+const favorite = computed(() => isFavorite(props.product.id))
 
 const to = computed(() => `/urun/${props.product.slug}`)
 const inStock = computed(() => props.product.stock > 0)
@@ -33,7 +34,7 @@ const buyLabel = computed(() =>
       :class="{ 'product-card__fav--active': favorite }"
       :aria-pressed="favorite"
       :aria-label="favorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
-      @click="emit('toggle-favorite', product)"
+      @click="toggleFavorite(product)"
     >
       <AppIcon name="heart" :size="18" :filled="favorite" />
     </button>
@@ -58,7 +59,7 @@ const buyLabel = computed(() =>
       class="product-card__buy"
       :disabled="!inStock"
       :aria-label="buyLabel"
-      @click="emit('add-to-cart', product)"
+      @click="addToCart(product)"
     >
       <ProductPrice :price="product.price" :list-price="product.listPrice" :discount-rate="product.discountRate" />
       <span class="product-card__buy-hover" aria-hidden="true">
