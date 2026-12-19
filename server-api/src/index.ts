@@ -1,0 +1,22 @@
+import express from 'express'
+import cors from 'cors'
+import { healthRouter } from './routes/health.js'
+import { notFoundHandler, errorHandler } from './middleware/errors.js'
+
+const PORT = Number(process.env.API_PORT ?? 3001)
+const CORS_ORIGIN = process.env.API_CORS_ORIGIN ?? 'http://localhost:3000'
+
+const app = express()
+
+app.use(cors({ origin: CORS_ORIGIN }))
+app.use(express.json())
+
+// Uçlar: Adım 3'te ürün, kategori, yayınevi, yazar, kampanya, banner ve arama uçları eklenecek
+app.use('/api/health', healthRouter)
+
+app.use(notFoundHandler)
+app.use(errorHandler)
+
+app.listen(PORT, () => {
+  console.log(`[api] http://localhost:${PORT}/api çalışıyor`)
+})
