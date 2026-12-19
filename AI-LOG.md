@@ -33,3 +33,21 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Değerlendirme:** Ana renk `#e30613`, font Poppins, kart radius 30px gibi değerler doğrudan ölçüldü. İnceleme sayfa envanterine 5 yeni sayfa ekletti (çok satanlar, yayınevleri, yazarlar, kategoriler, mağazalarımız).
 - **Yakalanan hata:** Ajan ilk denemede tokens dosyasını `vite.additionalData` ile her bileşene enjekte etti; bu, `:root` CSS bloğunun **her bileşende tekrar basılmasına** yol açacaktı. Ajan fark edip mixin'leri çıktı üretmeyen ayrı `_mixins.scss` dosyasına taşıdı.
 - **Not:** Sitenin ölçülen font boyutları (ör. 8,9px kart başlığı) tarayıcı ölçeklemesinden etkilenmişti; okunabilir değerlere (13px taban) yuvarlandı.
+
+## #4: Ortak tipler, örnek veri ve Express API (Adım 3)
+- **Tarih:** 19.12.2026
+- **Amaç:** Front-end ile API'nin paylaştığı tipler, ≥100 ürünlük veri ve filtre/sıralama/sayfalamalı uçlar
+- **İstem (özet):** "Adım 3'e başla"
+- **Çıktı:**
+  - `types/` (api, catalog, commerce): 30'a yakın tip/arayüz; `ApiResponse<T>`, `PaginatedResponse<T>`, `ProductListResponse` (facet'li)
+  - `server-api/scripts/generate-data.ts`: sabit tohumlu üreteç → 122 ürün, 38 kategori, 10 yayınevi, 24 yazar, 260 yorum, 6 kampanya, 5 banner + 332 SVG yer tutucu görsel. Tüm adlar kurmaca.
+  - 18 uç (`/products`, `/campaigns/:slug/products` ve `/search` filtre + sıralama + sayfalamalı), `npm run api:test` ile 34 kontrol.
+- **Değerlendirme / kararlar:**
+  - Veri elle yazılmak yerine **üreteçle** oluşturuldu: tekrar üretilebilir, ürün puanı ve yorum sayısı yorumlardan hesaplandığı için tutarlı.
+  - Görseller harici servis yerine yerel SVG: internet olmadan da çalışır, telif riski yok.
+  - Facet'ler (yayınevi/yazar/fiyat aralığı sayıları) daraltma filtrelerinden **önceki** kümeden hesaplanıyor; böylece bir yayınevi seçilince diğer seçenekler kaybolmuyor.
+  - Arama Türkçe karakter duyarsız ("cocuk" → "Çocuk").
+- **Yakalanan sorunlar:**
+  - Tipler hem Express (NodeNext, uzantı zorunlu) hem Nuxt (bundler) çözümlemesinde derlensin diye `export type * from './api.js'` biçimi seçildi.
+  - PowerShell `Set-Content -Encoding utf8` tsconfig dosyasına BOM ekledi; temizlendi. Git'in CRLF uyarıları için `.gitattributes` (LF) eklendi.
+  - Kampanya uçlarında ürün id listesi yerine `productCount` dönen `CampaignSummary` tipi ayrıldı (gereksiz veri taşınmasın diye).
