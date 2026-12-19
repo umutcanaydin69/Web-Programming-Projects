@@ -37,6 +37,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: process.env.NUXT_PUBLIC_API_BASE ?? 'http://localhost:3001/api',
+      // Open Graph görseli ve JSON-LD'deki mutlak adresler için
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
       firebase: {
         apiKey: '',
         authDomain: '',
