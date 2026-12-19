@@ -13,7 +13,8 @@
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck && tsc -p server-api",
     "postinstall": "nuxt prepare",
-    "data:generate": "tsx server-api/scripts/generate-data.ts"
+    "data:generate": "tsx server-api/scripts/generate-data.ts",
+    "api:test": "tsx server-api/scripts/smoke-test.ts"
   },
   "engines": {
     "node": ">=20.19.0"
