@@ -30,6 +30,8 @@
   &__body {
     display: grid;
     flex: 1;
+    // minmax(0, …): kaydırılan mobil menü sütunu ekrandan geniş yapmasın
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
     padding-top: var(--space-6);
 
