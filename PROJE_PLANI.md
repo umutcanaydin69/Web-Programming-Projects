@@ -108,9 +108,9 @@ Adım 6'da eklenen moleküller: `SideDrawer, CarouselTrack` (toplam 22)
 
 | Tür | Hedef | Plan |
 |---|---|---|
-| Pinia store | 5 | `auth, cart, favorites, catalog, ui, checkout` |
-| Composable | 6 | `useApi, useAuth, useCart, useProducts, useDebounce, useFormValidation, useToast, useFirestore, useBreakpoint` |
-| Middleware | 3 | `auth` (giriş şart), `guest` (girişliyse yönlendir), `cart-not-empty`, `checkout-step` (adım atlama engeli) |
+| Pinia store | 5 | ✅ `auth, cart, favorites, catalog, ui, checkout` (6) |
+| Composable | 6 | ✅ Adım 7 (9): `useApi, useProducts, useDebounce, useSearchSuggestions, useFormValidation, useToast, useBreakpoint, useCart, useFavorites` · Adım 12: `useAuth, useFirestore` |
+| Middleware | 3 | ✅ `auth` (giriş şart), `guest` (girişliyse yönlendir), `cart-not-empty`, `checkout-step` (adım atlama engeli) |
 | Dinamik / iç içe rota | 4 | ürün, kategori, yayınevi, yazar, kampanya, sipariş detay, `/hesabim/*`, `/odeme/*` |
 | TS tip/arayüz | 12 | `Product, ProductVariant, Category, Publisher, Author, Campaign, Banner, CartItem, Cart, Favorite, Address, Order, OrderStatus, Review, User, ApiResponse<T>, PaginatedResponse<T>, ProductFilters` |
 | Form doğrulama | 4 | Giriş, Kayıt, Adres, Ödeme (+ İletişim, Şifre sıfırlama) |

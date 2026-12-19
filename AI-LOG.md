@@ -111,3 +111,20 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Bildirimler header ikonlarının, "yukarı çık" düğmesi sabit sepet çubuğunun üstüne biniyordu → konumlar kaydırıldı.
 - **Yanıltıcı test bulgusu:** Bildirimler ekranda kalıyor gibi göründü. İnceleyince store'dan 4 sn sonra silindikleri, yalnızca çıkış animasyonunun bitmediği görüldü: test paneli arka planda olduğu için `requestAnimationFrame` hiç çalışmıyordu. Kod değiştirilmedi; ders: animasyonlu davranışı test ortamında görsel değil, durum (store) üzerinden doğrulamak.
 - **Doğrulama:** typecheck temiz; mega menü, mini sepet (Esc + odak geri dönüşü), mobil menü (alt kategori açma), filtre uygula/temizle, yorum sıralama, favori/sepete ekle bildirimleri ve 4 layout tarayıcıda denendi; 375px ve 1280px'te yatay taşma yok; hidrasyon uyarısı ve konsol hatası yok. Ürün/yayınevi sayfaları henüz olmadığı için Vue Router "No match" uyarıları beklenen durum (Adım 8–10).
+
+## #8: Store'lar, composable'lar ve middleware (Adım 7)
+- **Tarih:** 19.12.2026
+- **Amaç:** Durum ve mantık katmanını kurmak; Adım 6'da geçici prop alan organizmaları store'lara bağlamak
+- **İstem (özet):** "Push et ve Adım 7'ye geç"
+- **Çıktı:**
+  - 6 store: `ui` (Adım 6), `cart`, `favorites`, `catalog`, `auth`, `checkout`
+  - 9 composable: `useApi`, `useProducts`, `useDebounce`, `useSearchSuggestions`, `useFormValidation`, `useToast`, `useBreakpoint`, `useCart`, `useFavorites` (+ `utils/validators.ts`: e-posta, telefon, posta kodu, Luhn kart kontrolü, SKT, CVC)
+  - 4 middleware: `auth`, `guest`, `cart-not-empty`, `checkout-step`
+  - `/giris`, `/sepet`, `/odeme/*`, `/hesabim` iskelet sayfaları (middleware'i denemek için; içerikleri Adım 12–15'te)
+- **Kararlar:**
+  - Sepet/favori misafirde `localStorage`, ödeme taslağı `sessionStorage`'da. Kart bilgisi hiçbir store'a yazılmaz.
+  - Store yalnızca veriyi tutar; bildirim ve mini sepeti açma kararı `useCart`/`useFavorites`'te. `ProductCard` artık olay yaymıyor, doğrudan bunları kullanıyor.
+  - `auth` store'da `waitUntilReady()`: Adım 12'de Firebase ilk oturum kontrolünü bitirmeden middleware karar vermesin (yenilemede girişli kullanıcı giriş sayfasına atılmasın).
+  - `guest` middleware'deki `redirect` yalnızca site içi yol kabul eder (`//evil.example` gibi açık yönlendirme engellenir).
+- **Yapay zekanın hatası:** Depodan geri yüklemeyi önce `app:mounted` kancasına bağladım; sayfa async (Suspense) olduğu için hidrasyon o anda bitmemişti ve sepet rozeti, favori kalbi için **hidrasyon uyuşmazlığı** çıktı. Tarayıcı konsolunda yakalandı → `app:suspense:resolve` kancasına taşındı, uyarı kayboldu.
+- **Doğrulama:** typecheck temiz. Tarayıcıda: sepete ekleme/adet artırma/toplamlar, yenilemede sepet ve favorinin korunması, header araması. Middleware senaryoları: girişsiz `/odeme/odeme` → `/giris?redirect=…`; girişliyken `/giris` → `/hesabim`; adres yokken `/odeme/odeme` → `/odeme/adres`; adres var kargo yok → `/odeme/kargo`; boş sepet → `/sepet`; çıkışta `/hesabim` → giriş. Hidrasyon uyarısı yok.
