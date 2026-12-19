@@ -1,0 +1,95 @@
+rules_version = '2';
+
+// Firebase Console > Firestore > Rules sekmesine yapıştırılır.
+// Burada izin verilmeyen her şey kapalıdır. Kullanıcı yalnızca kendi verisine erişir; yorumlar herkese açık okunur.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    // Belgedeki userId alanına göre sahiplik
+    function ownsExisting() {
+      return signedIn() && resource.data.userId == request.auth.uid;
+    }
+    function ownsIncoming() {
+      return signedIn() && request.resource.data.userId == request.auth.uid;
+    }
+    function unchanged(field) {
+      return request.resource.data[field] == resource.data[field];
+    }
+    function isText(value, max) {
+      return value is string && value.size() > 0 && value.size() <= max;
+    }
+
+    // --- Kimliği kullanıcının uid'si olan belgeler ---
+    match /users/{uid} {
+      function validProfile() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['uid', 'email', 'displayName', 'phone', 'createdAt'])
+          && d.uid == uid
+          && d.email == request.auth.token.email
+          && d.displayName is string && d.displayName.size() <= 80
+          && d.get('phone', '') is string && d.get('phone', '').size() <= 20
+          && d.createdAt is string;
+      }
+      allow get: if isSelf(uid);
+      allow create: if isSelf(uid) && validProfile();
+      allow update: if isSelf(uid) && validProfile() && unchanged('createdAt');
+    }
+
+    match /carts/{uid} {
+      allow get, delete: if isSelf(uid);
+      allow create, update: if isSelf(uid)
+        && request.resource.data.keys().hasOnly(['items', 'couponCode', 'updatedAt'])
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 100;
+    }
+
+    match /favorites/{uid} {
+      allow get, delete: if isSelf(uid);
+      allow create, update: if isSelf(uid)
+        && request.resource.data.keys().hasOnly(['items', 'updatedAt'])
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 500;
+    }
+
+    // --- userId alanı taşıyan belgeler ---
+    match /addresses/{id} {
+      allow read, delete: if ownsExisting();
+      allow create: if ownsIncoming();
+      allow update: if ownsExisting() && ownsIncoming();
+    }
+
+    match /orders/{id} {
+      allow read: if ownsExisting();
+      allow create: if ownsIncoming()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.items is list
+        && request.resource.data.items.size() > 0
+        && request.resource.data.total is number
+        && request.resource.data.total >= 0;
+      // Sipariş sonradan değiştirilemez; kullanıcı yalnızca hazırlanmamış siparişini iptal edebilir
+      allow update: if ownsExisting()
+        && resource.data.status == 'pending'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'statusHistory']);
+    }
+
+    match /reviews/{id} {
+      function validReview() {
+        let d = request.resource.data;
+        return d.rating is int && d.rating >= 1 && d.rating <= 5
+          && isText(d.productId, 100)
+          && isText(d.userName, 80)
+          && isText(d.comment, 2000);
+      }
+      allow read: if true;
+      allow create: if ownsIncoming() && validReview();
+      allow update: if ownsExisting() && ownsIncoming() && validReview() && unchanged('productId');
+      allow delete: if ownsExisting();
+    }
+  }
+}
