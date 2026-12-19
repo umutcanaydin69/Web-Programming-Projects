@@ -1,0 +1,35 @@
+// Tasarım tokenları: GEÇİCİ değerler. Adım 2'de BKM Kitap ekran görüntülerine göre güncellenecek.
+
+// Responsive kırılımlar (SCSS içinde @media için)
+$bp-tablet: 768px;
+$bp-desktop: 1200px;
+
+:root {
+  // Renkler
+  --color-primary: #f60;
+  --color-primary-dark: #e05a00;
+  --color-text: #333;
+  --color-text-muted: #777;
+  --color-border: #e5e5e5;
+  --color-bg: #fff;
+  --color-bg-soft: #f6f6f6;
+  --color-success: #2e9e4f;
+  --color-danger: #d93025;
+
+  // Tipografi
+  --font-family-base: 'Open Sans', Arial, sans-serif;
+  --font-size-base: 14px;
+
+  // Boşluk ölçeği (4px tabanlı)
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  // Diğer
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --container-max: 1200px;
+}
