@@ -7,6 +7,8 @@ const BASE = process.env.API_BASE ?? 'http://localhost:3001/api'
 interface Check {
   path: string
   status: number
+  /** Verilirse istek bu JSON gövdesiyle POST edilir */
+  post?: unknown
   /** Yanıt gövdesi üzerinde ek doğrulama; hata mesajı döndürürse test başarısız olur */
   verify?: (body: unknown) => string | undefined
 }
@@ -24,6 +26,8 @@ const errorCode = (b: unknown): unknown => (isRecord(b) && isRecord(b.error) ? b
 const isSorted = (nums: number[], dir: 'asc' | 'desc'): boolean =>
   nums.every((n, i) => i === 0 || (dir === 'asc' ? (nums[i - 1] ?? n) <= n : (nums[i - 1] ?? n) >= n))
 const prices = (b: unknown): number[] => arr(b).map((p) => Number(field(p, 'price')))
+
+const contact = { name: 'Deneme Kişi', email: 'deneme@ornek.example', subject: 'siparis', message: 'Siparişim ne zaman kargoya verilir?' }
 
 const checks: Check[] = [
   { path: '/health', status: 200 },
@@ -69,11 +73,16 @@ const checks: Check[] = [
   { path: '/search?q=a', status: 400 },
   { path: '/search?q=roman&sort=newest', status: 200 },
   { path: '/search/suggestions?q=coc', status: 200 },
+  { path: '/contact', post: contact, status: 201, verify: (b) => (/^KK-\d{6}$/.test(String(field(dataOf(b), 'ticketNo'))) ? undefined : 'talep numarası hatalı') },
+  { path: '/contact', post: { ...contact, email: 'hatali' }, status: 400, verify: (b) => (errorCode(b) === 'BAD_REQUEST' ? undefined : 'hata gövdesi hatalı') },
+  { path: '/contact', post: { ...contact, message: 'kısa' }, status: 400 },
   { path: '/olmayan-uc', status: 404 },
 ]
 
-async function getJson(path: string): Promise<{ status: number; body: unknown }> {
-  const res = await fetch(BASE + path)
+async function getJson(path: string, post?: unknown): Promise<{ status: number; body: unknown }> {
+  const init: RequestInit | undefined =
+    post === undefined ? undefined : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(post) }
+  const res = await fetch(BASE + path, init)
   return { status: res.status, body: (await res.json()) as unknown }
 }
 
@@ -96,10 +105,10 @@ checks.push(
 )
 
 for (const c of checks) {
-  const { status, body } = await getJson(c.path)
+  const { status, body } = await getJson(c.path, c.post)
   const problem = status !== c.status ? `durum ${status}, beklenen ${c.status}` : c.verify?.(body)
   if (problem) failed++
-  console.log(`${problem ? 'HATA' : 'OK  '} ${c.path}${problem ? ` → ${problem}` : ''}`)
+  console.log(`${problem ? 'HATA' : 'OK  '} ${c.post ? 'POST ' : ''}${c.path}${problem ? ` → ${problem}` : ''}`)
 }
 console.log(`\n${checks.length - failed}/${checks.length} kontrol geçti`)
 process.exit(failed ? 1 : 0)

@@ -3,4 +3,5 @@
 export type * from './api.js'
 export type * from './catalog.js'
 export type * from './commerce.js'
+export type * from './content.js'
 export type * from './ui.js'

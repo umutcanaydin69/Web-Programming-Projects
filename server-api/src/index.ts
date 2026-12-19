@@ -6,6 +6,7 @@ import { categoriesRouter } from './routes/categories.js'
 import { authorsRouter, publishersRouter } from './routes/directory.js'
 import { campaignsRouter } from './routes/campaigns.js'
 import { searchRouter } from './routes/search.js'
+import { contactRouter } from './routes/contact.js'
 import { bannersRouter, homeRouter } from './routes/home.js'
 import { notFoundHandler, errorHandler } from './middleware/errors.js'
 
@@ -26,6 +27,7 @@ app.use('/api/publishers', publishersRouter)
 app.use('/api/authors', authorsRouter)
 app.use('/api/campaigns', campaignsRouter)
 app.use('/api/search', searchRouter)
+app.use('/api/contact', contactRouter)
 
 app.use(notFoundHandler)
 app.use(errorHandler)
