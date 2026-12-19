@@ -6,6 +6,7 @@
   "description": "BKM Kitap e-ticaret sitesinin eğitim amaçlı ön yüz klonu (Nuxt 3 + Express + Firebase)",
   "scripts": {
     "dev": "nuxt dev",
+    "dev:emulator": "nuxt dev --dotenv emulator.env",
     "api": "tsx watch server-api/src/index.ts",
     "api:start": "tsx server-api/src/index.ts",
     "build": "nuxt build",
@@ -24,6 +25,7 @@
     "@pinia/nuxt": "^0.11.3",
     "cors": "^2.8.6",
     "express": "^5.3.0",
+    "firebase": "^13.5.1",
     "nuxt": "^3.21.11",
     "pinia": "^3.0.4",
     "vue": "^3.5.48",

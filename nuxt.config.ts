@@ -22,6 +22,8 @@ export default defineNuxtConfig({
 
   // SCSS mixin'leri (tablet/desktop) her bileşende kullanılabilsin
   vite: {
+    // Dinamik import edildikleri için baştan hazırlanır; yoksa ilk girişte geliştirme sayfası yenilenir
+    optimizeDeps: { include: ['firebase/app', 'firebase/auth', 'firebase/firestore'] },
     css: {
       preprocessorOptions: {
         scss: { additionalData: '@use "~/assets/css/mixins" as *;\n' },
@@ -46,6 +48,8 @@ export default defineNuxtConfig({
         storageBucket: '',
         messagingSenderId: '',
         appId: '',
+        // Yalnızca geliştirmede: yerel emülatör adresi (npm run dev:emulator)
+        emulatorHost: '',
       },
     },
   },
