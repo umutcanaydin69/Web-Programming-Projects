@@ -98,7 +98,7 @@ Mini sepet çekmecesi · Mobil menü · Mobil filtre paneli · Adres ekle/düzen
 
 ### Organisms (hedef 8, plan 23)
 ✅ Adım 6 (19): `AppHeader, MegaMenu, MobileMenu, MobileTabBar, AppFooter, ScrollToTopButton, ToastContainer, MiniCartDrawer, HeroCarousel, ProductCard, ProductGrid, ProductCarousel, PublisherLogoSlider, AdvantagesStrip, FilterSidebar, ProductGallery, ReviewList, StickyAddToCartBar, AccountSidebar`
-✅ Adım 8 (+3): `HomeShowcaseTabs, CampaignCarousel, CategoryShowcase` · molekül `CampaignCard` · Adım 9 (+1): `ProductListing`
+✅ Adım 8 (+3): `HomeShowcaseTabs, CampaignCarousel, CategoryShowcase` · molekül `CampaignCard` · Adım 9 (+1): `ProductListing` · Adım 10 (+3): `ProductBuyBox, ProductReviews, DirectoryBrowser` · molekül `EntityHeader, DirectoryTile`
 Kullanıldıkları adımda: `CheckoutSummary` (14), `LoginModal, QuickViewModal, AddressFormModal` (16)
 
 Adım 6'da eklenen moleküller: `SideDrawer, CarouselTrack` (toplam 22)
@@ -203,7 +203,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 | **7** | Store'lar (catalog, ui) + composable'lar (useApi, useProducts, useDebounce, useToast) | | |
 | **8** | Ana sayfa (SSR) | ✅ | Karşılaştır |
 | **9** | Kategori + arama + filtre paneli (SSR) | ✅ | |
-| **10** | Ürün detay, yayınevi, yazar, kampanya (SSR) + SEO meta | | |
+| **10** | Ürün detay, yayınevi, yazar, kampanya (SSR) + SEO meta | ✅ | |
 | **11** | Statik sayfalar (SSG) + 404 + error.vue | | |
 | **12** | Firebase kurulumu + auth store + giriş/kayıt/şifre sıfırlama + middleware | Giriş çalışıyor | Firebase projesini oluştur, `.env` doldur |
 | **13** | Sepet + mini sepet + favoriler (Firestore senkronu) | | |

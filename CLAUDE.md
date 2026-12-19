@@ -29,9 +29,9 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - Gizli anahtar yok: Firebase değerlerini kullanıcı `.env`'e yazar.
 
 ## Durum (19.12.2026)
-Adım 1–9 tamam, 75 commit (Adım 9 henüz push edilmedi). 18 atom, 23 molekül, 23 organizma, 4 layout, 6 store, 10 composable, 4 middleware, 18 API ucu.
-Ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler` SSR hazır. Listeleme durumu (filtre/sıralama/sayfa) URL sorgusunda: `useListingQuery` + `ProductListing`. `/giris`, `/sepet`, `/odeme/*`, `/hesabim` yalnızca iskelet.
+Adım 1–10 tamam, 84 commit (Adım 10 henüz push edilmedi). 18 atom, 25 molekül, 26 organizma, 4 layout, 6 store, 10 composable, 4 middleware, 20 API ucu.
+SSR hazır: ana sayfa, `/kategori/:slug`, `/arama`, `/cok-satanlar`, `/kategoriler`, `/urun/:slug` (JSON-LD), `/yayinevi/:slug`, `/yazar/:slug`, `/yayinevleri`, `/yazarlar`, `/kampanyalar`, `/kampanyalar/:slug`. Listeleme: `useListingQuery` + `ProductListing` (`path` ile `/publishers|authors|campaigns/:slug/products`). `/giris`, `/sepet`, `/odeme/*`, `/hesabim` yalnızca iskelet.
 
 ## Sıradaki adım
-**Adım 10: Ürün detay, yayınevi, yazar, kampanya (SSR) + SEO meta**: `pages/urun/[slug].vue` (ProductGallery, fiyat/indirim, sepete ekle, StickyAddToCartBar, SpecTable, ReviewList, benzer ürünler, son bakılanlar), `pages/yayinevi/[slug].vue` ve `pages/yazar/[slug].vue` (`ProductListing` + `context`), `pages/kampanyalar/index.vue` ve `[slug].vue`, `/yayinevleri`, `/yazarlar`; JSON-LD (Product) ve `useSeoMeta`.
-Sonra: 11 SSG sayfaları + 404 · 12 Firebase · 13 sepet/favoriler · 14 ödeme · 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.
+**Adım 11: Statik sayfalar (SSG) + 404 + error.vue**: `routeRules`'ta `prerender` olan 7 sayfa (`/hakkimizda`, `/yardim` SSS, `/iletisim` doğrulamalı form, `/gizlilik-politikasi`, `/iade-degisim`, `/kullanim-kosullari`, `/magazalarimiz`), `pages/[...slug].vue` 404 (TASARIM_NOTLARI: solda başlık + "ANA SAYFAYA DÖN", sağda kırmızı 404 + SVG) ve kök `error.vue` (detay sayfalarındaki `createError` 404'leri de buraya düşer).
+Sonra: 12 Firebase · 13 sepet/favoriler · 14 ödeme · 15 hesabım · 16 modallar · 17 build/generate · 18 bonus · 19 README/rapor · 20 video.

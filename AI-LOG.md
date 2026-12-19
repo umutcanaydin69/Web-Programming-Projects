@@ -163,3 +163,24 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Yapay zekanın hatası:** `vue-router`'ın `LocationQuery[string]` tipini parametre tipi olarak kullandım; `noUncheckedIndexedAccess` açık olduğu için `undefined` içeren değerler kabul edilmedi ve `navigateTo`'nun dönüş tipi `Promise` varsayıldı → typecheck yakaladı; açık `QueryValue` tipi ve `async/await` ile düzeltildi.
 - **Doğrulama:** typecheck temiz. SSR: `/kategori/yok-boyle` 404 dönüyor, arama HTML'inde sonuçlar ve `noindex` var. Tarayıcıda (1280px): sayfa 2'ye geçiş, yayınevi filtresi (28 → 7 ürün, sayfa sıfırlanıyor), fiyata göre sıralama, geri tuşuyla önceki duruma dönüş, aramada kategori daraltma (11 → 5). 375px'te filtre çekmecesi açılıp uygulanıyor, kapanınca sayfa kilidi kalkıyor, yatay taşma yok. Hidrasyon uyarısı ve konsol hatası yok.
 
+## #11: Ürün detay, yayınevi, yazar ve kampanya sayfaları (Adım 10)
+- **Tarih:** 19.12.2026
+- **Amaç:** Katalogdaki tüm detay sayfalarını SSR ve SEO meta ile tamamlamak
+- **İstem (özet):** "Push et, devam"
+- **Çıktı:**
+  - `/urun/:slug`: galeri, `ProductBuyBox` (yayınevi/yazar bağlantıları, puan, fiyat + indirim kutusu, cilt/renk varyantı, adet, sepete ekle, favori), özellik tablosu, açıklama, `ProductReviews` (ilk 5 yorum SSR, sıralama, "daha fazla"), benzer ürünler (yalnızca tarayıcıda, `lazy`), aşağı kaydırınca `StickyAddToCartBar` (IntersectionObserver). Breadcrumb kategori ağacından. `useSeoMeta` + Open Graph görseli + **Product JSON-LD** (fiyat, stok, puan, ISBN).
+  - `/yayinevi/:slug`, `/yazar/:slug`: `EntityHeader` + `ProductListing`; `/yayinevleri`, `/yazarlar`: `DirectoryBrowser` (baş harf süzgeci `?harf=`).
+  - `/kampanyalar` (aktif / sona eren sekmeleri), `/kampanyalar/:slug` (sona erdiyse uyarı + ürünler).
+  - API: `GET /api/publishers/:slug/products`, `GET /api/authors/:slug/products` (+ smoke test; 38/38).
+- **Kararlar:**
+  - Yayınevi sayfası `/api/products?publisher=` ile yapılsaydı filtre panelindeki yazar/fiyat seçenekleri **tüm katalogdan** hesaplanırdı (API'de yayınevi bir daraltma filtresi, bağlam değil). Kampanya ucundaki kalıp izlenerek yeni uçlar eklendi; `FilterSidebar`'a sabit grubu gizleyen `hide` prop'u geldi.
+  - Varyant seçimi `v-model:variant` ile sayfaya çıkıyor; sabit alt çubuk ve sepet satırı seçili varyantın fiyatını kullanıyor (Ciltli +60 TL).
+  - Kampanyanın bitip bitmediği `useState('today')` ile sunucuda bir kez hesaplanıp istemciye aktarılıyor: gece yarısı sınırında bile hidrasyon uyuşmazlığı çıkmaz. `CampaignCard`'daki elle yazılmış ay adları kaldırıldı, zaten UTC ile çalışan `formatDate` kullanılıyor.
+  - JSON-LD içinde `<` karakteri `\u003c` olarak kaçırılıyor (veri içindeki bir kapanış etiketi betiği bitiremesin). Mutlak adresler için `runtimeConfig.public.siteUrl` (`NUXT_PUBLIC_SITE_URL`) eklendi.
+- **Yapay zekanın hataları:**
+  - JSON-LD kaçışını anlatan yorum satırına düz metin olarak kapanış `script` etiketi yazdım; Vue SFC ayrıştırıcısı betiği orada bitmiş saydı ve sayfa 500 verdi. **typecheck bunu yakalamadı**, tarayıcıda görüldü → yorum yeniden yazıldı.
+  - Yorumlar bölümüne ayrı başlık koydum; `ReviewList` zaten "Yorumlar (6)" başlığını sıralama ve "Yorum Yap" ile birlikte gösteriyordu → çift başlık kaldırıldı.
+  - Mobilde kapak görseli tüm ekranı kaplıyordu → en fazla 260px.
+- **Yanıltıcı test bulgusu:** Sabit alt çubuk ilk ölçümde ekranın dışında (top=800) göründü; birkaç saniye sonra doğru yerdeydi (top=724). Sebep, test panelinde giriş animasyonunun geç bitmesi (Adım 6'daki bildirim durumuyla aynı). Kod değiştirilmedi.
+- **Doğrulama:** typecheck ve `api:test` (38/38) temiz. SSR durum kodları: olmayan ürün/yayınevi/yazar/kampanya 404, diğerleri 200; tükenmiş ürün HTML'inde `OutOfStock`, sona eren kampanyada uyarı var. Tarayıcıda: varyant fiyatı (579,90 → 639,90), sepete varyantlı ekleme + mini sepet, sabit çubukta aynı fiyat, yorum "daha fazla" (5 → 6), yayınevi sayfasında "Yayınevi" grubu gizli ve sayaç 9, yazar harf süzgeci, kampanya sekmeleri; 375px'te yatay taşma yok. Hidrasyon uyarısı ve konsol hatası yok.
+
