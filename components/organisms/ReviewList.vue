@@ -3,15 +3,16 @@ import type { Review, ReviewSort, SelectOption } from '~/types'
 
 /**
  * Ürün yorumları bölümü: başlık + sıralama + "Yorum Yap", yorum listesi ve "Daha fazla".
- * Beğen/beğenme oyları oturum içinde (yerel) tutulur; kalıcı yorum yazma Adım 15'te Firestore'a bağlanır.
+ * Beğen/beğenme oyları yalnızca sayfa açıkken tutulur. Yorum formu `form` slotuna gelir.
  */
 interface Props {
   reviews: Review[]
   total: number
   loading?: boolean
+  writeLabel?: string
 }
 
-const props = withDefaults(defineProps<Props>(), { loading: false })
+const props = withDefaults(defineProps<Props>(), { loading: false, writeLabel: 'Yorum Yap' })
 
 const emit = defineEmits<{ write: []; 'load-more': [] }>()
 const sort = defineModel<ReviewSort>('sort', { default: 'newest' })
@@ -49,9 +50,11 @@ const sortId = `review-sort-${useId()}`
       <div class="review-list__tools">
         <label :for="sortId" class="visually-hidden">Yorumları sırala</label>
         <AppSelect :id="sortId" v-model="sortValue" :options="sortOptions" size="sm" />
-        <AppButton size="sm" icon-left="edit" @click="emit('write')">Yorum Yap</AppButton>
+        <AppButton size="sm" icon-left="edit" @click="emit('write')">{{ writeLabel }}</AppButton>
       </div>
     </header>
+
+    <slot name="form" />
 
     <EmptyState
       v-if="!reviews.length && !loading"

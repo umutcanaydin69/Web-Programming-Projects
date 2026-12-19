@@ -50,29 +50,32 @@ const maskedName = computed(() => {
     <h4 class="review-item__title">{{ review.title }}</h4>
     <p class="review-item__comment">{{ review.comment }}</p>
 
-    <footer class="review-item__votes">
-      <span>Bu yorum faydalı mı?</span>
-      <button
-        type="button"
-        class="review-item__vote"
-        :class="{ 'review-item__vote--active': myVote === 'up' }"
-        :aria-pressed="myVote === 'up'"
-        aria-label="Faydalı"
-        @click="$emit('vote', 'up')"
-      >
-        <AppIcon name="thumb-up" :size="16" /> {{ likes }}
-      </button>
-      <button
-        type="button"
-        class="review-item__vote"
-        :class="{ 'review-item__vote--active': myVote === 'down' }"
-        :aria-pressed="myVote === 'down'"
-        aria-label="Faydalı değil"
-        @click="$emit('vote', 'down')"
-      >
-        <AppIcon name="thumb-down" :size="16" /> {{ dislikes }}
-      </button>
-    </footer>
+    <!-- "Yorumlarım" sayfası oylama yerine düzenle/sil düğmelerini koyar -->
+    <slot name="footer">
+      <footer class="review-item__votes">
+        <span>Bu yorum faydalı mı?</span>
+        <button
+          type="button"
+          class="review-item__vote"
+          :class="{ 'review-item__vote--active': myVote === 'up' }"
+          :aria-pressed="myVote === 'up'"
+          aria-label="Faydalı"
+          @click="$emit('vote', 'up')"
+        >
+          <AppIcon name="thumb-up" :size="16" /> {{ likes }}
+        </button>
+        <button
+          type="button"
+          class="review-item__vote"
+          :class="{ 'review-item__vote--active': myVote === 'down' }"
+          :aria-pressed="myVote === 'down'"
+          aria-label="Faydalı değil"
+          @click="$emit('vote', 'down')"
+        >
+          <AppIcon name="thumb-down" :size="16" /> {{ dislikes }}
+        </button>
+      </footer>
+    </slot>
   </article>
 </template>
 
@@ -121,6 +124,15 @@ const maskedName = computed(() => {
 
   &__title {
     font-size: var(--font-size-md);
+  }
+
+  &__title,
+  &__comment {
+    overflow-wrap: anywhere;
+  }
+
+  &__comment {
+    white-space: pre-line; // kullanıcının satır sonları korunur
   }
 
   &__votes {

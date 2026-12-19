@@ -86,10 +86,7 @@ onMounted(() => {
 })
 onBeforeUnmount(() => observer?.disconnect())
 
-const ui = useUiStore()
-function writeReview(): void {
-  ui.showToast({ type: 'info', message: 'Yorum yazma, hesap özellikleriyle birlikte eklenecek.' })
-}
+const reviewSection = ref<{ write: () => Promise<void> } | null>(null)
 
 // --- SEO: başlık, açıklama, Open Graph ve Product yapılandırılmış verisi (JSON-LD) ---
 const description = computed(() => product.value?.description.slice(0, 160) ?? '')
@@ -144,7 +141,7 @@ useHead({
     <div class="product-page__top">
       <ProductGallery :images="product.images" :title="product.title" class="product-page__gallery" />
       <div ref="buyArea">
-        <ProductBuyBox ref="buyBox" v-model:variant="variant" :product="product" @write-review="writeReview" />
+        <ProductBuyBox ref="buyBox" v-model:variant="variant" :product="product" @write-review="reviewSection?.write()" />
       </div>
     </div>
 
@@ -155,7 +152,7 @@ useHead({
       <p>{{ product.description }}</p>
     </section>
 
-    <ProductReviews :slug="product.slug" :rating="product.rating" :review-count="product.reviewCount" @write="writeReview" />
+    <ProductReviews ref="reviewSection" :product="product" />
 
     <section v-if="similar?.data.length" class="product-page__similar">
       <AppHeading :level="2" variant="section">Benzer Ürünler</AppHeading>
