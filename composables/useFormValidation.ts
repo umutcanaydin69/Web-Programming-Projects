@@ -77,10 +77,12 @@ export function useFormValidation<T extends FormValues>(initial: T, schema: Form
   function handleSubmit(onValid: (values: T) => Promise<void> | void) {
     return async (event?: Event): Promise<void> => {
       event?.preventDefault()
+      // Alan yalnızca bu formda aranır: modaldaki ve sayfadaki formda aynı adlı alanlar olabilir
+      const form = event?.currentTarget instanceof HTMLElement ? event.currentTarget : null
       submitAttempted.value = true
       if (!validate()) {
         const first = keys.find((key) => errors.value[key])
-        if (first && import.meta.client) document.querySelector<HTMLElement>(`[name="${String(first)}"]`)?.focus()
+        if (first && import.meta.client) (form ?? document).querySelector<HTMLElement>(`[name="${String(first)}"]`)?.focus()
         return
       }
       submitting.value = true

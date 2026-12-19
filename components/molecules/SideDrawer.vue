@@ -1,8 +1,7 @@
 <script setup lang="ts">
 /**
  * Yandan açılan çekmece (mini sepet, mobil menü, mobil filtre paneli).
- * Erişilebilirlik: role="dialog", Esc ile kapanır, Tab odağı panelin içinde döner,
- * kapanınca odak açan düğmeye geri verilir. Açıkken sayfa kaydırması kilitlenir.
+ * Odak, Esc ve kaydırma kilidi `useDialog`'dadır (modallarla ortak).
  */
 interface Props {
   title: string
@@ -23,56 +22,13 @@ const open = defineModel<boolean>('open', { default: false })
 
 const titleId = `drawer-title-${useId()}`
 const panel = ref<HTMLElement | null>(null)
-let lastFocused: HTMLElement | null = null
-
-const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
-
-function close(): void {
-  open.value = false
-}
-
-function onKeydown(event: KeyboardEvent): void {
-  if (event.key === 'Escape') {
-    event.stopPropagation()
-    close()
-    return
-  }
-  if (event.key !== 'Tab' || !panel.value) return
-  const items = [...panel.value.querySelectorAll<HTMLElement>(FOCUSABLE)]
-  const first = items[0]
-  const last = items[items.length - 1]
-  if (!first || !last) return
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault()
-    last.focus()
-  } else if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault()
-    first.focus()
-  }
-}
-
-watch(open, async (isOpen) => {
-  if (!import.meta.client) return
-  document.body.style.overflow = isOpen ? 'hidden' : ''
-  if (isOpen) {
-    lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null
-    await nextTick()
-    panel.value?.focus()
-  } else {
-    lastFocused?.focus()
-    lastFocused = null
-  }
-})
-
-onBeforeUnmount(() => {
-  if (import.meta.client) document.body.style.overflow = ''
-})
+const { close } = useDialog(open, panel)
 </script>
 
 <template>
   <Teleport to="#teleports">
     <Transition name="side-drawer">
-      <div v-if="open" class="side-drawer" :class="`side-drawer--${props.side}`" @keydown="onKeydown">
+      <div v-if="open" class="side-drawer" :class="`side-drawer--${props.side}`">
         <div class="side-drawer__overlay" aria-hidden="true" @click="close" />
         <aside
           ref="panel"
