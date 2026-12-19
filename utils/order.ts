@@ -1,4 +1,15 @@
-import type { PaymentMethod } from '~/types'
+import type { ColorVariant, Order, OrderStatus, PaymentMethod } from '~/types'
+
+export const ORDER_STATUSES: Record<OrderStatus, { label: string; variant: ColorVariant }> = {
+  pending: { label: 'Sipariş alındı', variant: 'dark' },
+  preparing: { label: 'Hazırlanıyor', variant: 'warning' },
+  shipped: { label: 'Kargoda', variant: 'warning' },
+  delivered: { label: 'Teslim edildi', variant: 'success' },
+  cancelled: { label: 'İptal edildi', variant: 'neutral' },
+}
+
+/** Güvenlik kurallarındaki koşulla aynı: yalnızca hazırlanmamış sipariş */
+export const isCancellable = (order: Order): boolean => order.status === 'pending'
 
 export const PAYMENT_METHODS: PaymentMethod[] = [
   { id: 'card', label: 'Kredi / Banka Kartı', description: 'Tek çekim (simülasyon, gerçek ödeme alınmaz)' },

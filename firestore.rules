@@ -81,9 +81,17 @@ service cloud.firestore {
     match /reviews/{id} {
       function validReview() {
         let d = request.resource.data;
-        return d.rating is int && d.rating >= 1 && d.rating <= 5
+        return d.keys().hasOnly(['id', 'productId', 'productSlug', 'productTitle', 'userId', 'userName', 'rating', 'title', 'comment', 'createdAt'])
+          // Belge kimliği sabit: bir kullanıcı bir ürüne tek yorum yazabilir
+          && id == request.auth.uid + '_' + d.productId
+          && d.id == id
+          && d.rating is int && d.rating >= 1 && d.rating <= 5
           && isText(d.productId, 100)
+          && isText(d.productSlug, 200)
+          && isText(d.productTitle, 300)
           && isText(d.userName, 80)
+          && isText(d.title, 100)
+          && d.createdAt is string && d.createdAt.size() <= 30
           && isText(d.comment, 2000);
       }
       allow read: if true;

@@ -4,7 +4,8 @@ export type CollectionName = 'users' | 'carts' | 'favorites' | 'addresses' | 'or
 export interface DocumentWrite {
   name: CollectionName
   id: string
-  data: object
+  /** null: belge silinir */
+  data: object | null
 }
 
 /**
@@ -25,11 +26,16 @@ export function useFirestore() {
     await sdk.setDoc(sdk.doc(db, name, id), data)
   }
 
-  /** `userId` alanı bu kullanıcı olan belgeler. Bağlantı yoksa boş liste değil hata döner. */
-  async function listOwned<T extends object>(name: CollectionName, uid: string): Promise<T[]> {
+  /** Bir alanı verilen değere eşit olan belgeler. Bağlantı yoksa boş liste değil hata döner. */
+  async function listWhere<T extends object>(name: CollectionName, field: string, value: string): Promise<T[]> {
     const { db, sdk } = await $firebase.firestore()
-    const snapshot = await sdk.getDocsFromServer(sdk.query(sdk.collection(db, name), sdk.where('userId', '==', uid)))
+    const snapshot = await sdk.getDocsFromServer(sdk.query(sdk.collection(db, name), sdk.where(field, '==', value)))
     return snapshot.docs.map((d) => d.data() as T)
+  }
+
+  /** `userId` alanı bu kullanıcı olan belgeler */
+  function listOwned<T extends object>(name: CollectionName, uid: string): Promise<T[]> {
+    return listWhere<T>(name, 'userId', uid)
   }
 
   async function newId(name: CollectionName): Promise<string> {
@@ -38,18 +44,22 @@ export function useFirestore() {
   }
 
   /**
-   * Belgeleri ya hep ya hiç yazar. `setDocument`'ın aksine çevrimdışıyken sıraya almaz, hata verir:
+   * Belgeleri ya hep ya hiç yazar (`data: null` siler). `setDocument`'ın aksine çevrimdışıyken sıraya almaz, hata verir:
    * kullanıcı "sipariş verilemedi" gördükten sonra sipariş arkadan oluşmasın.
    */
   async function writeNow(writes: DocumentWrite[]): Promise<void> {
     const { db, sdk } = await $firebase.firestore()
     await sdk.runTransaction(db, async (transaction) => {
       for (const { name, id, data } of writes) {
+        if (data === null) {
+          transaction.delete(sdk.doc(db, name, id))
+          continue
+        }
         // JSON turu `undefined` alanları atar; Firestore bunları kabul etmez
         transaction.set(sdk.doc(db, name, id), JSON.parse(JSON.stringify(data)) as object)
       }
     })
   }
 
-  return { getDocument, setDocument, listOwned, newId, writeNow }
+  return { getDocument, setDocument, listWhere, listOwned, newId, writeNow }
 }

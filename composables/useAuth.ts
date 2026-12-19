@@ -13,6 +13,12 @@ export interface RegisterInput {
   password: string
 }
 
+export interface ProfileInput {
+  displayName: string
+  /** Boş bırakılabilir */
+  phone: string
+}
+
 /**
  * Oturum işlemleri (Firebase Auth) ve `users` profil belgesi.
  * Oturum durumunun kendisi `auth` store'undadır; hatalar çağırana fırlatılır (getFirebaseErrorMessage ile gösterilir).
@@ -21,7 +27,7 @@ export function useAuth() {
   const { $firebase, $userData } = useNuxtApp()
   const store = useAuthStore()
   const checkout = useCheckoutStore()
-  const { getDocument, setDocument } = useFirestore()
+  const { getDocument, setDocument, writeNow } = useFirestore()
 
   /**
    * Profil belgesi yoksa oluşturur. Oturum bundan bağımsızdır: yazılamazsa giriş bozulmaz,
@@ -67,6 +73,44 @@ export function useAuth() {
     }
   }
 
+  function requireUser(): User {
+    if (!store.user) throw new Error('Oturum kapalı')
+    return store.user
+  }
+
+  /** Telefon yalnızca profil belgesindedir; belge henüz oluşmadıysa oturumdaki bilgiler döner */
+  async function getProfile(): Promise<User> {
+    const user = requireUser()
+    return (await getDocument<User>('users', user.uid)) ?? user
+  }
+
+  /** Ad hem profil belgesine hem Firebase hesabına yazılır (header oturumdaki adı gösterir). */
+  async function updateProfile({ displayName, phone }: ProfileInput): Promise<User> {
+    const { auth, sdk } = await $firebase.auth()
+    if (!auth.currentUser) throw new Error('Oturum kapalı')
+    const current = await getProfile()
+    const profile: User = {
+      uid: current.uid,
+      email: current.email,
+      displayName: displayName.trim(),
+      phone: phone.trim() ? formatPhone(phone) : undefined,
+      createdAt: current.createdAt,
+    }
+    await writeNow([{ name: 'users', id: profile.uid, data: profile }])
+    await sdk.updateProfile(auth.currentUser, { displayName: profile.displayName })
+    store.setUser({ ...requireUser(), displayName: profile.displayName })
+    return profile
+  }
+
+  /** Firebase şifre değişikliğinden önce yeni giriş ister; mevcut şifreyle yeniden doğrulanır. */
+  async function changePassword(currentPassword: string, nextPassword: string): Promise<void> {
+    const { auth, sdk } = await $firebase.auth()
+    const user = auth.currentUser
+    if (!user?.email) throw new Error('Oturum kapalı')
+    await sdk.reauthenticateWithCredential(user, sdk.EmailAuthProvider.credential(user.email, currentPassword))
+    await sdk.updatePassword(user, nextPassword)
+  }
+
   async function logout(): Promise<void> {
     const { auth, sdk } = await $firebase.auth()
     await $userData.flush() // son sepet/favori değişiklikleri oturum kapanmadan yazılsın
@@ -75,5 +119,5 @@ export function useAuth() {
     checkout.reset() // taslaktaki adres sonraki kullanıcıya kalmasın
   }
 
-  return { login, register, resetPassword, logout }
+  return { login, register, resetPassword, getProfile, updateProfile, changePassword, logout }
 }

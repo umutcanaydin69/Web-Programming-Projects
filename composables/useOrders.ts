@@ -5,7 +5,7 @@ export function useOrders() {
   const auth = useAuthStore()
   const cart = useCartStore()
   const checkout = useCheckoutStore()
-  const { getDocument, writeNow } = useFirestore()
+  const { getDocument, listOwned, writeNow } = useFirestore()
 
   /** Sipariş yoksa veya başkasına aitse null: kurallar ikisini de "yetki yok" diye yanıtlar */
   async function getOrder(id: string): Promise<Order | null> {
@@ -51,5 +51,28 @@ export function useOrders() {
     }
   }
 
-  return { getOrder, placeOrder }
+  /** En yeni sipariş başta */
+  async function listOrders(): Promise<Order[]> {
+    if (!auth.user) throw new Error('Oturum kapalı')
+    const orders = await listOwned<Order>('orders', auth.user.uid)
+    return orders.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+  }
+
+  /**
+   * Hazırlanmaya başlamamış siparişi iptal eder. Sayfa açıkken durum değişmiş olabilir:
+   * belge yeniden okunur, son sözü yine de güvenlik kuralları söyler.
+   */
+  async function cancelOrder(id: string): Promise<Order> {
+    const order = await getOrder(id)
+    if (!order || !isCancellable(order)) throw new Error('Sipariş iptal edilemez')
+    const cancelled: Order = {
+      ...order,
+      status: 'cancelled',
+      statusHistory: [...order.statusHistory, { status: 'cancelled', at: new Date().toISOString() }],
+    }
+    await writeNow([{ name: 'orders', id, data: cancelled }])
+    return cancelled
+  }
+
+  return { getOrder, listOrders, placeOrder, cancelOrder }
 }

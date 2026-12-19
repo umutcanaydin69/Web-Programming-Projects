@@ -66,6 +66,11 @@ export const useCheckoutStore = defineStore('checkout', () => {
     address.value = next
   }
 
+  /** Seçili adres hesaptan silindiğinde; kargo seçimi kalır */
+  function clearAddress(): void {
+    address.value = null
+  }
+
   function setShippingMethod(id: ShippingMethodId, storeId: string | null = null): void {
     shippingMethodId.value = id
     pickupStoreId.value = id === 'store-pickup' ? storeId : null
@@ -112,6 +117,7 @@ export const useCheckoutStore = defineStore('checkout', () => {
     furthestStep,
     canEnter,
     setAddress,
+    clearAddress,
     setShippingMethod,
     setPaymentMethod,
     reset,

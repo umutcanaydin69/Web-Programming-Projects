@@ -36,6 +36,13 @@ export function formatDateTime(iso: string): string {
   }).format(new Date(iso))
 }
 
+/** Herkese açık yorumlarda soyadı saklanmaz: "Ayşe Nur Kaya" → "Ayşe Nur K." */
+export function publicName(fullName: string): string {
+  const parts = fullName.trim().split(/\s+/).filter(Boolean)
+  const last = parts.length > 1 ? parts.pop() : undefined
+  return [...parts, last && `${last.charAt(0).toLocaleUpperCase('tr-TR')}.`].filter(Boolean).join(' ') || 'Kullanıcı'
+}
+
 /** "5321234567" → "0532 123 45 67" */
 export function formatPhone(value: string): string {
   const digits = value.replace(/\D/g, '').replace(/^0?/, '0')
