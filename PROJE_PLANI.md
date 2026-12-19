@@ -117,25 +117,30 @@ Mini sepet çekmecesi · Mobil menü · Mobil filtre paneli · Adres ekle/düzen
 ## 5. Veri katmanı
 
 ### Express API (`server-api/`, port 3001, json-server YOK)
-Veri: `server-api/data/*.json` → **≥100 ürün, ≥10 kategori, ≥8 yayınevi**, yazarlar, kampanyalar, bannerlar (yapay zekayla üretilecek).
+Veri: `server-api/data/*.json` → **122 ürün, 38 kategori (12 ana), 10 yayınevi, 24 yazar, 260 yorum, 6 kampanya, 5 banner** (✅ Adım 3). Tümü kurmaca; `npm run data:generate` ile sabit tohumla yeniden üretilir, SVG yer tutucu görseller `public/images/` altına yazılır.
 
 | # | Uç | Not |
 |---|---|---|
-| 1 | `GET /api/products` | **filtre** (kategori, yayınevi, yazar, fiyat aralığı, stokta), **sıralama**, **sayfalama** |
+| 1 | `GET /api/products` | **filtre** (category, publisher, author, type, minPrice, maxPrice, inStock, q), **sort** (8 seçenek), **page/limit** + `facets` |
 | 2 | `GET /api/products/:slug` | |
 | 3 | `GET /api/products/:slug/similar` | Benzer ürünler |
-| 4 | `GET /api/categories` | Ağaç yapısı (mega menü) |
-| 5 | `GET /api/categories/:slug` | |
-| 6 | `GET /api/publishers` | |
-| 7 | `GET /api/publishers/:slug` | |
-| 8 | `GET /api/authors` | |
-| 9 | `GET /api/authors/:slug` | |
-| 10 | `GET /api/campaigns` | |
-| 11 | `GET /api/campaigns/:slug` | Kampanya ürünleri (**filtre/sıralama/sayfalama**) |
-| 12 | `GET /api/banners` | Ana sayfa slider |
-| 13 | `GET /api/search?q=` | Sayfalamalı arama |
-| 14 | `GET /api/search/suggestions?q=` | Arama önerileri (debounce ile) |
-| 15 | `GET /api/home` | Vitrin bölümleri (çok satanlar, yeni çıkanlar) |
+| 4 | `GET /api/products/:slug/reviews` | Örnek yorumlar, sort + sayfalama |
+| 5 | `GET /api/categories` | Ağaç yapısı (mega menü), `?flat=true` |
+| 6 | `GET /api/categories/:slug` | breadcrumb + alt kategoriler |
+| 7 | `GET /api/publishers` | `?letter`, `?q`, `?sort=name\|popular` |
+| 8 | `GET /api/publishers/:slug` | |
+| 9 | `GET /api/authors` | `?letter`, `?q`, `?sort` |
+| 10 | `GET /api/authors/:slug` | |
+| 11 | `GET /api/campaigns` | `?status=active\|ended\|all` |
+| 12 | `GET /api/campaigns/:slug` | |
+| 13 | `GET /api/campaigns/:slug/products` | Kampanya ürünleri (**filtre/sıralama/sayfalama**) |
+| 14 | `GET /api/banners` | Ana sayfa slider |
+| 15 | `GET /api/search?q=` | Sayfalamalı arama (en az 2 karakter) |
+| 16 | `GET /api/search/suggestions?q=` | Arama önerileri (debounce ile) |
+| 17 | `GET /api/home` | Vitrin bölümleri (çok satanlar, yeni çıkanlar, indirimdekiler) |
+| 18 | `GET /api/health` | Sağlık kontrolü |
+
+Doğrulama: `npm run api:test` (34 kontrol: sıralama, sayfalama, fiyat aralığı, 400/404 hata gövdeleri).
 
 Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, CORS, tipli yanıtlar (tipler `types/` altında, API ile paylaşılır).
 

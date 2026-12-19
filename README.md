@@ -28,6 +28,28 @@ npm run dev   # Nuxt        → http://localhost:3000
 
 Diğer komutlar: `npm run build`, `npm run generate`, `npm run typecheck`
 
+| Komut | Açıklama |
+|---|---|
+| `npm run api:test` | Çalışan API'ye 34 kontrollük duman testi (API açıkken) |
+| `npm run data:generate` | Örnek veriyi ve SVG görselleri sabit tohumla yeniden üretir |
+
+## API (Express, `server-api/`)
+
+Başarılı yanıt `{ data }` (listelerde `{ data, meta }`), hata yanıtı `{ error: { code, message } }` biçimindedir. Tipler `types/` altında front-end ile ortaktır.
+
+| Uç | Sorgu parametreleri |
+|---|---|
+| `GET /api/products` | `category, publisher, author, type, minPrice, maxPrice, inStock, q, sort, page, limit` |
+| `GET /api/products/:slug` · `/similar` · `/reviews` | `/reviews`: `sort=newest\|rating-desc\|rating-asc, page, limit` |
+| `GET /api/categories` · `/:slug` | `flat=true` |
+| `GET /api/publishers` · `/:slug` | `letter, q, sort=name\|popular` |
+| `GET /api/authors` · `/:slug` | `letter, q, sort=name\|popular` |
+| `GET /api/campaigns` · `/:slug` · `/:slug/products` | `status=active\|ended\|all`; ürünlerde `/api/products` ile aynı |
+| `GET /api/search` · `/suggestions` | `q` (en az 2 karakter) |
+| `GET /api/home` · `/api/banners` · `/api/health` | – |
+
+`sort` değerleri: `recommended, bestseller, newest, price-asc, price-desc, discount, rating, name-asc`
+
 ## Klasör yapısı
 ```
 components/atoms | molecules | organisms   Atomic Design bileşenleri
