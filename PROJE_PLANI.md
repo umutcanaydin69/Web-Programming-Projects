@@ -252,7 +252,7 @@ Tutarlı hata gövdesi `{ error: { code, message } }`, 400/404/500 kodları, COR
 - [x] `nuxt build` + `nuxt generate` hatasız, hidrasyon hatası yok
 - [x] TS strict, açık `any` yok
 - [x] Express ≥12 uç, filtre/sıralama/sayfalama
-- [ ] Firebase Auth + ≥4 koleksiyon + güvenlik kuralları
+- [x] Firebase Auth + ≥4 koleksiyon + güvenlik kuralları
 - [ ] Modal/çekmeceler çalışıyor
 - [x] Mobil/tablet/masaüstü kontrol edildi
 - [x] Gizli anahtar repoda yok, `.env.example` var

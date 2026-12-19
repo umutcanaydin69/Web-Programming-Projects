@@ -40,4 +40,4 @@ Buradan çıkan ders, üretilen kodun derlenmesinin yeterli olmadığıdır. Her
 
 ## 5. Sonuç ve sınırlar
 
-Ödevdeki asgari bileşen, sayfa, store, rota ve API sayıları karşılandı; ayrıntılı tablo `README.md`'dedir. Başlıca sınırlar şunlardır: sipariş tutarı tarayıcıda hesaplanır (gerçek bir mağazada sunucu hesaplamalıdır), aynı hesabın iki cihazı arasında canlı eşitleme yoktur, sipariş durumunu ilerletecek yönetim ekranı yapılmamıştır. Üyelik ve sipariş akışı yerel Firebase emülatöründe denenmiş, gerçek Firebase projesinde uçtan uca denenmemiştir.
+Ödevdeki asgari bileşen, sayfa, store, rota ve API sayıları karşılandı; ayrıntılı tablo `README.md`'dedir. Başlıca sınırlar şunlardır: sipariş tutarı tarayıcıda hesaplanır (gerçek bir mağazada sunucu hesaplamalıdır), aynı hesabın iki cihazı arasında canlı eşitleme yoktur, sipariş durumunu ilerletecek yönetim ekranı yapılmamıştır. Üyelik ve sipariş akışı yerel Firebase emülatöründe ayrıntılı, gerçek Firebase projesinde temel akışlarıyla denenmiştir.

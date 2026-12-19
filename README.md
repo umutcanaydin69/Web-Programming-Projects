@@ -180,4 +180,4 @@ Başarılı yanıt `{ data }` (listelerde `{ data, meta }`), hata yanıtı `{ er
 - **Google ve telefonla giriş** yoktur; e-posta/şifre kullanılır. E-posta adresi değiştirilemez.
 - **Firestore SDK'sı** 577 KB'lik tek parçadır ve her sayfada önceden indirilir.
 - **Statik çıktı** (`nuxt generate`) filtre, sayfalama ve arama için çalışan API'ye ihtiyaç duyar.
-- Birim testi yoktur. Üyelik ve sipariş yerel emülatörde denenmiştir, gerçek Firebase projesinde uçtan uca denenmemiştir. Site gerçek telefonda ve ekran okuyucuyla denenmemiştir.
+- Birim testi yoktur. Site gerçek telefonda ve ekran okuyucuyla denenmemiştir.

@@ -347,3 +347,4 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
   - Görseller SVG olduğu ve sosyal ağlar SVG önizlemeyi genelde göstermediği için genel bir `og:image` eklenmedi; ürün sayfasındaki duruyor.
 - **Önceden kalan, düzeltilen sorun:** Terimsiz `/arama` sayfasının açıklaması `"" için …` diye başlıyordu.
 - **Doğrulama:** typecheck ve ayrı kopyada `nuxt build` başarılı. 19 adresin sunucu HTML'inde 6 etiket de var. Emülatörde betik iki kez çalıştırıldı, boş ayarda anlaşılır hata verdi; tarayıcıda test kullanıcısıyla giriş, sipariş listesi ve detayı, adres görüldü. Hidrasyon uyarısı yok. Gerçek Firebase projesinde çalıştırılmadı.
+- **Sonradan (20.12.2026):** Öğrenci betiği gerçek Firebase projesinde çalıştırdı; örnek siparişi, ödeme adımlarıyla yeni sipariş vermeyi ve yorum yazıp düzenlemeyi sitede kendisi denedi, sorun çıkmadı.
