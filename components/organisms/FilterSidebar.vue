@@ -13,9 +13,11 @@ interface Props {
   activeCategory?: string
   /** Kategori bağlantılarının adresi; verilmezse kategori grubu gizlenir */
   categoryLink?: (slug: string) => string
+  /** Sayfanın bağlamı zaten sabitlediği gruplar (yayınevi sayfasında "Yayınevi" gibi) gizlenir */
+  hide?: Array<'publishers' | 'authors'>
 }
 
-const props = withDefaults(defineProps<Props>(), { activeCategory: undefined, categoryLink: undefined })
+const props = withDefaults(defineProps<Props>(), { activeCategory: undefined, categoryLink: undefined, hide: () => [] })
 
 const emit = defineEmits<{ apply: [filters: ActiveFilters] }>()
 
@@ -88,8 +90,8 @@ const sortedCategories = computed<FacetOption[]>(() => [...props.facets.categori
       </ul>
     </section>
 
-    <FilterGroup v-if="facets.publishers.length" v-model="draft.publishers" title="Yayınevi" :options="facets.publishers" />
-    <FilterGroup v-if="facets.authors.length" v-model="draft.authors" title="Yazar" :options="facets.authors" />
+    <FilterGroup v-if="facets.publishers.length && !hide.includes('publishers')" v-model="draft.publishers" title="Yayınevi" :options="facets.publishers" />
+    <FilterGroup v-if="facets.authors.length && !hide.includes('authors')" v-model="draft.authors" title="Yazar" :options="facets.authors" />
 
     <section class="filter-sidebar__group">
       <span class="filter-sidebar__group-title filter-sidebar__group-title--static">Fiyat</span>

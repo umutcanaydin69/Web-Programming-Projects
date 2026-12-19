@@ -9,12 +9,13 @@ import type { ActiveFilters, ProductFilters, ProductSort } from '~/types'
 interface Props {
   /** Sayfanın sabit bağlam filtresi, ör. `{ category: 'roman' }` veya `{ q: 'tarih' }` */
   context?: ProductFilters
-  /** API yolu: arama sayfası `/search` kullanır */
-  path?: '/products' | '/search'
+  /** API yolu: arama `/search`, yayınevi `/publishers/:slug/products`, kampanya `/campaigns/:slug/products` */
+  path?: string
   defaultSort?: ProductSort
   /** Filtre panelindeki kategori bağlantıları; verilmezse kategori grubu gizlenir */
   categoryLink?: (slug: string) => string
   activeCategory?: string
+  hideFilters?: Array<'publishers' | 'authors'>
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -23,6 +24,7 @@ const props = withDefaults(defineProps<Props>(), {
   defaultSort: 'recommended',
   categoryLink: undefined,
   activeCategory: undefined,
+  hideFilters: () => [],
 })
 
 const listing = useListingQuery({ defaultSort: props.defaultSort })
@@ -60,6 +62,7 @@ watch(listing.page, () => {
         :filters="listing.filters.value"
         :category-link="categoryLink"
         :active-category="activeCategory"
+        :hide="hideFilters"
         @apply="onApply"
       />
     </div>
@@ -111,6 +114,7 @@ watch(listing.page, () => {
         :filters="listing.filters.value"
         :category-link="categoryLink"
         :active-category="activeCategory"
+        :hide="hideFilters"
         @apply="onApply"
       />
     </SideDrawer>
