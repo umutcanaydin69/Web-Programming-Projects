@@ -50,6 +50,10 @@ Windows'ta kısayol: [`baslat.bat`](baslat.bat) dosyasına çift tıklayın. İk
 | `npm run seed` | Aynısını `.env`'deki Firebase projesinde yapar |
 | `npm run data:generate` | Örnek veriyi ve SVG görselleri sabit tohumla yeniden üretir |
 
+### Tek adreste (canlı ortam)
+
+`npm run canli:build` siteyi derler, `npm run canli:start` siteyi ve API'yi tek komutla, tek adreste (`PORT`, varsayılan 3000) başlatır. Tarayıcı yalnızca siteye bağlanır; `/api` istekleri içerideki Express'e aktarılır. [`render.yaml`](render.yaml) aynı kurulumu Render için tanımlar. Site henüz yayımlanmadı.
+
 ## Firebase
 
 **Yol 1: Kendi Firebase projeniz**

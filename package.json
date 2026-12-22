@@ -12,6 +12,8 @@
     "build": "nuxt build",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "canli:build": "node scripts/canli.mjs build",
+    "canli:start": "node scripts/canli.mjs start",
     "typecheck": "nuxt typecheck && tsc -p server-api",
     "postinstall": "nuxt prepare",
     "data:generate": "tsx server-api/scripts/generate-data.ts",

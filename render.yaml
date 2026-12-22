@@ -1,0 +1,26 @@
+# Render Blueprint: site ve API tek serviste. Firebase değerleri Render panelinde girilir, repoya yazılmaz.
+services:
+  - type: web
+    name: bkm-kitap-klon
+    runtime: node
+    plan: free
+    region: frankfurt
+    autoDeploy: false
+    buildCommand: npm ci --include=dev && npm run canli:build
+    startCommand: npm run canli:start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.21.0
+      - key: NUXT_PUBLIC_FIREBASE_API_KEY
+        sync: false
+      - key: NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+        sync: false
+      - key: NUXT_PUBLIC_FIREBASE_PROJECT_ID
+        sync: false
+      - key: NUXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+        sync: false
+      - key: NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+        sync: false
+      - key: NUXT_PUBLIC_FIREBASE_APP_ID
+        sync: false

@@ -75,6 +75,9 @@ export default defineNuxtConfig({
 
   // Sayfa bazlı render modları (SSR / SSG / CSR). Ayrıntılı gerekçe: README.md
   routeRules: {
+    // Canlıda site ve API tek adreste: /api istekleri aynı makinedeki Express'e aktarılır (scripts/canli.mjs)
+    '/api/**': { proxy: `http://127.0.0.1:${process.env.API_PORT ?? 3001}/api/**` },
+
     // SSR (varsayılan): ana sayfa, kategori, arama, ürün, yayınevi, yazar, kampanya
 
     // SSG: build sırasında statik HTML üretilir

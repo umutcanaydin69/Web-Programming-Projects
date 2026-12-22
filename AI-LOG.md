@@ -356,3 +356,11 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Çıktı:** `VIDEO_PLANI.md`: 5 dakikalık çekim sırası, konuşma metni, savunma soruları.
 - **Yapay zekanın hataları (provada yakalanan):** Metinde ödeme adımındaki kullanım koşulları kutusu yoktu, sipariş bu yüzden onaylanmadı. Seçilen örnek üründe indirim olmadığı için anlatılan indirim kutusu görünmüyordu → indirimli ve varyantlı "Küçük Tavşan" seçildi.
 - **Doğrulama:** Yerel emülatörde arama → ürün → sepet → giriş penceresi → adres → kargo → havale → onay → Siparişlerim, hızlı önizleme, favori ve 404 tarayıcıda denendi. Akış ilk seçilen ürünle tamamlandı; yeni ürünün sayfası, önizlemesi ve favoriye eklenmesi ayrıca görüldü.
+
+## #23: Tek adresten çalışan canlı ortam hazırlığı
+- **Tarih:** 22.12.2026
+- **Amaç:** Projenin terminal açmadan, tek bağlantıyla açılabilmesi için hazırlık
+- **İstem (özet):** "Projemi tek linkle girilen bir şeye dönüştürebilir miyiz"
+- **Çıktı:** `scripts/canli.mjs` (`npm run canli:build`, `npm run canli:start`), `/api/**` vekil kuralı, `render.yaml`.
+- **Kararlar:** Site ve API tek serviste çalışır; ikinci sunucu ve CORS ayarı gerekmez. Ödev belgesinin telif notu "yayımlanmaz" dediği için yayın yapılmadı, hocaya sorulacak.
+- **Doğrulama:** Ayrı kopyada typecheck ve derleme başarılı; tek adres üzerinden 13 adres beklenen kodu verdi, `api:test` 42/42, ürün sepete eklendi. Hidrasyon uyarısı yok. Firebase ayarsız denendi; giriş ve sipariş bu kurulumda, betikler de Render'da denenmedi.
