@@ -1,6 +1,6 @@
 /**
- * Örnek veri üreteci: server-api/data/*.json ve public/images/** altındaki SVG yer tutucu görselleri üretir.
- * Tüm ürün, yazar ve yayınevi adları KURMACADIR; bkmkitap.com'dan hiçbir veri alınmaz.
+ * Örnek veri üreteci: server-api/data/*.json ve public/images/** altındaki SVG görselleri üretir.
+ * Görsellerin içindeki fotoğraflar serbest lisanslıdır (photos.ts). Tüm ürün, yazar ve yayınevi adları KURMACADIR; bkmkitap.com'dan hiçbir veri alınmaz.
  * Sabit tohumlu (seeded) rastgelelik kullanır: her çalıştırmada aynı çıktı oluşur.
  *
  * Çalıştırma: npm run data:generate
@@ -21,6 +21,7 @@ import type {
   Publisher,
   Review,
 } from '../../types/index.js'
+import { coverPhoto, widePhoto } from './photos.js'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const DATA_DIR = join(ROOT, 'server-api', 'data')
@@ -98,15 +99,38 @@ function textLines(lines: string[], x: number, y: number, size: number, color: s
     )
     .join('')
 }
+/** Üç kapak düzeni: aynı fotoğrafı kullanan kitaplar da birbirinden farklı görünsün */
 function bookCoverSvg(title: string, author: string, publisher: string, hue: number): string {
+  const photo = coverPhoto(title)
+  const image = (x: number, y: number, w: number, h: number) =>
+    `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><image href="${photo}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/></svg>`
+  const lines = wrap(title, 16)
+  const layouts = [
+    // Tam sayfa fotoğraf, altta koyu geçiş
+    () => `${image(0, 0, 400, 600)}
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="0.75" stop-color="hsl(${hue} 45% 10%)" stop-opacity="0.88"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#g)"/>
+${textLines(lines, 200, 500 - (lines.length - 1) * 42, 34, '#fff')}
+${textLines([author], 200, 540, 19, '#fff', 500)}
+${textLines([publisher], 200, 576, 14, '#fff', 400)}`,
+    // Üstte renkli başlık alanı, altta fotoğraf
+    () => `<rect width="400" height="600" fill="hsl(${hue} 50% 26%)"/>
+${image(0, 250, 400, 350)}
+${textLines([author], 200, 46, 18, '#fff', 500)}
+${textLines(lines, 200, 150 - (lines.length - 1) * 20, 33, '#fff')}
+<rect y="560" width="400" height="40" fill="hsl(${hue} 50% 18%)" opacity="0.85"/>
+${textLines([publisher], 200, 585, 14, '#fff', 400)}`,
+    // Açık zemin, çerçeveli fotoğraf
+    () => `<rect width="400" height="600" fill="hsl(${hue} 35% 94%)"/>
+${image(40, 40, 320, 320)}
+${textLines(lines, 200, 430 - (lines.length - 1) * 8, 31, `hsl(${hue} 55% 22%)`)}
+${textLines([author], 200, 542, 18, '#444', 500)}
+${textLines([publisher], 200, 576, 14, '#666', 400)}`,
+  ]
+  const layout = layouts[hue % layouts.length] ?? layouts[0]
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
-<rect width="400" height="600" fill="hsl(${hue} 55% 38%)"/>
-<rect x="0" y="0" width="22" height="600" fill="hsl(${hue} 55% 28%)"/>
-<circle cx="320" cy="140" r="120" fill="hsl(${(hue + 40) % 360} 60% 55%)" opacity="0.35"/>
-<rect x="50" y="420" width="300" height="2" fill="#fff" opacity="0.6"/>
-${textLines(wrap(title, 14), 211, 230, 34, '#fff')}
-${textLines([author], 211, 465, 20, '#fff', 500)}
-${textLines([publisher], 211, 560, 16, '#fff', 400)}
+${layout?.()}
+<rect width="10" height="600" fill="#000" opacity="0.12"/>
 </svg>`
 }
 function backCoverSvg(title: string, hue: number): string {
@@ -119,25 +143,22 @@ ${textLines(wrap(title, 22), 200, 190, 18, `hsl(${hue} 50% 25%)`, 500)}
 ${Array.from({ length: 24 }, (_, i) => `<rect x="${136 + i * 5.4}" y="478" width="${i % 3 === 0 ? 3 : 1.5}" height="50" fill="#222"/>`).join('')}
 </svg>`
 }
-function productSvg(title: string, brand: string, hue: number, kind: 'stationery' | 'hobby'): string {
-  const shape =
-    kind === 'stationery'
-      ? `<rect x="90" y="80" width="220" height="300" rx="10" fill="hsl(${hue} 60% 50%)"/><rect x="90" y="80" width="26" height="300" fill="hsl(${hue} 60% 38%)"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="103" cy="${105 + i * 32}" r="5" fill="#eee"/>`).join('')}`
-      : `<rect x="80" y="110" width="240" height="240" rx="18" fill="hsl(${hue} 60% 50%)"/><path d="M80 190h240M80 270h240M160 110v240M240 110v240" stroke="#fff" stroke-width="6" opacity="0.7"/>`
+function productSvg(title: string, brand: string, zoom: boolean): string {
+  // İkinci görsel aynı fotoğrafın yakın planıdır
+  const view = zoom ? '100 150 200 225' : '0 60 400 450'
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
-<rect width="400" height="600" fill="#f6f6f6"/>
-${shape}
-${textLines(wrap(title, 20), 200, 450, 24, '#333')}
-${textLines([brand], 200, 560, 16, '#777', 500)}
+<rect width="400" height="600" fill="#fff"/>
+<svg y="0" width="400" height="450" viewBox="${view}"><image href="${coverPhoto(title)}" width="400" height="600" preserveAspectRatio="xMidYMid slice"/></svg>
+${textLines(wrap(title, 24), 200, 495, 23, '#333')}
+${textLines([brand], 200, 575, 16, '#666', 500)}
 </svg>`
 }
-function wideSvg(w: number, h: number, title: string, subtitle: string, hue: number): string {
+function wideSvg(slug: string, w: number, h: number, title: string, subtitle: string): string {
   const size = w > 700 ? 52 : 34
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${hue} 70% 45%)"/><stop offset="1" stop-color="hsl(${(hue + 30) % 360} 70% 30%)"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10131a" stop-opacity="0.82"/><stop offset="0.75" stop-color="#10131a" stop-opacity="0.12"/></linearGradient></defs>
+<image href="${widePhoto(slug)}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>
 <rect width="${w}" height="${h}" fill="url(#g)"/>
-<circle cx="${w * 0.85}" cy="${h * 0.3}" r="${h * 0.45}" fill="#fff" opacity="0.08"/>
-<circle cx="${w * 0.75}" cy="${h * 0.9}" r="${h * 0.3}" fill="#fff" opacity="0.08"/>
 ${textLines(wrap(title, w > 700 ? 28 : 18), w * 0.07, h * 0.42, size, '#fff', 700, 'start')}
 ${textLines(wrap(subtitle, w > 700 ? 50 : 30), w * 0.07, h * 0.42 + size * 1.25 * wrap(title, w > 700 ? 28 : 18).length + 10, size * 0.42, '#fff', 400, 'start')}
 </svg>`
@@ -270,7 +291,7 @@ for (const seed of CATEGORY_SEEDS) {
   const slug = slugify(seed.name)
   const parent: Category = {
     id: `cat-${catSeq++}`, slug, name: seed.name, parentId: null, description: seed.description,
-    image: addImage(`categories/${slug}.svg`, wideSvg(600, 400, seed.name, seed.description, hashHue(slug))),
+    image: addImage(`categories/${slug}.svg`, wideSvg(slug, 600, 400, seed.name, seed.description)),
     productCount: 0,
   }
   categories.push(parent)
@@ -279,7 +300,7 @@ for (const seed of CATEGORY_SEEDS) {
     const cat: Category = {
       id: `cat-${catSeq++}`, slug: childSlug, name: child.name, parentId: parent.id,
       description: `${child.name} kategorisindeki ürünler.`,
-      image: addImage(`categories/${childSlug}.svg`, wideSvg(600, 400, child.name, seed.name, hashHue(childSlug))),
+      image: addImage(`categories/${childSlug}.svg`, wideSvg(childSlug, 600, 400, child.name, seed.name)),
       productCount: 0,
     }
     categories.push(cat)
@@ -419,8 +440,8 @@ for (const leaf of leafSeeds) {
             addImage(`products/${slug}-2.svg`, backCoverSvg(title, hue)),
           ]
         : [
-            addImage(`products/${slug}-1.svg`, productSvg(title, publisher.name, hue, leaf.type)),
-            addImage(`products/${slug}-2.svg`, productSvg(title, publisher.name, (hue + 120) % 360, leaf.type)),
+            addImage(`products/${slug}-1.svg`, productSvg(title, publisher.name, false)),
+            addImage(`products/${slug}-2.svg`, productSvg(title, publisher.name, true)),
           ]
 
     const publishedDaysAgo = rand() < 0.2 ? int(1, 60) : int(61, 2500)
@@ -503,7 +524,7 @@ const campaigns: Campaign[] = CAMPAIGN_SEEDS.map((c, i) => {
   return {
     id: `cmp-${i + 1}`, slug, title: c.title, description: c.description, badge: c.badge,
     startsAt: c.startsAt, endsAt: c.endsAt, productIds: c.products.map((p) => p.id),
-    image: addImage(`campaigns/${slug}.svg`, wideSvg(800, 400, c.title, c.description, hashHue(slug))),
+    image: addImage(`campaigns/${slug}.svg`, wideSvg(slug, 800, 400, c.title, c.description)),
   }
 })
 
@@ -517,11 +538,10 @@ const BANNER_SEEDS: Array<{ title: string; subtitle: string; href: string; cta: 
 ]
 const banners: Banner[] = BANNER_SEEDS.map((b, i) => {
   const key = `banner-${i + 1}`
-  const hue = (i * 67 + 350) % 360
   return {
     id: key, title: b.title, subtitle: b.subtitle, href: b.href, cta: b.cta, order: i + 1,
-    image: addImage(`banners/${key}.svg`, wideSvg(1200, 400, b.title, b.subtitle, hue)),
-    imageMobile: addImage(`banners/${key}-mobil.svg`, wideSvg(600, 400, b.title, b.subtitle, hue)),
+    image: addImage(`banners/${key}.svg`, wideSvg(key, 1200, 400, b.title, b.subtitle)),
+    imageMobile: addImage(`banners/${key}-mobil.svg`, wideSvg(key, 600, 400, b.title, b.subtitle)),
   }
 })
 
