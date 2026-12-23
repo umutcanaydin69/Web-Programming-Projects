@@ -1,6 +1,6 @@
 # Proje Raporu: BKM Kitap Ön Yüz Klonu
 
-**Ders:** Web Programlama · **Çalışma biçimi:** Bireysel · **Teslim:** 23.12.2026
+**Ders:** Web Programlama · **Çalışma biçimi:** Bireysel · **Teslim:** 25.12.2026
 
 ## 1. Özet
 

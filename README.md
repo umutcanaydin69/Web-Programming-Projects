@@ -2,7 +2,7 @@
 
 Web Programlama dersi dönem projesi: [bkmkitap.com](https://www.bkmkitap.com) e-ticaret sitesinin **eğitim amaçlı** ön yüz klonu.
 
-> Proje yayımlanmaz ve ticari amaçla kullanılmaz. Logo, ürün görselleri ve metinler kopyalanmamış; yer tutucu görseller ve yapay zekayla üretilmiş örnek veriler kullanılmıştır.
+> Proje eğitim amaçlıdır, ticari amaçla kullanılmaz. Logo, ürün görselleri ve metinler kopyalanmamış; görsellerde serbest lisanslı (CC0) fotoğraflar, verilerde yapay zekayla üretilmiş örnekler kullanılmıştır. Fotoğrafların kaynakları: [`kaynaklar.json`](server-api/scripts/photos/kaynaklar.json).
 
 Diğer belgeler: [Kısa rapor](RAPOR.md) · [Ajan kuralları](AGENTS.md) · [Yapay zeka günlüğü](AI-LOG.md) · [Proje planı](PROJE_PLANI.md) · [Tasarım notları](TASARIM_NOTLARI.md)
 
@@ -52,7 +52,7 @@ Windows'ta kısayol: [`baslat.bat`](baslat.bat) dosyasına çift tıklayın. İk
 
 ### Tek adreste (canlı ortam)
 
-`npm run canli:build` siteyi derler, `npm run canli:start` siteyi ve API'yi tek komutla, tek adreste (`PORT`, varsayılan 3000) başlatır. Tarayıcı yalnızca siteye bağlanır; `/api` istekleri içerideki Express'e aktarılır. [`render.yaml`](render.yaml) aynı kurulumu Render için tanımlar. Site henüz yayımlanmadı.
+`npm run canli:build` siteyi derler, `npm run canli:start` siteyi ve API'yi tek komutla, tek adreste (`PORT`, varsayılan 3000) başlatır. Tarayıcı yalnızca siteye bağlanır; `/api` istekleri içerideki Express'e aktarılır. [`render.yaml`](render.yaml) aynı kurulumu Render için tanımlar. Canlı site: https://bkm-kitap-klon.onrender.com (ücretsiz planda uyuduğu için ilk açılış yavaş olabilir).
 
 ## Firebase
 
@@ -88,7 +88,7 @@ plugins/                                   API istemcisi, Firebase, yerel ve bul
 types/                                     Front-end ve API'nin ortak tipleri
 utils/                                     Doğrulama, biçimlendirme, Firestore eşitleme
 assets/css/                                Tasarım tokenları ve mixin'ler
-public/images/                             Üretilmiş SVG görseller
+public/images/                             Üretilmiş SVG görseller (içlerinde CC0 fotoğraflar)
 server-api/                                Express uygulaması, data/*.json, veri üreteci, duman testi
 nuxt.config.ts                             routeRules (render modları), runtimeConfig
 firestore.rules                            Firestore güvenlik kuralları

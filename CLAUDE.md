@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-bkmkitap.com'un eğitim amaçlı ön yüz klonu (Web Programlama dönem projesi). Bireysel, teslim **23.12.2026**.
+bkmkitap.com'un eğitim amaçlı ön yüz klonu (Web Programlama dönem projesi). Bireysel, teslim **25.12.2026**.
 Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PLANI.md) · Tasarım: [TASARIM_NOTLARI.md](TASARIM_NOTLARI.md) · Kayıt: [AI-LOG.md](AI-LOG.md)
 
 ## Teknolojiler
@@ -22,7 +22,7 @@ Bağlayıcı kurallar: [AGENTS.md](AGENTS.md) · Plan: [PROJE_PLANI.md](PROJE_PL
 - **Middleware:** `auth`, `guest` (redirect yalnızca site içi yol), `cart-not-empty`, `checkout-step`. `auth.waitUntilReady()` Firebase ilk kontrolünü bekler.
 - **Formlar:** `useFormValidation` + `utils/validators.ts` (`rules.required()`, `rules.email()` …).
 - **Görünen ad:** "BKM Kitap Klon" (logo kendi çizimimiz). `kitapklon:*` depolama anahtarları bilerek değiştirilmedi.
-- **Telif:** BKM logosu/görseli/metni yok; veriler kurmaca, görseller üretilmiş SVG.
+- **Telif:** BKM logosu/görseli/metni yok; veriler kurmaca, görseller üretilmiş SVG, içlerinde CC0 fotoğraflar gömülü (`server-api/scripts/photos.ts` eşler, `photos/kaynaklar.json` kaynak listesi).
 
 ## Çalışma şekli
 - Adım adım ilerle; her adım kullanıcı onayıyla başlar. **Push'tan önce sor.**

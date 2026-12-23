@@ -364,3 +364,12 @@ Her kayıt: tarih · amaç · istem (özet) · çıktı · değerlendirme · ell
 - **Çıktı:** `scripts/canli.mjs` (`npm run canli:build`, `npm run canli:start`), `/api/**` vekil kuralı, `render.yaml`.
 - **Kararlar:** Site ve API tek serviste çalışır; ikinci sunucu ve CORS ayarı gerekmez. Ödev belgesinin telif notu "yayımlanmaz" dediği için yayın yapılmadı, hocaya sorulacak.
 - **Doğrulama:** Ayrı kopyada typecheck ve derleme başarılı; tek adres üzerinden 13 adres beklenen kodu verdi, `api:test` 42/42, ürün sepete eklendi. Hidrasyon uyarısı yok. Firebase ayarsız denendi; giriş ve sipariş bu kurulumda, betikler de Render'da denenmedi.
+
+## #24: Gerçek fotoğraflı ürün görselleri
+- **Tarih:** 23.12.2026
+- **Amaç:** Hocanın "sitedeki resimleri veya benzerlerini alın" isteğine uymak
+- **İstem (özet):** "Benzer görseller", veri sayısı değişmesin
+- **Çıktı:** Kitap kapağı, kırtasiye, hobi, kategori, kampanya ve banner görsellerinde CC0 fotoğraflar. `server-api/scripts/photos.ts` ürün adını fotoğrafla eşler; üç kapak düzeni var. Kaynak listesi `photos/kaynaklar.json`.
+- **Kararlar:** Orijinal kapaklar alınmadı: ürünler kurmaca, site herkese açık. Fotoğraflar SVG içine gömüldü; dosya adları değişmediği için `server-api/data` ve eski siparişler etkilenmedi. Yazar ve yayınevi görselleri çizim kaldı (kurmaca kişilere gerçek yüz konmadı).
+- **Yapay zekanın hataları (yakalanan):** Commons aramasına çok hızlı istek atıp sınıra takıldı; arama yerine kategori listesi indirilip yerelde tarandı. WebP bir dosyayı JPEG sandı, kapak siyah çıktı.
+- **Doğrulama:** `api:test` 42/42, typecheck başarılı, `server-api/data` değişmedi. Ana sayfa, kategori, kategoriler ve ürün sayfası tarayıcıda görüldü; konsolda hata veya hidrasyon uyarısı yok.

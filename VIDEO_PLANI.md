@@ -26,7 +26,7 @@ Metni ezberleme, kendi cümlelerinle söyle. `[…]` yerlerini sen doldur.
 ### 2. Yan yana karşılaştırma · 0:20–1:05
 **Ekran:** İki pencere yan yana. Ana sayfa → kategori (klonda `/kategori/masal`) → indirimli bir ürün (klonda `/urun/kucuk-tavsan`). Sonra klonu mobil genişliğe daralt.
 
-> Solda gerçek site, sağda benim projem. Üst menü, arama, ürün kartları ve renkler hedef siteye göre yapıldı. Kategori sayfasında filtreler solda, ürün sayfasında indirim kutusu ve sepete ekleme aynı düzende. Logo, kapak görselleri ve metinler kopyalanmadı; ürünler kurmaca, görseller üretilmiş. Ekran daralınca menü çekmeceye, filtreler panele dönüşüyor ve altta sekme çubuğu çıkıyor.
+> Solda gerçek site, sağda benim projem. Üst menü, arama, ürün kartları ve renkler hedef siteye göre yapıldı. Kategori sayfasında filtreler solda, ürün sayfasında indirim kutusu ve sepete ekleme aynı düzende. Logo, kapak görselleri ve metinler kopyalanmadı; ürünler kurmaca, kapaklarda serbest lisanslı fotoğraflar kullandım. Ekran daralınca menü çekmeceye, filtreler panele dönüşüyor ve altta sekme çubuğu çıkıyor.
 
 ### 3. Ana akış · 1:05–2:50
 **Ekran:** Klon tam ekran, oturum kapalı

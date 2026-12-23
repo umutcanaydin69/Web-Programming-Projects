@@ -10,7 +10,7 @@
 | Konu | Durum / Not |
 |---|---|
 | Hedef site onayı (bkmkitap.com) | ✅ Onaylandı |
-| Teslim tarihi | **Çarşamba 23 Aralık 2026** (bkz. Bölüm 7, sıkıştırılmış takvim) |
+| Teslim tarihi | **Cuma 25 Aralık 2026** (23 Aralık'tan uzatıldı) (bkz. Bölüm 7, sıkıştırılmış takvim) |
 | Bireysel / grup | Bireysel |
 | Video süresi | PDF **3–5 dk** diyor, sen **7,5 dk** dedin. Hoca son sözü söyler; plan 7,5 dk'ya göre yazıldı, 5 dk'lık kısaltma da var |
 | Nuxt sürümü | PDF **Nuxt 3** istiyor. Güncel sürüm Nuxt 4; gereksinime uymak için Nuxt 3 kullanılacak (hoca izin verirse 4'e geçmek kolay) |
