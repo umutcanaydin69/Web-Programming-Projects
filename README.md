@@ -36,8 +36,6 @@ npm run api   # Express API → http://localhost:3001/api
 npm run dev   # Nuxt        → http://localhost:3000
 ```
 
-Windows'ta kısayol: [`baslat.bat`](baslat.bat) dosyasına çift tıklayın. İkisini ayrı pencerelerde başlatır, site hazır olunca tarayıcıda açar. Kapatmak için pencereleri kapatın.
-
 | Komut | Açıklama |
 |---|---|
 | `npm run build` | Üretim derlemesi (API açık olmalı) |
